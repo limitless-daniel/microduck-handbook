@@ -1,0 +1,9881 @@
+[
+ {
+  "title": "MicroDuck 手搓手册 · 从零装出一只机器鸭",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 6659,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "从零开始， 手搓一只 机器鸭。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "从零开始， 手搓一只 机器鸭。"
+   },
+   {
+    "level": 2,
+    "text": "它不是玩具。 是一只靠强化学习 学会走路的机器人。"
+   },
+   {
+    "level": 3,
+    "text": "15 个舵机，一张图记住"
+   },
+   {
+    "level": 3,
+    "text": "两条腿 10 个 + 颈头 4 个 + 嘴 1 个"
+   },
+   {
+    "level": 3,
+    "text": "每 20 ms 一次同步读写"
+   },
+   {
+    "level": 3,
+    "text": "官方说 2 颗，软件只用 1 颗"
+   },
+   {
+    "level": 3,
+    "text": "摄像头看，ToF 量距离"
+   },
+   {
+    "level": 2,
+    "text": "三条路， 先选一条走。"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910 复刻"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 3,
+    "text": "S288 免画板路线"
+   },
+   {
+    "level": 3,
+    "text": "不一定非要手搓。"
+   },
+   {
+    "level": 2,
+    "text": "从 00 到 08， 一步一步来。"
+   },
+   {
+    "level": 3,
+    "text": "先看懂，再决定"
+   },
+   {
+    "level": 3,
+    "text": "备料与下单"
+   },
+   {
+    "level": 3,
+    "text": "收货验收与打印"
+   },
+   {
+    "level": 3,
+    "text": "舵机编号与中位"
+   },
+   {
+    "level": 3,
+    "text": "机械装配"
+   },
+   {
+    "level": 3,
+    "text": "电气接线"
+   },
+   {
+    "level": 3,
+    "text": "烧录镜像与配网"
+   },
+   {
+    "level": 3,
+    "text": "标定、手柄、急停、首跑"
+   },
+   {
+    "level": 3,
+    "text": "从走到“活”"
+   },
+   {
+    "level": 2,
+    "text": "钱花在哪， 坑就在哪。"
+   },
+   {
+    "level": 3,
+    "text": "一套“能装起来”的钱"
+   },
+   {
+    "level": 3,
+    "text": "手搓不一定比买成品便宜"
+   },
+   {
+    "level": 3,
+    "text": "工具、等待和返工也是成本"
+   },
+   {
+    "level": 3,
+    "text": "资料会过期，版本要对齐"
+   },
+   {
+    "level": 3,
+    "text": "安全不是可选项"
+   },
+   {
+    "level": 2,
+    "text": "新手最常翻的， 不是代码。"
+   },
+   {
+    "level": 3,
+    "text": "电池买成 NP-F970：装不进去，还重得离谱"
+   },
+   {
+    "level": 3,
+    "text": "ToF 买错型号：L0X 不认，L7CX 固件不认，L8CX 大板装不进"
+   },
+   {
+    "level": 3,
+    "text": "打印件混版本：飞特版和 XL330 版的配合件不能混用"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [安全红线 →]",
+    "w": 73,
+    "h": 25,
+    "name": "安全红线 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [资料与版本]",
+    "w": 65,
+    "h": 21,
+    "name": "资料与版本",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 52,
+    "h": 21,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特复刻主仓库 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "飞特复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [CAD 与打印资料 ↗]",
+    "w": 109,
+    "h": 21,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 28,
+  "svgCount": 8,
+  "svgBad": [
+   "svg",
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 1,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "home",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "section.home-hero",
+    "strong.",
+    "span.home-hero__hand-note",
+    "div.container"
+   ]
+  },
+  "shot": "X:/qa/verify-home-1440.png"
+ },
+ {
+  "title": "MicroDuck 手搓手册 · 从零装出一只机器鸭",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 10511,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "从零开始， 手搓一只 机器鸭。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "从零开始， 手搓一只 机器鸭。"
+   },
+   {
+    "level": 2,
+    "text": "它不是玩具。 是一只靠强化学习 学会走路的机器人。"
+   },
+   {
+    "level": 3,
+    "text": "15 个舵机，一张图记住"
+   },
+   {
+    "level": 3,
+    "text": "两条腿 10 个 + 颈头 4 个 + 嘴 1 个"
+   },
+   {
+    "level": 3,
+    "text": "每 20 ms 一次同步读写"
+   },
+   {
+    "level": 3,
+    "text": "官方说 2 颗，软件只用 1 颗"
+   },
+   {
+    "level": 3,
+    "text": "摄像头看，ToF 量距离"
+   },
+   {
+    "level": 2,
+    "text": "三条路， 先选一条走。"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910 复刻"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 3,
+    "text": "S288 免画板路线"
+   },
+   {
+    "level": 3,
+    "text": "不一定非要手搓。"
+   },
+   {
+    "level": 2,
+    "text": "从 00 到 08， 一步一步来。"
+   },
+   {
+    "level": 3,
+    "text": "先看懂，再决定"
+   },
+   {
+    "level": 3,
+    "text": "备料与下单"
+   },
+   {
+    "level": 3,
+    "text": "收货验收与打印"
+   },
+   {
+    "level": 3,
+    "text": "舵机编号与中位"
+   },
+   {
+    "level": 3,
+    "text": "机械装配"
+   },
+   {
+    "level": 3,
+    "text": "电气接线"
+   },
+   {
+    "level": 3,
+    "text": "烧录镜像与配网"
+   },
+   {
+    "level": 3,
+    "text": "标定、手柄、急停、首跑"
+   },
+   {
+    "level": 3,
+    "text": "从走到“活”"
+   },
+   {
+    "level": 2,
+    "text": "钱花在哪， 坑就在哪。"
+   },
+   {
+    "level": 3,
+    "text": "一套“能装起来”的钱"
+   },
+   {
+    "level": 3,
+    "text": "手搓不一定比买成品便宜"
+   },
+   {
+    "level": 3,
+    "text": "工具、等待和返工也是成本"
+   },
+   {
+    "level": 3,
+    "text": "资料会过期，版本要对齐"
+   },
+   {
+    "level": 3,
+    "text": "安全不是可选项"
+   },
+   {
+    "level": 2,
+    "text": "新手最常翻的， 不是代码。"
+   },
+   {
+    "level": 3,
+    "text": "电池买成 NP-F970：装不进去，还重得离谱"
+   },
+   {
+    "level": 3,
+    "text": "ToF 买错型号：L0X 不认，L7CX 固件不认，L8CX 大板装不进"
+   },
+   {
+    "level": 3,
+    "text": "打印件混版本：飞特版和 XL330 版的配合件不能混用"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [安全红线 →]",
+    "w": 73,
+    "h": 25,
+    "name": "安全红线 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [资料与版本]",
+    "w": 65,
+    "h": 21,
+    "name": "资料与版本",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 52,
+    "h": 21,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特复刻主仓库 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "飞特复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [CAD 与打印资料 ↗]",
+    "w": 109,
+    "h": 21,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方软件仓库 ↗]",
+    "w": 94,
+    "h": 21,
+    "name": "官方软件仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方浏览器仿真 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [查看完整署名与许可 →]",
+    "w": 118,
+    "h": 17,
+    "name": "查看完整署名与许可 →",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 21,
+  "svgCount": 8,
+  "svgBad": [
+   "svg",
+   "svg",
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 1,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "home",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "div.container",
+    "span.home-hero__sticker",
+    "div.home-hero__art-wrap"
+   ]
+  },
+  "shot": "X:/qa/verify-home-768.png"
+ },
+ {
+  "title": "MicroDuck 手搓手册 · 从零装出一只机器鸭",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 11377,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "从零开始， 手搓一只 机器鸭。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "从零开始， 手搓一只 机器鸭。"
+   },
+   {
+    "level": 2,
+    "text": "它不是玩具。 是一只靠强化学习 学会走路的机器人。"
+   },
+   {
+    "level": 3,
+    "text": "15 个舵机，一张图记住"
+   },
+   {
+    "level": 3,
+    "text": "两条腿 10 个 + 颈头 4 个 + 嘴 1 个"
+   },
+   {
+    "level": 3,
+    "text": "每 20 ms 一次同步读写"
+   },
+   {
+    "level": 3,
+    "text": "官方说 2 颗，软件只用 1 颗"
+   },
+   {
+    "level": 3,
+    "text": "摄像头看，ToF 量距离"
+   },
+   {
+    "level": 2,
+    "text": "三条路， 先选一条走。"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910 复刻"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 3,
+    "text": "S288 免画板路线"
+   },
+   {
+    "level": 3,
+    "text": "不一定非要手搓。"
+   },
+   {
+    "level": 2,
+    "text": "从 00 到 08， 一步一步来。"
+   },
+   {
+    "level": 3,
+    "text": "先看懂，再决定"
+   },
+   {
+    "level": 3,
+    "text": "备料与下单"
+   },
+   {
+    "level": 3,
+    "text": "收货验收与打印"
+   },
+   {
+    "level": 3,
+    "text": "舵机编号与中位"
+   },
+   {
+    "level": 3,
+    "text": "机械装配"
+   },
+   {
+    "level": 3,
+    "text": "电气接线"
+   },
+   {
+    "level": 3,
+    "text": "烧录镜像与配网"
+   },
+   {
+    "level": 3,
+    "text": "标定、手柄、急停、首跑"
+   },
+   {
+    "level": 3,
+    "text": "从走到“活”"
+   },
+   {
+    "level": 2,
+    "text": "钱花在哪， 坑就在哪。"
+   },
+   {
+    "level": 3,
+    "text": "一套“能装起来”的钱"
+   },
+   {
+    "level": 3,
+    "text": "手搓不一定比买成品便宜"
+   },
+   {
+    "level": 3,
+    "text": "工具、等待和返工也是成本"
+   },
+   {
+    "level": 3,
+    "text": "资料会过期，版本要对齐"
+   },
+   {
+    "level": 3,
+    "text": "安全不是可选项"
+   },
+   {
+    "level": 2,
+    "text": "新手最常翻的， 不是代码。"
+   },
+   {
+    "level": 3,
+    "text": "电池买成 NP-F970：装不进去，还重得离谱"
+   },
+   {
+    "level": 3,
+    "text": "ToF 买错型号：L0X 不认，L7CX 固件不认，L8CX 大板装不进"
+   },
+   {
+    "level": 3,
+    "text": "打印件混版本：飞特版和 XL330 版的配合件不能混用"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.route-card__link [看完整对比与真实代价 →]",
+    "w": 150,
+    "h": 26,
+    "name": "看完整对比与真实代价 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [安全红线 →]",
+    "w": 73,
+    "h": 25,
+    "name": "安全红线 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "微鸭手搓手册",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [资料与版本]",
+    "w": 65,
+    "h": 21,
+    "name": "资料与版本",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 52,
+    "h": 21,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特复刻主仓库 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "飞特复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [CAD 与打印资料 ↗]",
+    "w": 109,
+    "h": 21,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方软件仓库 ↗]",
+    "w": 94,
+    "h": 21,
+    "name": "官方软件仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方浏览器仿真 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [查看完整署名与许可 →]",
+    "w": 118,
+    "h": 17,
+    "name": "查看完整署名与许可 →",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 21,
+  "svgCount": 8,
+  "svgBad": [
+   "svg",
+   "svg",
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 1,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "home",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "svg.duck-hero",
+    "circle.",
+    "path."
+   ]
+  },
+  "shot": "X:/qa/verify-home-390.png"
+ },
+ {
+  "title": "选路线 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 9128,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "先选路， 再动手。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "先选路， 再动手。"
+   },
+   {
+    "level": 2,
+    "text": "30 秒选路线？"
+   },
+   {
+    "level": 3,
+    "text": "你现在最想要的是什么？"
+   },
+   {
+    "level": 2,
+    "text": "一张表，看到底"
+   },
+   {
+    "level": 3,
+    "text": "¥2,969.23 大概花在哪？"
+   },
+   {
+    "level": 2,
+    "text": "三条路，逐个拆开看"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910 复刻"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 3,
+    "text": "S288 免画板路线"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 2,
+    "text": "不想手搓？也有三个选项"
+   },
+   {
+    "level": 3,
+    "text": "官方成品 MicroDuck"
+   },
+   {
+    "level": 3,
+    "text": "官方浏览器仿真"
+   },
+   {
+    "level": 3,
+    "text": "Fanduck XL330 资料包"
+   },
+   {
+    "level": 2,
+    "text": "把丑话说在前面"
+   },
+   {
+    "level": 3,
+    "text": "不是官方文档，也没有官方背书"
+   },
+   {
+    "level": 3,
+    "text": "官方开源了“大脑”和 HAT，没开源整机图纸"
+   },
+   {
+    "level": 3,
+    "text": "主推荐是第三方复刻，图纸与文档有独立许可"
+   },
+   {
+    "level": 3,
+    "text": "¥2,969.23 是一份采购记录，不是报价单"
+   },
+   {
+    "level": 3,
+    "text": "“有人跑通”不等于“你一定能跑通”"
+   },
+   {
+    "level": 3,
+    "text": "推荐飞特线，是因为它最适合“第一次”"
+   },
+   {
+    "level": 2,
+    "text": "选好了？下一步只有三件事"
+   },
+   {
+    "level": 3,
+    "text": "看九个阶段"
+   },
+   {
+    "level": 3,
+    "text": "核对 BOM 原表"
+   },
+   {
+    "level": 3,
+    "text": "先读安全红线"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-head__card-link [不确定？做 30 秒测试]",
+    "w": 142,
+    "h": 36,
+    "name": "不确定？做 30 秒测试",
+    "tag": "A"
+   },
+   {
+    "el": "a [30 秒选路线]",
+    "w": 96,
+    "h": 38,
+    "name": "30 秒选路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [对比表]",
+    "w": 66,
+    "h": 38,
+    "name": "对比表",
+    "tag": "A"
+   },
+   {
+    "el": "a [三条路线]",
+    "w": 78,
+    "h": 38,
+    "name": "三条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [不手搓的选项]",
+    "w": 103,
+    "h": 38,
+    "name": "不手搓的选项",
+    "tag": "A"
+   },
+   {
+    "el": "a [诚实说明]",
+    "w": 78,
+    "h": 38,
+    "name": "诚实说明",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [飞特 HD-1910 复刻]",
+    "w": 134,
+    "h": 25,
+    "name": "飞特 HD-1910 复刻",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [官方 XL330 路线]",
+    "w": 115,
+    "h": 25,
+    "name": "官方 XL330 路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [S288 免画板路线]",
+    "w": 118,
+    "h": 25,
+    "name": "S288 免画板路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [采购清单]",
+    "w": 66,
+    "h": 23,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [复刻主仓库 （在新窗口打开）]",
+    "w": 79,
+    "h": 32,
+    "name": "复刻主仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [CAD 与 3D 打印资料 （在新窗口打开）]",
+    "w": 127,
+    "h": 32,
+    "name": "CAD 与 3D 打印资料 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [在线 BOM （在新窗口打开）]",
+    "w": 73,
+    "h": 32,
+    "name": "在线 BOM （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [3D 接线图 （在新窗口打开）]",
+    "w": 73,
+    "h": 32,
+    "name": "3D 接线图 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [烧录和第一次使用 （在新窗口打开）]",
+    "w": 115,
+    "h": 32,
+    "name": "烧录和第一次使用 （在新窗口打开）",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 65,
+  "svgCount": 71,
+  "svgBad": [],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.cp-jump [本页 30 秒选路线 对比表 三条路线 不手搓的选项 诚实说明]",
+    "pos": "sticky",
+    "top": 597,
+    "h": 58
+   },
+   {
+    "el": "th.routes-table__corner [对比项]",
+    "pos": "sticky",
+    "top": 1658,
+    "h": 76
+   },
+   {
+    "el": "th [价格口径]",
+    "pos": "sticky",
+    "top": 1734,
+    "h": 46
+   },
+   {
+    "el": "th [15 颗舵机]",
+    "pos": "sticky",
+    "top": 1780,
+    "h": 46
+   },
+   {
+    "el": "th [主控]",
+    "pos": "sticky",
+    "top": 1827,
+    "h": 46
+   },
+   {
+    "el": "th [板卡与供电]",
+    "pos": "sticky",
+    "top": 1873,
+    "h": 68
+   },
+   {
+    "el": "th [舵机总线]",
+    "pos": "sticky",
+    "top": 1941,
+    "h": 68
+   },
+   {
+    "el": "th [打印与 CAD]",
+    "pos": "sticky",
+    "top": 2009,
+    "h": 68
+   },
+   {
+    "el": "th [软件与策略]",
+    "pos": "sticky",
+    "top": 2077,
+    "h": 68
+   },
+   {
+    "el": "th [实机验证]",
+    "pos": "sticky",
+    "top": 2145,
+    "h": 68
+   },
+   {
+    "el": "th [主要工作量]",
+    "pos": "sticky",
+    "top": 2213,
+    "h": 46
+   },
+   {
+    "el": "th [资料语言]",
+    "pos": "sticky",
+    "top": 2259,
+    "h": 46
+   },
+   {
+    "el": "th [适合谁]",
+    "pos": "sticky",
+    "top": 2306,
+    "h": 46
+   },
+   {
+    "el": "th [最大风险]",
+    "pos": "sticky",
+    "top": 2352,
+    "h": 67
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "routes",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "nav.cp-jump",
+    "div.container"
+   ]
+  },
+  "shot": "X:/qa/verify-routes-1440.png"
+ },
+ {
+  "title": "选路线 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 12333,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "先选路， 再动手。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "先选路， 再动手。"
+   },
+   {
+    "level": 2,
+    "text": "30 秒选路线？"
+   },
+   {
+    "level": 3,
+    "text": "你现在最想要的是什么？"
+   },
+   {
+    "level": 2,
+    "text": "一张表，看到底"
+   },
+   {
+    "level": 3,
+    "text": "¥2,969.23 大概花在哪？"
+   },
+   {
+    "level": 2,
+    "text": "三条路，逐个拆开看"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910 复刻"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 3,
+    "text": "S288 免画板路线"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 2,
+    "text": "不想手搓？也有三个选项"
+   },
+   {
+    "level": 3,
+    "text": "官方成品 MicroDuck"
+   },
+   {
+    "level": 3,
+    "text": "官方浏览器仿真"
+   },
+   {
+    "level": 3,
+    "text": "Fanduck XL330 资料包"
+   },
+   {
+    "level": 2,
+    "text": "把丑话说在前面"
+   },
+   {
+    "level": 3,
+    "text": "不是官方文档，也没有官方背书"
+   },
+   {
+    "level": 3,
+    "text": "官方开源了“大脑”和 HAT，没开源整机图纸"
+   },
+   {
+    "level": 3,
+    "text": "主推荐是第三方复刻，图纸与文档有独立许可"
+   },
+   {
+    "level": 3,
+    "text": "¥2,969.23 是一份采购记录，不是报价单"
+   },
+   {
+    "level": 3,
+    "text": "“有人跑通”不等于“你一定能跑通”"
+   },
+   {
+    "level": 3,
+    "text": "推荐飞特线，是因为它最适合“第一次”"
+   },
+   {
+    "level": 2,
+    "text": "选好了？下一步只有三件事"
+   },
+   {
+    "level": 3,
+    "text": "看九个阶段"
+   },
+   {
+    "level": 3,
+    "text": "核对 BOM 原表"
+   },
+   {
+    "level": 3,
+    "text": "先读安全红线"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-head__card-link [不确定？做 30 秒测试]",
+    "w": 142,
+    "h": 36,
+    "name": "不确定？做 30 秒测试",
+    "tag": "A"
+   },
+   {
+    "el": "a [30 秒选路线]",
+    "w": 96,
+    "h": 38,
+    "name": "30 秒选路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [对比表]",
+    "w": 66,
+    "h": 38,
+    "name": "对比表",
+    "tag": "A"
+   },
+   {
+    "el": "a [三条路线]",
+    "w": 78,
+    "h": 38,
+    "name": "三条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [不手搓的选项]",
+    "w": 103,
+    "h": 38,
+    "name": "不手搓的选项",
+    "tag": "A"
+   },
+   {
+    "el": "a [诚实说明]",
+    "w": 78,
+    "h": 38,
+    "name": "诚实说明",
+    "tag": "A"
+   },
+   {
+    "el": "h3.routes-quiz__question [你现在最想要的是什么？]",
+    "w": 658,
+    "h": 29,
+    "name": "你现在最想要的是什么？",
+    "tag": "H3"
+   },
+   {
+    "el": "a.routes-table__col-name [飞特 HD-1910 复刻]",
+    "w": 134,
+    "h": 25,
+    "name": "飞特 HD-1910 复刻",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [官方 XL330 路线]",
+    "w": 115,
+    "h": 25,
+    "name": "官方 XL330 路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [S288 免画板路线]",
+    "w": 118,
+    "h": 25,
+    "name": "S288 免画板路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [采购清单]",
+    "w": 66,
+    "h": 23,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [复刻主仓库 （在新窗口打开）]",
+    "w": 79,
+    "h": 32,
+    "name": "复刻主仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [CAD 与 3D 打印资料 （在新窗口打开）]",
+    "w": 127,
+    "h": 32,
+    "name": "CAD 与 3D 打印资料 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [在线 BOM （在新窗口打开）]",
+    "w": 73,
+    "h": 32,
+    "name": "在线 BOM （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [3D 接线图 （在新窗口打开）]",
+    "w": 73,
+    "h": 32,
+    "name": "3D 接线图 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [烧录和第一次使用 （在新窗口打开）]",
+    "w": 115,
+    "h": 32,
+    "name": "烧录和第一次使用 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [24 页装配指导书 PDF （在新窗口打开）]",
+    "w": 134,
+    "h": 32,
+    "name": "24 页装配指导书 PDF （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [官方软件仓库 （在新窗口打开）]",
+    "w": 91,
+    "h": 32,
+    "name": "官方软件仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [官方训练 microduck_rl （在新窗口打开）]",
+    "w": 149,
+    "h": 32,
+    "name": "官方训练 microduck_rl （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [官方 RPI Robot HAT 工程 （在新窗口打开）]",
+    "w": 157,
+    "h": 32,
+    "name": "官方 RPI Robot HAT 工程 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [Fanduck XL330 资料包 （在新窗口打开）]",
+    "w": 146,
+    "h": 32,
+    "name": "Fanduck XL330 资料包 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [XL330 CAD v1.1 源文件 （在新窗口打开）]",
+    "w": 148,
+    "h": 32,
+    "name": "XL330 CAD v1.1 源文件 （在新窗口打开）",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 59,
+  "svgCount": 72,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.cp-jump [本页 30 秒选路线 对比表 三条路线 不手搓的选项 诚实说明]",
+    "pos": "sticky",
+    "top": 819,
+    "h": 58
+   },
+   {
+    "el": "th.routes-table__corner [对比项]",
+    "pos": "sticky",
+    "top": 2306,
+    "h": 76
+   },
+   {
+    "el": "th [价格口径]",
+    "pos": "sticky",
+    "top": 2382,
+    "h": 68
+   },
+   {
+    "el": "th [15 颗舵机]",
+    "pos": "sticky",
+    "top": 2450,
+    "h": 46
+   },
+   {
+    "el": "th [主控]",
+    "pos": "sticky",
+    "top": 2497,
+    "h": 46
+   },
+   {
+    "el": "th [板卡与供电]",
+    "pos": "sticky",
+    "top": 2543,
+    "h": 68
+   },
+   {
+    "el": "th [舵机总线]",
+    "pos": "sticky",
+    "top": 2611,
+    "h": 68
+   },
+   {
+    "el": "th [打印与 CAD]",
+    "pos": "sticky",
+    "top": 2679,
+    "h": 68
+   },
+   {
+    "el": "th [软件与策略]",
+    "pos": "sticky",
+    "top": 2747,
+    "h": 68
+   },
+   {
+    "el": "th [实机验证]",
+    "pos": "sticky",
+    "top": 2814,
+    "h": 68
+   },
+   {
+    "el": "th [主要工作量]",
+    "pos": "sticky",
+    "top": 2882,
+    "h": 68
+   },
+   {
+    "el": "th [资料语言]",
+    "pos": "sticky",
+    "top": 2950,
+    "h": 46
+   },
+   {
+    "el": "th [适合谁]",
+    "pos": "sticky",
+    "top": 2997,
+    "h": 68
+   },
+   {
+    "el": "th [最大风险]",
+    "pos": "sticky",
+    "top": 3065,
+    "h": 67
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "routes",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "aside.routes-head__aside",
+    "div.routes-head__card",
+    "div.routes-head__grid"
+   ]
+  },
+  "shot": "X:/qa/verify-routes-768.png"
+ },
+ {
+  "title": "选路线 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 15109,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "先选路， 再动手。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "先选路， 再动手。"
+   },
+   {
+    "level": 2,
+    "text": "30 秒选路线？"
+   },
+   {
+    "level": 3,
+    "text": "你现在最想要的是什么？"
+   },
+   {
+    "level": 2,
+    "text": "一张表，看到底"
+   },
+   {
+    "level": 3,
+    "text": "¥2,969.23 大概花在哪？"
+   },
+   {
+    "level": 2,
+    "text": "三条路，逐个拆开看"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910 复刻"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 3,
+    "text": "S288 免画板路线"
+   },
+   {
+    "level": 4,
+    "text": "+ 值得做"
+   },
+   {
+    "level": 4,
+    "text": "− 先想清楚"
+   },
+   {
+    "level": 2,
+    "text": "不想手搓？也有三个选项"
+   },
+   {
+    "level": 3,
+    "text": "官方成品 MicroDuck"
+   },
+   {
+    "level": 3,
+    "text": "官方浏览器仿真"
+   },
+   {
+    "level": 3,
+    "text": "Fanduck XL330 资料包"
+   },
+   {
+    "level": 2,
+    "text": "把丑话说在前面"
+   },
+   {
+    "level": 3,
+    "text": "不是官方文档，也没有官方背书"
+   },
+   {
+    "level": 3,
+    "text": "官方开源了“大脑”和 HAT，没开源整机图纸"
+   },
+   {
+    "level": 3,
+    "text": "主推荐是第三方复刻，图纸与文档有独立许可"
+   },
+   {
+    "level": 3,
+    "text": "¥2,969.23 是一份采购记录，不是报价单"
+   },
+   {
+    "level": 3,
+    "text": "“有人跑通”不等于“你一定能跑通”"
+   },
+   {
+    "level": 3,
+    "text": "推荐飞特线，是因为它最适合“第一次”"
+   },
+   {
+    "level": 2,
+    "text": "选好了？下一步只有三件事"
+   },
+   {
+    "level": 3,
+    "text": "看九个阶段"
+   },
+   {
+    "level": 3,
+    "text": "核对 BOM 原表"
+   },
+   {
+    "level": 3,
+    "text": "先读安全红线"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-head__card-link [不确定？做 30 秒测试]",
+    "w": 142,
+    "h": 36,
+    "name": "不确定？做 30 秒测试",
+    "tag": "A"
+   },
+   {
+    "el": "a [30 秒选路线]",
+    "w": 89,
+    "h": 38,
+    "name": "30 秒选路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [对比表]",
+    "w": 60,
+    "h": 38,
+    "name": "对比表",
+    "tag": "A"
+   },
+   {
+    "el": "a [三条路线]",
+    "w": 72,
+    "h": 38,
+    "name": "三条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [不手搓的选项]",
+    "w": 96,
+    "h": 38,
+    "name": "不手搓的选项",
+    "tag": "A"
+   },
+   {
+    "el": "a [诚实说明]",
+    "w": 72,
+    "h": 38,
+    "name": "诚实说明",
+    "tag": "A"
+   },
+   {
+    "el": "h3.routes-quiz__question [你现在最想要的是什么？]",
+    "w": 332,
+    "h": 29,
+    "name": "你现在最想要的是什么？",
+    "tag": "H3"
+   },
+   {
+    "el": "a.routes-table__col-name [飞特 HD-1910 复刻]",
+    "w": 134,
+    "h": 25,
+    "name": "飞特 HD-1910 复刻",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [官方 XL330 路线]",
+    "w": 115,
+    "h": 25,
+    "name": "官方 XL330 路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.routes-table__col-name [S288 免画板路线]",
+    "w": 118,
+    "h": 25,
+    "name": "S288 免画板路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [采购清单]",
+    "w": 66,
+    "h": 23,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [复刻主仓库 （在新窗口打开）]",
+    "w": 79,
+    "h": 32,
+    "name": "复刻主仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [CAD 与 3D 打印资料 （在新窗口打开）]",
+    "w": 127,
+    "h": 32,
+    "name": "CAD 与 3D 打印资料 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [在线 BOM （在新窗口打开）]",
+    "w": 73,
+    "h": 32,
+    "name": "在线 BOM （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [3D 接线图 （在新窗口打开）]",
+    "w": 73,
+    "h": 32,
+    "name": "3D 接线图 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [烧录和第一次使用 （在新窗口打开）]",
+    "w": 115,
+    "h": 32,
+    "name": "烧录和第一次使用 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [24 页装配指导书 PDF （在新窗口打开）]",
+    "w": 134,
+    "h": 32,
+    "name": "24 页装配指导书 PDF （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [官方软件仓库 （在新窗口打开）]",
+    "w": 91,
+    "h": 32,
+    "name": "官方软件仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [官方训练 microduck_rl （在新窗口打开）]",
+    "w": 149,
+    "h": 32,
+    "name": "官方训练 microduck_rl （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [官方 RPI Robot HAT 工程 （在新窗口打开）]",
+    "w": 157,
+    "h": 32,
+    "name": "官方 RPI Robot HAT 工程 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [Fanduck XL330 资料包 （在新窗口打开）]",
+    "w": 146,
+    "h": 32,
+    "name": "Fanduck XL330 资料包 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.rd-card__link [XL330 CAD v1.1 源文件 （在新窗口打开）]",
+    "w": 148,
+    "h": 32,
+    "name": "XL330 CAD v1.1 源文件 （在新窗口打开）",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 59,
+  "svgCount": 72,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   },
+   {
+    "el": "nav.cp-jump [30 秒选路线 对比表 三条路线 不手搓的选项 诚实说明]",
+    "pos": "sticky",
+    "top": 825,
+    "h": 54
+   },
+   {
+    "el": "th.routes-table__corner [对比项]",
+    "pos": "sticky",
+    "top": 2293,
+    "h": 76
+   },
+   {
+    "el": "th [价格口径]",
+    "pos": "sticky",
+    "top": 2369,
+    "h": 68
+   },
+   {
+    "el": "th [15 颗舵机]",
+    "pos": "sticky",
+    "top": 2437,
+    "h": 46
+   },
+   {
+    "el": "th [主控]",
+    "pos": "sticky",
+    "top": 2483,
+    "h": 68
+   },
+   {
+    "el": "th [板卡与供电]",
+    "pos": "sticky",
+    "top": 2551,
+    "h": 68
+   },
+   {
+    "el": "th [舵机总线]",
+    "pos": "sticky",
+    "top": 2619,
+    "h": 68
+   },
+   {
+    "el": "th [打印与 CAD]",
+    "pos": "sticky",
+    "top": 2687,
+    "h": 68
+   },
+   {
+    "el": "th [软件与策略]",
+    "pos": "sticky",
+    "top": 2755,
+    "h": 68
+   },
+   {
+    "el": "th [实机验证]",
+    "pos": "sticky",
+    "top": 2822,
+    "h": 68
+   },
+   {
+    "el": "th [主要工作量]",
+    "pos": "sticky",
+    "top": 2890,
+    "h": 68
+   },
+   {
+    "el": "th [资料语言]",
+    "pos": "sticky",
+    "top": 2958,
+    "h": 46
+   },
+   {
+    "el": "th [适合谁]",
+    "pos": "sticky",
+    "top": 3005,
+    "h": 68
+   },
+   {
+    "el": "th [最大风险]",
+    "pos": "sticky",
+    "top": 3073,
+    "h": 67
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "routes",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "a.routes-head__card-link",
+    "div.routes-head__card"
+   ]
+  },
+  "shot": "X:/qa/verify-routes-390.png"
+ },
+ {
+  "title": "手搓步骤 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 17193,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "一步一步， 把它装出来。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "一步一步， 把它装出来。"
+   },
+   {
+    "level": 2,
+    "text": "先看懂，再决定"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "备料与下单"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "收货验收与打印"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "舵机编号与中位"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "机械装配"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "电气接线"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "烧录镜像与配网"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "标定、手柄、急停、首跑"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "从走到“活”"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "装完了，然后呢？"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [打印 / 存 PDF]",
+    "w": 132,
+    "h": 36,
+    "name": "打印 / 存 PDF",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-rail__top [↑ 回到顶部]",
+    "w": 58,
+    "h": 19,
+    "name": "↑ 回到顶部",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.chip-link [官方浏览器仿真 ↗]",
+    "w": 112,
+    "h": 29,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [复刻动作广场 ↗]",
+    "w": 101,
+    "h": 29,
+    "name": "复刻动作广场 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [B 站装配合集 ↗]",
+    "w": 100,
+    "h": 29,
+    "name": "B 站装配合集 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [复刻主仓库 ↗]",
+    "w": 90,
+    "h": 29,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [看完整路线对比 →]",
+    "w": 112,
+    "h": 29,
+    "name": "看完整路线对比 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [直接看 BOM →]",
+    "w": 96,
+    "h": 29,
+    "name": "直接看 BOM →",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [标记本阶段全部完成]",
+    "w": 149,
+    "h": 36,
+    "name": "标记本阶段全部完成",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.btn.btn--primary.btn--sm [下一阶段：备料与下单 →]",
+    "w": 181,
+    "h": 36,
+    "name": "下一阶段：备料与下单 →",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.chip-link [BOM 在线页 ↗]",
+    "w": 96,
+    "h": 29,
+    "name": "BOM 在线页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [CAD 与打印资料 ↗]",
+    "w": 115,
+    "h": 29,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [采购清单与成本计算器 →]",
+    "w": 145,
+    "h": 29,
+    "name": "采购清单与成本计算器 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [安装指导书 PDF ↗]",
+    "w": 114,
+    "h": 29,
+    "name": "安装指导书 PDF ↗",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [标记本阶段全部完成]",
+    "w": 149,
+    "h": 36,
+    "name": "标记本阶段全部完成",
+    "tag": "BUTTON"
+   }
+  ],
+  "targetCount": 90,
+  "svgCount": 97,
+  "svgBad": [],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "aside.guide-rail [STAGE INDEX 00 先看懂，再决定 30–60 分钟 · 0/7 01]",
+    "pos": "sticky",
+    "top": 564,
+    "h": 670
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "guide",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   },
+   {
+    "el": "guide-rail",
+    "top": 92,
+    "h": 670,
+    "bottom": 762
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "div.guide-page",
+    "div.container",
+    "section.phase-card"
+   ]
+  },
+  "shot": "X:/qa/verify-guide-1440.png"
+ },
+ {
+  "title": "手搓步骤 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 20050,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "一步一步， 把它装出来。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "一步一步， 把它装出来。"
+   },
+   {
+    "level": 2,
+    "text": "先看懂，再决定"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "备料与下单"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "收货验收与打印"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "舵机编号与中位"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "机械装配"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "电气接线"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "烧录镜像与配网"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "标定、手柄、急停、首跑"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "从走到“活”"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "装完了，然后呢？"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [打印 / 存 PDF]",
+    "w": 132,
+    "h": 36,
+    "name": "打印 / 存 PDF",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip.is-active [00 先看懂，再决定 0/7]",
+    "w": 142,
+    "h": 30,
+    "name": "00 先看懂，再决定 0/7",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [01 备料与下单 0/6]",
+    "w": 117,
+    "h": 30,
+    "name": "01 备料与下单 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [02 收货验收与打印 0/5]",
+    "w": 143,
+    "h": 30,
+    "name": "02 收货验收与打印 0/5",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [03 舵机编号与中位 0/5]",
+    "w": 143,
+    "h": 30,
+    "name": "03 舵机编号与中位 0/5",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [04 机械装配 0/6]",
+    "w": 108,
+    "h": 30,
+    "name": "04 机械装配 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [05 电气接线 0/7]",
+    "w": 108,
+    "h": 30,
+    "name": "05 电气接线 0/7",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [06 烧录镜像与配网 0/6]",
+    "w": 142,
+    "h": 30,
+    "name": "06 烧录镜像与配网 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [07 标定、手柄、急停、首跑 0/8]",
+    "w": 188,
+    "h": 30,
+    "name": "07 标定、手柄、急停、首跑 0/8",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [08 从走到“活” 0/6]",
+    "w": 131,
+    "h": 30,
+    "name": "08 从走到“活” 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.chip-link [官方浏览器仿真 ↗]",
+    "w": 112,
+    "h": 29,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [复刻动作广场 ↗]",
+    "w": 101,
+    "h": 29,
+    "name": "复刻动作广场 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [B 站装配合集 ↗]",
+    "w": 100,
+    "h": 29,
+    "name": "B 站装配合集 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [复刻主仓库 ↗]",
+    "w": 90,
+    "h": 29,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [看完整路线对比 →]",
+    "w": 112,
+    "h": 29,
+    "name": "看完整路线对比 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [直接看 BOM →]",
+    "w": 96,
+    "h": 29,
+    "name": "直接看 BOM →",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [标记本阶段全部完成]",
+    "w": 149,
+    "h": 36,
+    "name": "标记本阶段全部完成",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.btn.btn--primary.btn--sm [下一阶段：备料与下单 →]",
+    "w": 181,
+    "h": 36,
+    "name": "下一阶段：备料与下单 →",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.chip-link [BOM 在线页 ↗]",
+    "w": 96,
+    "h": 29,
+    "name": "BOM 在线页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [CAD 与打印资料 ↗]",
+    "w": 115,
+    "h": 29,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [采购清单与成本计算器 →]",
+    "w": 145,
+    "h": 29,
+    "name": "采购清单与成本计算器 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [安装指导书 PDF ↗]",
+    "w": 114,
+    "h": 29,
+    "name": "安装指导书 PDF ↗",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 91,
+  "svgCount": 98,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "div.guide-mobilenav [00 先看懂，再决定 0/7 01 备料与下单 0/6 02 收货验收与打印 0]",
+    "pos": "sticky",
+    "top": 723,
+    "h": 48
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "guide",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "div.guide-mobilenav__track"
+   ]
+  },
+  "shot": "X:/qa/verify-guide-768.png"
+ },
+ {
+  "title": "手搓步骤 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 28243,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "一步一步， 把它装出来。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "一步一步， 把它装出来。"
+   },
+   {
+    "level": 2,
+    "text": "先看懂，再决定"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "备料与下单"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "收货验收与打印"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "舵机编号与中位"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "机械装配"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "电气接线"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "烧录镜像与配网"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "标定、手柄、急停、首跑"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "从走到“活”"
+   },
+   {
+    "level": 3,
+    "text": "EXIT CRITERIA 完成标志"
+   },
+   {
+    "level": 3,
+    "text": "WATCH OUT 容易翻车"
+   },
+   {
+    "level": 2,
+    "text": "装完了，然后呢？"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [打印 / 存 PDF]",
+    "w": 132,
+    "h": 36,
+    "name": "打印 / 存 PDF",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip.is-active [00 先看懂，再决定 0/7]",
+    "w": 142,
+    "h": 30,
+    "name": "00 先看懂，再决定 0/7",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [01 备料与下单 0/6]",
+    "w": 117,
+    "h": 30,
+    "name": "01 备料与下单 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [02 收货验收与打印 0/5]",
+    "w": 143,
+    "h": 30,
+    "name": "02 收货验收与打印 0/5",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [03 舵机编号与中位 0/5]",
+    "w": 143,
+    "h": 30,
+    "name": "03 舵机编号与中位 0/5",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [04 机械装配 0/6]",
+    "w": 108,
+    "h": 30,
+    "name": "04 机械装配 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [05 电气接线 0/7]",
+    "w": 108,
+    "h": 30,
+    "name": "05 电气接线 0/7",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [06 烧录镜像与配网 0/6]",
+    "w": 142,
+    "h": 30,
+    "name": "06 烧录镜像与配网 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [07 标定、手柄、急停、首跑 0/8]",
+    "w": 188,
+    "h": 30,
+    "name": "07 标定、手柄、急停、首跑 0/8",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.guide-chip [08 从走到“活” 0/6]",
+    "w": 131,
+    "h": 30,
+    "name": "08 从走到“活” 0/6",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.chip-link [官方浏览器仿真 ↗]",
+    "w": 112,
+    "h": 29,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [复刻动作广场 ↗]",
+    "w": 101,
+    "h": 29,
+    "name": "复刻动作广场 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [B 站装配合集 ↗]",
+    "w": 100,
+    "h": 29,
+    "name": "B 站装配合集 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [复刻主仓库 ↗]",
+    "w": 90,
+    "h": 29,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [看完整路线对比 →]",
+    "w": 112,
+    "h": 29,
+    "name": "看完整路线对比 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [直接看 BOM →]",
+    "w": 96,
+    "h": 29,
+    "name": "直接看 BOM →",
+    "tag": "A"
+   },
+   {
+    "el": "button.btn.btn--ghost.btn--sm [标记本阶段全部完成]",
+    "w": 326,
+    "h": 36,
+    "name": "标记本阶段全部完成",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.btn.btn--primary.btn--sm [下一阶段：备料与下单 →]",
+    "w": 326,
+    "h": 36,
+    "name": "下一阶段：备料与下单 →",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.chip-link [BOM 在线页 ↗]",
+    "w": 96,
+    "h": 29,
+    "name": "BOM 在线页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [CAD 与打印资料 ↗]",
+    "w": 115,
+    "h": 29,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [采购清单与成本计算器 →]",
+    "w": 145,
+    "h": 29,
+    "name": "采购清单与成本计算器 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.chip-link [安装指导书 PDF ↗]",
+    "w": 114,
+    "h": 29,
+    "name": "安装指导书 PDF ↗",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 91,
+  "svgCount": 98,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   },
+   {
+    "el": "div.guide-mobilenav [00 先看懂，再决定 0/7 01 备料与下单 0/6 02 收货验收与打印 0]",
+    "pos": "sticky",
+    "top": 738,
+    "h": 48
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "guide",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "div.guide-mobilenav__track"
+   ]
+  },
+  "shot": "X:/qa/verify-guide-390.png"
+ },
+ {
+  "title": "采购清单 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 6993,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "采购清单。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "采购清单。"
+   },
+   {
+    "level": 2,
+    "text": "先算总账，再点清单。"
+   },
+   {
+    "level": 2,
+    "text": "舵机拿走了六成预算。"
+   },
+   {
+    "level": 2,
+    "text": "逐项勾，别凭记忆买。"
+   },
+   {
+    "level": 3,
+    "text": "NOTES 外购件口径与脚注"
+   },
+   {
+    "level": 2,
+    "text": "这份清单只适用于飞特版。"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910M 版"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 2,
+    "text": "数字是怎么对出来的。"
+   },
+   {
+    "level": 3,
+    "text": "数据来源"
+   },
+   {
+    "level": 3,
+    "text": "复算校验 全部通过"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "button.bom-reserve__preset [¥0]",
+    "w": 38,
+    "h": 40,
+    "name": "¥0",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.text-link [Fanduck ↗]",
+    "w": 60,
+    "h": 20,
+    "name": "Fanduck ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [pollen-robotics/microduck ↗]",
+    "w": 158,
+    "h": 20,
+    "name": "pollen-robotics/microduck ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [资料与版本]",
+    "w": 65,
+    "h": 21,
+    "name": "资料与版本",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 52,
+    "h": 21,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特复刻主仓库 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "飞特复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [CAD 与打印资料 ↗]",
+    "w": 109,
+    "h": 21,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 28,
+  "svgCount": 28,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "bom",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "section.bom-budget",
+    "p.bom-stat__v"
+   ]
+  },
+  "shot": "X:/qa/verify-bom-1440.png"
+ },
+ {
+  "title": "采购清单 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 14450,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "采购清单。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "采购清单。"
+   },
+   {
+    "level": 2,
+    "text": "先算总账，再点清单。"
+   },
+   {
+    "level": 2,
+    "text": "舵机拿走了六成预算。"
+   },
+   {
+    "level": 2,
+    "text": "逐项勾，别凭记忆买。"
+   },
+   {
+    "level": 3,
+    "text": "NOTES 外购件口径与脚注"
+   },
+   {
+    "level": 2,
+    "text": "这份清单只适用于飞特版。"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910M 版"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 2,
+    "text": "数字是怎么对出来的。"
+   },
+   {
+    "level": 3,
+    "text": "数据来源"
+   },
+   {
+    "level": 3,
+    "text": "复算校验 全部通过"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "button.bom-reserve__preset [¥0]",
+    "w": 38,
+    "h": 40,
+    "name": "¥0",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.text-link [Fanduck ↗]",
+    "w": 60,
+    "h": 20,
+    "name": "Fanduck ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [pollen-robotics/microduck ↗]",
+    "w": 158,
+    "h": 20,
+    "name": "pollen-robotics/microduck ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [资料与版本]",
+    "w": 65,
+    "h": 21,
+    "name": "资料与版本",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 52,
+    "h": 21,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特复刻主仓库 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "飞特复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [CAD 与打印资料 ↗]",
+    "w": 109,
+    "h": 21,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方软件仓库 ↗]",
+    "w": 94,
+    "h": 21,
+    "name": "官方软件仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方浏览器仿真 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [查看完整署名与许可 →]",
+    "w": 118,
+    "h": 17,
+    "name": "查看完整署名与许可 →",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 21,
+  "svgCount": 29,
+  "svgBad": [
+   "svg",
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "bom",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "aside.bom-snapshot",
+    "span.bom-stamp",
+    "div.bom-snapshot__foot",
+    "span.bom-snapshot__date",
+    "div.bom-head__grid"
+   ]
+  },
+  "shot": "X:/qa/verify-bom-768.png"
+ },
+ {
+  "title": "采购清单 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 15556,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "采购清单"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "采购清单"
+   },
+   {
+    "level": 2,
+    "text": "先算总账，再点清单。"
+   },
+   {
+    "level": 2,
+    "text": "舵机拿走了六成预算。"
+   },
+   {
+    "level": 2,
+    "text": "逐项勾，别凭记忆买。"
+   },
+   {
+    "level": 3,
+    "text": "NOTES 外购件口径与脚注"
+   },
+   {
+    "level": 2,
+    "text": "这份清单只适用于飞特版。"
+   },
+   {
+    "level": 3,
+    "text": "飞特 HD-1910M 版"
+   },
+   {
+    "level": 3,
+    "text": "官方 XL330 路线"
+   },
+   {
+    "level": 2,
+    "text": "数字是怎么对出来的。"
+   },
+   {
+    "level": 3,
+    "text": "数据来源"
+   },
+   {
+    "level": 3,
+    "text": "复算校验 全部通过"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "button.bom-reserve__preset [¥0]",
+    "w": 36,
+    "h": 42,
+    "name": "¥0",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.text-link [Fanduck ↗]",
+    "w": 60,
+    "h": 20,
+    "name": "Fanduck ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [pollen-robotics/microduck ↗]",
+    "w": 158,
+    "h": 20,
+    "name": "pollen-robotics/microduck ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "微鸭手搓手册",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [资料与版本]",
+    "w": 65,
+    "h": 21,
+    "name": "资料与版本",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 52,
+    "h": 21,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特复刻主仓库 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "飞特复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [CAD 与打印资料 ↗]",
+    "w": 109,
+    "h": 21,
+    "name": "CAD 与打印资料 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方软件仓库 ↗]",
+    "w": 94,
+    "h": 21,
+    "name": "官方软件仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [官方浏览器仿真 ↗]",
+    "w": 107,
+    "h": 21,
+    "name": "官方浏览器仿真 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [查看完整署名与许可 →]",
+    "w": 118,
+    "h": 17,
+    "name": "查看完整署名与许可 →",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 21,
+  "svgCount": 29,
+  "svgBad": [
+   "svg",
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "bom",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "dt.",
+    "div.",
+    "dd."
+   ]
+  },
+  "shot": "X:/qa/verify-bom-390.png"
+ },
+ {
+  "title": "接线图 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 6445,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "接线沙盘飞特 HD-1910 版"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "接线沙盘飞特 HD-1910 版"
+   },
+   {
+    "level": 2,
+    "text": "从电池到头部，10 步一步一步点亮"
+   },
+   {
+    "level": 3,
+    "text": "先看全貌，再动手"
+   },
+   {
+    "level": 2,
+    "text": "不看图也能接：文字版接线表"
+   },
+   {
+    "level": 3,
+    "text": "上电前检查清单"
+   },
+   {
+    "level": 3,
+    "text": "先断电，再动手"
+   },
+   {
+    "level": 3,
+    "text": "IMU 有两种接法，二选一，别混用"
+   },
+   {
+    "level": 3,
+    "text": "部件与接口参考：谁在哪里、接什么"
+   },
+   {
+    "level": 4,
+    "text": "NP-F550 电池"
+   },
+   {
+    "level": 4,
+    "text": "香蕉板"
+   },
+   {
+    "level": 4,
+    "text": "HUB 集线板"
+   },
+   {
+    "level": 4,
+    "text": "IMU 小板（ID 200）"
+   },
+   {
+    "level": 4,
+    "text": "右腿 10–14 / 左腿 20–24"
+   },
+   {
+    "level": 4,
+    "text": "头部串 30 → 31 → 34 → 32 → 33"
+   },
+   {
+    "level": 4,
+    "text": "RPI Robot HAT"
+   },
+   {
+    "level": 4,
+    "text": "Radxa ZERO 3W 主控"
+   },
+   {
+    "level": 4,
+    "text": "ToF（VL53L5CX）"
+   },
+   {
+    "level": 4,
+    "text": "摄像头（IMX219 160°）"
+   },
+   {
+    "level": 4,
+    "text": "扬声器（8Ω 2W）"
+   },
+   {
+    "level": 3,
+    "text": "来源与核对"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [主仓库 3D 接线图 ↗]",
+    "w": 115,
+    "h": 25,
+    "name": "主仓库 3D 接线图 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [复刻主仓库 ↗]",
+    "w": 81,
+    "h": 22,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.wiring-canvas-foot__link [对照主仓库 3D 接线图 ↗]",
+    "w": 126,
+    "h": 19,
+    "name": "对照主仓库 3D 接线图 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "button.wiring-reset [清空勾选]",
+    "w": 38,
+    "h": 40,
+    "name": "清空勾选",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.text-link [《烧录和第一次使用》 ↗]",
+    "w": 138,
+    "h": 21,
+    "name": "《烧录和第一次使用》 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [主仓库 3D 接线图（社区复刻） ↗]",
+    "w": 183,
+    "h": 21,
+    "name": "主仓库 3D 接线图（社区复刻） ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [主仓库 3D 接线图（fanhao375/microduck-replica ·]",
+    "w": 200,
+    "h": 19,
+    "name": "主仓库 3D 接线图（fanhao375/microduck",
+    "tag": "A"
+   },
+   {
+    "el": "a [步骤原文 docs/wiring3d/app.js ↗]",
+    "w": 200,
+    "h": 19,
+    "name": "步骤原文 docs/wiring3d/app.js ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [《烧录和第一次使用》 ↗]",
+    "w": 140,
+    "h": 19,
+    "name": "《烧录和第一次使用》 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特版标定文件 hd1910-calibration.option-a.toml]",
+    "w": 200,
+    "h": 19,
+    "name": "飞特版标定文件 hd1910-calibration.opt",
+    "tag": "A"
+   },
+   {
+    "el": "a [复刻主仓库 ↗]",
+    "w": 78,
+    "h": 19,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [首跑与操控 →]",
+    "w": 78,
+    "h": 26,
+    "name": "首跑与操控 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [回采购清单 →]",
+    "w": 78,
+    "h": 26,
+    "name": "回采购清单 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [装配步骤 →]",
+    "w": 65,
+    "h": 26,
+    "name": "装配步骤 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 39,
+  "svgCount": 9,
+  "svgBad": [],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "aside.wiring-rail [接线顺序 10 STEPS 全图总览 ALL ALL 全图 · 总览 先看整张接]",
+    "pos": "sticky",
+    "top": 580,
+    "h": 862
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "wiring",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   },
+   {
+    "el": "wiring-rail",
+    "top": 88,
+    "h": 862,
+    "bottom": 950
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "div.wiring-bench",
+    "rect.w-zone",
+    "text.w-board-title",
+    "rect.w-board"
+   ]
+  },
+  "shot": "X:/qa/verify-wiring-1440.png"
+ },
+ {
+  "title": "接线图 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 10349,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "接线沙盘飞特 HD-1910 版"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "接线沙盘飞特 HD-1910 版"
+   },
+   {
+    "level": 2,
+    "text": "从电池到头部，10 步一步一步点亮"
+   },
+   {
+    "level": 3,
+    "text": "先看全貌，再动手"
+   },
+   {
+    "level": 2,
+    "text": "不看图也能接：文字版接线表"
+   },
+   {
+    "level": 3,
+    "text": "上电前检查清单"
+   },
+   {
+    "level": 3,
+    "text": "先断电，再动手"
+   },
+   {
+    "level": 3,
+    "text": "IMU 有两种接法，二选一，别混用"
+   },
+   {
+    "level": 3,
+    "text": "部件与接口参考：谁在哪里、接什么"
+   },
+   {
+    "level": 4,
+    "text": "NP-F550 电池"
+   },
+   {
+    "level": 4,
+    "text": "香蕉板"
+   },
+   {
+    "level": 4,
+    "text": "HUB 集线板"
+   },
+   {
+    "level": 4,
+    "text": "IMU 小板（ID 200）"
+   },
+   {
+    "level": 4,
+    "text": "右腿 10–14 / 左腿 20–24"
+   },
+   {
+    "level": 4,
+    "text": "头部串 30 → 31 → 34 → 32 → 33"
+   },
+   {
+    "level": 4,
+    "text": "RPI Robot HAT"
+   },
+   {
+    "level": 4,
+    "text": "Radxa ZERO 3W 主控"
+   },
+   {
+    "level": 4,
+    "text": "ToF（VL53L5CX）"
+   },
+   {
+    "level": 4,
+    "text": "摄像头（IMX219 160°）"
+   },
+   {
+    "level": 4,
+    "text": "扬声器（8Ω 2W）"
+   },
+   {
+    "level": 3,
+    "text": "来源与核对"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [主仓库 3D 接线图 ↗]",
+    "w": 115,
+    "h": 25,
+    "name": "主仓库 3D 接线图 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [复刻主仓库 ↗]",
+    "w": 81,
+    "h": 22,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.wiring-canvas-foot__link [对照主仓库 3D 接线图 ↗]",
+    "w": 126,
+    "h": 19,
+    "name": "对照主仓库 3D 接线图 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "button.wiring-reset [清空勾选]",
+    "w": 38,
+    "h": 40,
+    "name": "清空勾选",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.text-link [《烧录和第一次使用》 ↗]",
+    "w": 138,
+    "h": 21,
+    "name": "《烧录和第一次使用》 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [主仓库 3D 接线图（社区复刻） ↗]",
+    "w": 183,
+    "h": 21,
+    "name": "主仓库 3D 接线图（社区复刻） ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [主仓库 3D 接线图（fanhao375/microduck-replica ·]",
+    "w": 200,
+    "h": 19,
+    "name": "主仓库 3D 接线图（fanhao375/microduck",
+    "tag": "A"
+   },
+   {
+    "el": "a [步骤原文 docs/wiring3d/app.js ↗]",
+    "w": 200,
+    "h": 19,
+    "name": "步骤原文 docs/wiring3d/app.js ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [《烧录和第一次使用》 ↗]",
+    "w": 140,
+    "h": 19,
+    "name": "《烧录和第一次使用》 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特版标定文件 hd1910-calibration.option-a.toml]",
+    "w": 200,
+    "h": 19,
+    "name": "飞特版标定文件 hd1910-calibration.opt",
+    "tag": "A"
+   },
+   {
+    "el": "a [复刻主仓库 ↗]",
+    "w": 78,
+    "h": 19,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [首跑与操控 →]",
+    "w": 78,
+    "h": 26,
+    "name": "首跑与操控 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [回采购清单 →]",
+    "w": 78,
+    "h": 26,
+    "name": "回采购清单 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [装配步骤 →]",
+    "w": 65,
+    "h": 26,
+    "name": "装配步骤 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 32,
+  "svgCount": 10,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "wiring",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "aside.wiring-rail"
+   ]
+  },
+  "shot": "X:/qa/verify-wiring-768.png"
+ },
+ {
+  "title": "接线图 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 11282,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "接线沙盘 飞特 HD-1910 版"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "接线沙盘 飞特 HD-1910 版"
+   },
+   {
+    "level": 2,
+    "text": "从电池到头部，10 步一步一步点亮"
+   },
+   {
+    "level": 3,
+    "text": "先看全貌，再动手"
+   },
+   {
+    "level": 2,
+    "text": "不看图也能接：文字版接线表"
+   },
+   {
+    "level": 3,
+    "text": "上电前检查清单"
+   },
+   {
+    "level": 3,
+    "text": "先断电，再动手"
+   },
+   {
+    "level": 3,
+    "text": "IMU 有两种接法，二选一，别混用"
+   },
+   {
+    "level": 3,
+    "text": "部件与接口参考：谁在哪里、接什么"
+   },
+   {
+    "level": 4,
+    "text": "NP-F550 电池"
+   },
+   {
+    "level": 4,
+    "text": "香蕉板"
+   },
+   {
+    "level": 4,
+    "text": "HUB 集线板"
+   },
+   {
+    "level": 4,
+    "text": "IMU 小板（ID 200）"
+   },
+   {
+    "level": 4,
+    "text": "右腿 10–14 / 左腿 20–24"
+   },
+   {
+    "level": 4,
+    "text": "头部串 30 → 31 → 34 → 32 → 33"
+   },
+   {
+    "level": 4,
+    "text": "RPI Robot HAT"
+   },
+   {
+    "level": 4,
+    "text": "Radxa ZERO 3W 主控"
+   },
+   {
+    "level": 4,
+    "text": "ToF（VL53L5CX）"
+   },
+   {
+    "level": 4,
+    "text": "摄像头（IMX219 160°）"
+   },
+   {
+    "level": 4,
+    "text": "扬声器（8Ω 2W）"
+   },
+   {
+    "level": 3,
+    "text": "来源与核对"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [主仓库 3D 接线图 ↗]",
+    "w": 115,
+    "h": 25,
+    "name": "主仓库 3D 接线图 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [复刻主仓库 ↗]",
+    "w": 81,
+    "h": 22,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.wiring-canvas-foot__link [对照主仓库 3D 接线图 ↗]",
+    "w": 115,
+    "h": 18,
+    "name": "对照主仓库 3D 接线图 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "button.wiring-reset [清空勾选]",
+    "w": 38,
+    "h": 36,
+    "name": "清空勾选",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.text-link [《烧录和第一次使用》 ↗]",
+    "w": 138,
+    "h": 21,
+    "name": "《烧录和第一次使用》 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [主仓库 3D 接线图（社区复刻） ↗]",
+    "w": 183,
+    "h": 21,
+    "name": "主仓库 3D 接线图（社区复刻） ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [主仓库 3D 接线图（fanhao375/microduck-replica ·]",
+    "w": 200,
+    "h": 19,
+    "name": "主仓库 3D 接线图（fanhao375/microduck",
+    "tag": "A"
+   },
+   {
+    "el": "a [步骤原文 docs/wiring3d/app.js ↗]",
+    "w": 200,
+    "h": 19,
+    "name": "步骤原文 docs/wiring3d/app.js ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [《烧录和第一次使用》 ↗]",
+    "w": 140,
+    "h": 19,
+    "name": "《烧录和第一次使用》 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a [飞特版标定文件 hd1910-calibration.option-a.toml]",
+    "w": 200,
+    "h": 19,
+    "name": "飞特版标定文件 hd1910-calibration.opt",
+    "tag": "A"
+   },
+   {
+    "el": "a [复刻主仓库 ↗]",
+    "w": 78,
+    "h": 19,
+    "name": "复刻主仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [首跑与操控 →]",
+    "w": 78,
+    "h": 26,
+    "name": "首跑与操控 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [回采购清单 →]",
+    "w": 78,
+    "h": 26,
+    "name": "回采购清单 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link.text-link--arrow [装配步骤 →]",
+    "w": 65,
+    "h": 26,
+    "name": "装配步骤 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "微鸭手搓手册",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   },
+   {
+    "el": "a [九个阶段路线图]",
+    "w": 91,
+    "h": 21,
+    "name": "九个阶段路线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [采购清单与预算]",
+    "w": 91,
+    "h": 21,
+    "name": "采购清单与预算",
+    "tag": "A"
+   },
+   {
+    "el": "a [交互式接线图]",
+    "w": 78,
+    "h": 21,
+    "name": "交互式接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a [烧录、标定与首跑]",
+    "w": 104,
+    "h": 21,
+    "name": "烧录、标定与首跑",
+    "tag": "A"
+   },
+   {
+    "el": "a [翻车急救]",
+    "w": 52,
+    "h": 21,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 52,
+    "h": 21,
+    "name": "安全红线",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 32,
+  "svgCount": 10,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 2,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "wiring",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "span.eyebrow__num",
+    "p.eyebrow",
+    "div."
+   ]
+  },
+  "shot": "X:/qa/verify-wiring-390.png"
+ },
+ {
+  "title": "首跑与操控 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 13150,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "首跑与操控"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "首跑与操控"
+   },
+   {
+    "level": 2,
+    "text": "开跑前，先核对这几件事"
+   },
+   {
+    "level": 3,
+    "text": "这张卡只认一个组合：飞特 HD-1910 + Radxa ZERO 3W"
+   },
+   {
+    "level": 3,
+    "text": "IMU：二选一，而且要在第一次开机前接好"
+   },
+   {
+    "level": 4,
+    "text": "IMU 模块直连主板"
+   },
+   {
+    "level": 4,
+    "text": "舵机总线上的 IMU 小板"
+   },
+   {
+    "level": 2,
+    "text": "下载、核对、烧卡"
+   },
+   {
+    "level": 3,
+    "text": "下载整卡镜像和校验文件"
+   },
+   {
+    "level": 3,
+    "text": "核对 SHA-256（可以跳过，但出了怪问题先查这个）"
+   },
+   {
+    "level": 3,
+    "text": "写进 SD 卡"
+   },
+   {
+    "level": 3,
+    "text": "Windows 弹「需要格式化」？点取消"
+   },
+   {
+    "level": 2,
+    "text": "第一次开机：3 分钟、一个热点、一次配网"
+   },
+   {
+    "level": 3,
+    "text": "插卡、上电"
+   },
+   {
+    "level": 3,
+    "text": "等 3 分钟左右 扩 SD 空间 起名 duck-xxxx 认 IMU"
+   },
+   {
+    "level": 3,
+    "text": "连上鸭子的热点"
+   },
+   {
+    "level": 3,
+    "text": "手机浏览器打开 Studio"
+   },
+   {
+    "level": 3,
+    "text": "在「连 WiFi」卡片里配网"
+   },
+   {
+    "level": 3,
+    "text": "手机会断开，这是正常的"
+   },
+   {
+    "level": 3,
+    "text": "连着家里 WiFi，用哪个地址打开 Studio？"
+   },
+   {
+    "level": 4,
+    "text": "Windows 电脑"
+   },
+   {
+    "level": 4,
+    "text": "苹果手机、Mac"
+   },
+   {
+    "level": 4,
+    "text": "安卓手机，或上面都打不开"
+   },
+   {
+    "level": 4,
+    "text": "电脑开着 Clash 之类的代理？"
+   },
+   {
+    "level": 2,
+    "text": "Studio 上手清单：6 步，从零位到走路"
+   },
+   {
+    "level": 3,
+    "text": "舵机零位"
+   },
+   {
+    "level": 3,
+    "text": "IMU 方向"
+   },
+   {
+    "level": 3,
+    "text": "写进主程序"
+   },
+   {
+    "level": 3,
+    "text": "配手柄"
+   },
+   {
+    "level": 3,
+    "text": "测急停"
+   },
+   {
+    "level": 3,
+    "text": "站起来、走几步"
+   },
+   {
+    "level": 2,
+    "text": "手柄：先记三个键，其余慢慢来"
+   },
+   {
+    "level": 3,
+    "text": "站起来 / 走"
+   },
+   {
+    "level": 3,
+    "text": "急停（马上卸力）"
+   },
+   {
+    "level": 3,
+    "text": "坐下 + 卸力 + 关机"
+   },
+   {
+    "level": 2,
+    "text": "安全与急停：先学会让它软下来"
+   },
+   {
+    "level": 3,
+    "text": "红色「卸力」/ 空格键"
+   },
+   {
+    "level": 3,
+    "text": "短按 Select"
+   },
+   {
+    "level": 3,
+    "text": "按住 Select 2 秒"
+   },
+   {
+    "level": 3,
+    "text": "摔倒以后，不会自动卸力"
+   },
+   {
+    "level": 3,
+    "text": "低电量只警告，不会自动关机"
+   },
+   {
+    "level": 4,
+    "text": "写主程序会重启"
+   },
+   {
+    "level": 4,
+    "text": "标定模式站姿不管平衡"
+   },
+   {
+    "level": 4,
+    "text": "试动作先清场"
+   },
+   {
+    "level": 4,
+    "text": "外面演示前先设登录密码"
+   },
+   {
+    "level": 2,
+    "text": "首跑故障速查：按症状找"
+   },
+   {
+    "level": 3,
+    "text": "看不到 Microduck-xxxx 热点"
+   },
+   {
+    "level": 3,
+    "text": "页面打不开"
+   },
+   {
+    "level": 3,
+    "text": "电脑开着 Clash 之类的代理，打不开或报 502"
+   },
+   {
+    "level": 3,
+    "text": "IMU 那一步说「主程序还没报用的是哪颗 IMU」"
+   },
+   {
+    "level": 3,
+    "text": "密码填错，或者鸭子没连上"
+   },
+   {
+    "level": 3,
+    "text": "配完网，手机突然断开了"
+   },
+   {
+    "level": 3,
+    "text": "还是不行？导出诊断包"
+   },
+   {
+    "level": 2,
+    "text": "更新、许可与跑通之后"
+   },
+   {
+    "level": 3,
+    "text": "最新正式软件：2026.12.9"
+   },
+   {
+    "level": 3,
+    "text": "镜像免费，只供个人学习和非商业复刻。"
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [看三条路线 →]",
+    "w": 75,
+    "h": 20,
+    "name": "看三条路线 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [A7Z 烧录与配网说明 →]",
+    "w": 124,
+    "h": 20,
+    "name": "A7Z 烧录与配网说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Orange Pi 说明 →]",
+    "w": 99,
+    "h": 20,
+    "name": "Orange Pi 说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [接线图]",
+    "w": 42,
+    "h": 25,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [1104 整卡镜像发布页]",
+    "w": 129,
+    "h": 25,
+    "name": "1104 整卡镜像发布页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [balenaEtcher]",
+    "w": 88,
+    "h": 25,
+    "name": "balenaEtcher",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Raspberry Pi Imager]",
+    "w": 135,
+    "h": 25,
+    "name": "Raspberry Pi Imager",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [/usr/share/doc/microduck/模型说明.txt]",
+    "w": 207,
+    "h": 18,
+    "name": "/usr/share/doc/microduck/模型说明.",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.9 发布说明 →]",
+    "w": 123,
+    "h": 21,
+    "name": "2026.12.9 发布说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.3 发布说明 →]",
+    "w": 123,
+    "h": 21,
+    "name": "2026.12.3 发布说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [原版 1104 原卡准备说明 →]",
+    "w": 145,
+    "h": 21,
+    "name": "原版 1104 原卡准备说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [licenses.txt · 许可清单 →]",
+    "w": 335,
+    "h": 21,
+    "name": "licenses.txt · 许可清单 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [models.txt · 模型 →]",
+    "w": 335,
+    "h": 21,
+    "name": "models.txt · 模型 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [third-party.txt · 第三方组件 →]",
+    "w": 335,
+    "h": 21,
+    "name": "third-party.txt · 第三方组件 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Studio 离线说明 →]",
+    "w": 104,
+    "h": 21,
+    "noname": true
+   }
+  ],
+  "targetCount": 45,
+  "svgCount": 29,
+  "svgBad": [
+   "svg",
+   "svg [STOP]"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 4,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "aside.sw-toc [本页目录 CONTENTS 01 开跑前检查 02 下载与烧卡 03 首次开机配]",
+    "pos": "sticky",
+    "top": 622,
+    "h": 528
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "software",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   },
+   {
+    "el": "sw-toc",
+    "top": 96,
+    "h": 528,
+    "bottom": 624
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "div.sw-page",
+    "div.container",
+    "section.sw-sec"
+   ]
+  },
+  "shot": "X:/qa/verify-software-1440.png"
+ },
+ {
+  "title": "首跑与操控 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 15136,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "首跑与操控"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "首跑与操控"
+   },
+   {
+    "level": 2,
+    "text": "开跑前，先核对这几件事"
+   },
+   {
+    "level": 3,
+    "text": "这张卡只认一个组合：飞特 HD-1910 + Radxa ZERO 3W"
+   },
+   {
+    "level": 3,
+    "text": "IMU：二选一，而且要在第一次开机前接好"
+   },
+   {
+    "level": 4,
+    "text": "IMU 模块直连主板"
+   },
+   {
+    "level": 4,
+    "text": "舵机总线上的 IMU 小板"
+   },
+   {
+    "level": 2,
+    "text": "下载、核对、烧卡"
+   },
+   {
+    "level": 3,
+    "text": "下载整卡镜像和校验文件"
+   },
+   {
+    "level": 3,
+    "text": "核对 SHA-256（可以跳过，但出了怪问题先查这个）"
+   },
+   {
+    "level": 3,
+    "text": "写进 SD 卡"
+   },
+   {
+    "level": 3,
+    "text": "Windows 弹「需要格式化」？点取消"
+   },
+   {
+    "level": 2,
+    "text": "第一次开机：3 分钟、一个热点、一次配网"
+   },
+   {
+    "level": 3,
+    "text": "插卡、上电"
+   },
+   {
+    "level": 3,
+    "text": "等 3 分钟左右 扩 SD 空间 起名 duck-xxxx 认 IMU"
+   },
+   {
+    "level": 3,
+    "text": "连上鸭子的热点"
+   },
+   {
+    "level": 3,
+    "text": "手机浏览器打开 Studio"
+   },
+   {
+    "level": 3,
+    "text": "在「连 WiFi」卡片里配网"
+   },
+   {
+    "level": 3,
+    "text": "手机会断开，这是正常的"
+   },
+   {
+    "level": 3,
+    "text": "连着家里 WiFi，用哪个地址打开 Studio？"
+   },
+   {
+    "level": 4,
+    "text": "Windows 电脑"
+   },
+   {
+    "level": 4,
+    "text": "苹果手机、Mac"
+   },
+   {
+    "level": 4,
+    "text": "安卓手机，或上面都打不开"
+   },
+   {
+    "level": 4,
+    "text": "电脑开着 Clash 之类的代理？"
+   },
+   {
+    "level": 2,
+    "text": "Studio 上手清单：6 步，从零位到走路"
+   },
+   {
+    "level": 3,
+    "text": "舵机零位"
+   },
+   {
+    "level": 3,
+    "text": "IMU 方向"
+   },
+   {
+    "level": 3,
+    "text": "写进主程序"
+   },
+   {
+    "level": 3,
+    "text": "配手柄"
+   },
+   {
+    "level": 3,
+    "text": "测急停"
+   },
+   {
+    "level": 3,
+    "text": "站起来、走几步"
+   },
+   {
+    "level": 2,
+    "text": "手柄：先记三个键，其余慢慢来"
+   },
+   {
+    "level": 3,
+    "text": "站起来 / 走"
+   },
+   {
+    "level": 3,
+    "text": "急停（马上卸力）"
+   },
+   {
+    "level": 3,
+    "text": "坐下 + 卸力 + 关机"
+   },
+   {
+    "level": 2,
+    "text": "安全与急停：先学会让它软下来"
+   },
+   {
+    "level": 3,
+    "text": "红色「卸力」/ 空格键"
+   },
+   {
+    "level": 3,
+    "text": "短按 Select"
+   },
+   {
+    "level": 3,
+    "text": "按住 Select 2 秒"
+   },
+   {
+    "level": 3,
+    "text": "摔倒以后，不会自动卸力"
+   },
+   {
+    "level": 3,
+    "text": "低电量只警告，不会自动关机"
+   },
+   {
+    "level": 4,
+    "text": "写主程序会重启"
+   },
+   {
+    "level": 4,
+    "text": "标定模式站姿不管平衡"
+   },
+   {
+    "level": 4,
+    "text": "试动作先清场"
+   },
+   {
+    "level": 4,
+    "text": "外面演示前先设登录密码"
+   },
+   {
+    "level": 2,
+    "text": "首跑故障速查：按症状找"
+   },
+   {
+    "level": 3,
+    "text": "看不到 Microduck-xxxx 热点"
+   },
+   {
+    "level": 3,
+    "text": "页面打不开"
+   },
+   {
+    "level": 3,
+    "text": "电脑开着 Clash 之类的代理，打不开或报 502"
+   },
+   {
+    "level": 3,
+    "text": "IMU 那一步说「主程序还没报用的是哪颗 IMU」"
+   },
+   {
+    "level": 3,
+    "text": "密码填错，或者鸭子没连上"
+   },
+   {
+    "level": 3,
+    "text": "配完网，手机突然断开了"
+   },
+   {
+    "level": 3,
+    "text": "还是不行？导出诊断包"
+   },
+   {
+    "level": 2,
+    "text": "更新、许可与跑通之后"
+   },
+   {
+    "level": 3,
+    "text": "最新正式软件：2026.12.9"
+   },
+   {
+    "level": 3,
+    "text": "镜像免费，只供个人学习和非商业复刻。"
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [看三条路线 →]",
+    "w": 75,
+    "h": 20,
+    "name": "看三条路线 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [A7Z 烧录与配网说明 →]",
+    "w": 124,
+    "h": 20,
+    "name": "A7Z 烧录与配网说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Orange Pi 说明 →]",
+    "w": 99,
+    "h": 20,
+    "name": "Orange Pi 说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [接线图]",
+    "w": 42,
+    "h": 25,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [1104 整卡镜像发布页]",
+    "w": 129,
+    "h": 25,
+    "name": "1104 整卡镜像发布页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [balenaEtcher]",
+    "w": 88,
+    "h": 25,
+    "name": "balenaEtcher",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Raspberry Pi Imager]",
+    "w": 135,
+    "h": 25,
+    "name": "Raspberry Pi Imager",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [/usr/share/doc/microduck/模型说明.txt]",
+    "w": 207,
+    "h": 18,
+    "name": "/usr/share/doc/microduck/模型说明.",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.9 发布说明 →]",
+    "w": 123,
+    "h": 21,
+    "name": "2026.12.9 发布说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.3 发布说明 →]",
+    "w": 123,
+    "h": 21,
+    "name": "2026.12.3 发布说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [原版 1104 原卡准备说明 →]",
+    "w": 145,
+    "h": 21,
+    "name": "原版 1104 原卡准备说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [licenses.txt · 许可清单 →]",
+    "w": 666,
+    "h": 21,
+    "name": "licenses.txt · 许可清单 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [models.txt · 模型 →]",
+    "w": 666,
+    "h": 21,
+    "name": "models.txt · 模型 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [third-party.txt · 第三方组件 →]",
+    "w": 666,
+    "h": 21,
+    "name": "third-party.txt · 第三方组件 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Studio 离线说明 →]",
+    "w": 104,
+    "h": 21,
+    "noname": true
+   },
+   {
+    "el": "a.text-link [原始指南：烧录和第一次使用 ↗]",
+    "w": 164,
+    "h": 20,
+    "name": "原始指南：烧录和第一次使用 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [1104 整卡镜像发布页 ↗]",
+    "w": 124,
+    "h": 20,
+    "name": "1104 整卡镜像发布页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.9 软件发布页 ↗]",
+    "w": 129,
+    "h": 20,
+    "name": "2026.12.9 软件发布页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.3 软件发布页 ↗]",
+    "w": 129,
+    "h": 20,
+    "name": "2026.12.3 软件发布页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [复刻仓库 ↗]",
+    "w": 60,
+    "h": 20,
+    "name": "复刻仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "微鸭手搓手册 MICRODUCK FIELD MANUAL",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 38,
+  "svgCount": 29,
+  "svgBad": [
+   "svg",
+   "svg",
+   "svg [STOP]"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 4,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.sw-tocbar [01 开跑前检查 02 下载与烧卡 03 首次开机配网 04 上手清单 05 手]",
+    "pos": "sticky",
+    "top": 871,
+    "h": 61
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "software",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   },
+   {
+    "el": "sw-tocbar",
+    "top": 171,
+    "h": 61,
+    "bottom": 232
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 232,
+   "hits": [
+    "div.container"
+   ]
+  },
+  "shot": "X:/qa/verify-software-768.png"
+ },
+ {
+  "title": "首跑与操控 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 19940,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "首跑与操控"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "首跑与操控"
+   },
+   {
+    "level": 2,
+    "text": "开跑前，先核对这几件事"
+   },
+   {
+    "level": 3,
+    "text": "这张卡只认一个组合：飞特 HD-1910 + Radxa ZERO 3W"
+   },
+   {
+    "level": 3,
+    "text": "IMU：二选一，而且要在第一次开机前接好"
+   },
+   {
+    "level": 4,
+    "text": "IMU 模块直连主板"
+   },
+   {
+    "level": 4,
+    "text": "舵机总线上的 IMU 小板"
+   },
+   {
+    "level": 2,
+    "text": "下载、核对、烧卡"
+   },
+   {
+    "level": 3,
+    "text": "下载整卡镜像和校验文件"
+   },
+   {
+    "level": 3,
+    "text": "核对 SHA-256（可以跳过，但出了怪问题先查这个）"
+   },
+   {
+    "level": 3,
+    "text": "写进 SD 卡"
+   },
+   {
+    "level": 3,
+    "text": "Windows 弹「需要格式化」？点取消"
+   },
+   {
+    "level": 2,
+    "text": "第一次开机：3 分钟、一个热点、一次配网"
+   },
+   {
+    "level": 3,
+    "text": "插卡、上电"
+   },
+   {
+    "level": 3,
+    "text": "等 3 分钟左右 扩 SD 空间 起名 duck-xxxx 认 IMU"
+   },
+   {
+    "level": 3,
+    "text": "连上鸭子的热点"
+   },
+   {
+    "level": 3,
+    "text": "手机浏览器打开 Studio"
+   },
+   {
+    "level": 3,
+    "text": "在「连 WiFi」卡片里配网"
+   },
+   {
+    "level": 3,
+    "text": "手机会断开，这是正常的"
+   },
+   {
+    "level": 3,
+    "text": "连着家里 WiFi，用哪个地址打开 Studio？"
+   },
+   {
+    "level": 4,
+    "text": "Windows 电脑"
+   },
+   {
+    "level": 4,
+    "text": "苹果手机、Mac"
+   },
+   {
+    "level": 4,
+    "text": "安卓手机，或上面都打不开"
+   },
+   {
+    "level": 4,
+    "text": "电脑开着 Clash 之类的代理？"
+   },
+   {
+    "level": 2,
+    "text": "Studio 上手清单：6 步，从零位到走路"
+   },
+   {
+    "level": 3,
+    "text": "舵机零位"
+   },
+   {
+    "level": 3,
+    "text": "IMU 方向"
+   },
+   {
+    "level": 3,
+    "text": "写进主程序"
+   },
+   {
+    "level": 3,
+    "text": "配手柄"
+   },
+   {
+    "level": 3,
+    "text": "测急停"
+   },
+   {
+    "level": 3,
+    "text": "站起来、走几步"
+   },
+   {
+    "level": 2,
+    "text": "手柄：先记三个键，其余慢慢来"
+   },
+   {
+    "level": 3,
+    "text": "站起来 / 走"
+   },
+   {
+    "level": 3,
+    "text": "急停（马上卸力）"
+   },
+   {
+    "level": 3,
+    "text": "坐下 + 卸力 + 关机"
+   },
+   {
+    "level": 2,
+    "text": "安全与急停：先学会让它软下来"
+   },
+   {
+    "level": 3,
+    "text": "红色「卸力」/ 空格键"
+   },
+   {
+    "level": 3,
+    "text": "短按 Select"
+   },
+   {
+    "level": 3,
+    "text": "按住 Select 2 秒"
+   },
+   {
+    "level": 3,
+    "text": "摔倒以后，不会自动卸力"
+   },
+   {
+    "level": 3,
+    "text": "低电量只警告，不会自动关机"
+   },
+   {
+    "level": 4,
+    "text": "写主程序会重启"
+   },
+   {
+    "level": 4,
+    "text": "标定模式站姿不管平衡"
+   },
+   {
+    "level": 4,
+    "text": "试动作先清场"
+   },
+   {
+    "level": 4,
+    "text": "外面演示前先设登录密码"
+   },
+   {
+    "level": 2,
+    "text": "首跑故障速查：按症状找"
+   },
+   {
+    "level": 3,
+    "text": "看不到 Microduck-xxxx 热点"
+   },
+   {
+    "level": 3,
+    "text": "页面打不开"
+   },
+   {
+    "level": 3,
+    "text": "电脑开着 Clash 之类的代理，打不开或报 502"
+   },
+   {
+    "level": 3,
+    "text": "IMU 那一步说「主程序还没报用的是哪颗 IMU」"
+   },
+   {
+    "level": 3,
+    "text": "密码填错，或者鸭子没连上"
+   },
+   {
+    "level": 3,
+    "text": "配完网，手机突然断开了"
+   },
+   {
+    "level": 3,
+    "text": "还是不行？导出诊断包"
+   },
+   {
+    "level": 2,
+    "text": "更新、许可与跑通之后"
+   },
+   {
+    "level": 3,
+    "text": "最新正式软件：2026.12.9"
+   },
+   {
+    "level": 3,
+    "text": "镜像免费，只供个人学习和非商业复刻。"
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 4,
+    "text": ""
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [看三条路线 →]",
+    "w": 75,
+    "h": 20,
+    "name": "看三条路线 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [A7Z 烧录与配网说明 →]",
+    "w": 124,
+    "h": 20,
+    "name": "A7Z 烧录与配网说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Orange Pi 说明 →]",
+    "w": 99,
+    "h": 20,
+    "name": "Orange Pi 说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [接线图]",
+    "w": 42,
+    "h": 25,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [1104 整卡镜像发布页]",
+    "w": 129,
+    "h": 25,
+    "name": "1104 整卡镜像发布页",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [balenaEtcher]",
+    "w": 88,
+    "h": 25,
+    "name": "balenaEtcher",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Raspberry Pi Imager]",
+    "w": 135,
+    "h": 25,
+    "name": "Raspberry Pi Imager",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [/usr/share/doc/microduck/模型说明.txt]",
+    "w": 207,
+    "h": 18,
+    "name": "/usr/share/doc/microduck/模型说明.",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.9 发布说明 →]",
+    "w": 123,
+    "h": 21,
+    "name": "2026.12.9 发布说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.3 发布说明 →]",
+    "w": 123,
+    "h": 21,
+    "name": "2026.12.3 发布说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [原版 1104 原卡准备说明 →]",
+    "w": 145,
+    "h": 21,
+    "name": "原版 1104 原卡准备说明 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [licenses.txt · 许可清单 →]",
+    "w": 328,
+    "h": 21,
+    "name": "licenses.txt · 许可清单 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [models.txt · 模型 →]",
+    "w": 328,
+    "h": 21,
+    "name": "models.txt · 模型 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [third-party.txt · 第三方组件 →]",
+    "w": 328,
+    "h": 21,
+    "name": "third-party.txt · 第三方组件 →",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [Studio 离线说明 →]",
+    "w": 104,
+    "h": 21,
+    "noname": true
+   },
+   {
+    "el": "a.text-link [原始指南：烧录和第一次使用 ↗]",
+    "w": 164,
+    "h": 20,
+    "name": "原始指南：烧录和第一次使用 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [1104 整卡镜像发布页 ↗]",
+    "w": 124,
+    "h": 20,
+    "name": "1104 整卡镜像发布页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.9 软件发布页 ↗]",
+    "w": 129,
+    "h": 20,
+    "name": "2026.12.9 软件发布页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [2026.12.3 软件发布页 ↗]",
+    "w": 129,
+    "h": 20,
+    "name": "2026.12.3 软件发布页 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.text-link [复刻仓库 ↗]",
+    "w": 60,
+    "h": 20,
+    "name": "复刻仓库 ↗",
+    "tag": "A"
+   },
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "微鸭手搓手册",
+    "tag": "A"
+   },
+   {
+    "el": "a [选一条路线]",
+    "w": 65,
+    "h": 21,
+    "name": "选一条路线",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 38,
+  "svgCount": 29,
+  "svgBad": [
+   "svg",
+   "svg",
+   "svg [STOP]"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 4,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   },
+   {
+    "el": "nav.sw-tocbar [01 开跑前检查 02 下载与烧卡 03 首次开机配网 04 上手清单 05 手]",
+    "pos": "sticky",
+    "top": 926,
+    "h": 61
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "software",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   },
+   {
+    "el": "sw-tocbar",
+    "top": 226,
+    "h": 61,
+    "bottom": 287
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 287,
+   "hits": [
+    "div.container"
+   ]
+  },
+  "shot": "X:/qa/verify-software-390.png"
+ },
+ {
+  "title": "翻车急救 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 10431,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "翻车了？ 先别拆。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "翻车了？ 先别拆。"
+   },
+   {
+    "level": 2,
+    "text": "先看这 9 条：新手最容易翻的车"
+   },
+   {
+    "level": 2,
+    "text": "按现象搜，或按阶段筛"
+   },
+   {
+    "level": 3,
+    "text": "采购 SOURCING"
+   },
+   {
+    "level": 3,
+    "text": "电池买成 NP-F970：装不进去，还重得离谱"
+   },
+   {
+    "level": 3,
+    "text": "ToF 买错型号：L0X 不认，L7CX 固件不认，L8CX 大板装不进"
+   },
+   {
+    "level": 3,
+    "text": "舵机别买错：HD-1910 才配飞特版，脚序和 XL330 相反"
+   },
+   {
+    "level": 3,
+    "text": "只按 BOM 备钱：工具、充电器、螺纹胶和运费都还没算"
+   },
+   {
+    "level": 3,
+    "text": "URT2 调试板插不上飞特线：2.0 mm 线对不上 TTL 口"
+   },
+   {
+    "level": 3,
+    "text": "打印 PRINTING"
+   },
+   {
+    "level": 3,
+    "text": "打印件混版本：飞特版和 XL330 版的配合件不能混用"
+   },
+   {
+    "level": 3,
+    "text": "直接按 3MF 预设切片：打印机、喷嘴和耗材都不是你的"
+   },
+   {
+    "level": 3,
+    "text": "软嘴和软下巴打成硬 PLA：BOM 写了建议 TPU"
+   },
+   {
+    "level": 3,
+    "text": "轮滑件按 BOM 材料栏打 PLA：合体轮胎其实要 TPU"
+   },
+   {
+    "level": 3,
+    "text": "装配 ASSEMBLY"
+   },
+   {
+    "level": 3,
+    "text": "新舵机出厂 ID 全是 1：15 颗一起接，分不清谁是谁"
+   },
+   {
+    "level": 3,
+    "text": "先锁紧再归中 / 螺丝一次拧死：行程偏移、塑料件变形"
+   },
+   {
+    "level": 3,
+    "text": "左右件装反、线被外壳夹住：合壳前没试，合壳后返工"
+   },
+   {
+    "level": 3,
+    "text": "接线 WIRING"
+   },
+   {
+    "level": 3,
+    "text": "ToF 接 J5 线序对不上：丝印 VCC 在前，J5 是 GND 在前"
+   },
+   {
+    "level": 3,
+    "text": "摄像头排线插进去了却没画面：两端触点都要对"
+   },
+   {
+    "level": 3,
+    "text": "舵机总线串联顺序错：整条链不通或某颗不应答"
+   },
+   {
+    "level": 3,
+    "text": "两种 IMU 不要混用：小板和 I²C 模块只能二选一"
+   },
+   {
+    "level": 3,
+    "text": "香蕉板 → HUB 电源焊反 / 线太细：短路或走路掉电"
+   },
+   {
+    "level": 3,
+    "text": "软件 SOFTWARE"
+   },
+   {
+    "level": 3,
+    "text": "镜像刷错板 / 刷错舵机版本：烧完不开机或舵机不动"
+   },
+   {
+    "level": 3,
+    "text": "烧卡后点了“格式化” / 没核对哈希：启动异常还找不到原因"
+   },
+   {
+    "level": 3,
+    "text": "Studio 打不开：热点、IP、代理和 .local 总有一个在坑你"
+   },
+   {
+    "level": 3,
+    "text": "手柄配上了却不动 / 很快断开：先看档位，再看是不是换过卡"
+   },
+   {
+    "level": 3,
+    "text": "首跑 FIRST RUN"
+   },
+   {
+    "level": 3,
+    "text": "IMU 方向或零位没校好：一站起来就往一边倒 / 模型一接管就猛冲"
+   },
+   {
+    "level": 3,
+    "text": "IMU 步骤提示“主程序还没报用的是哪颗 IMU”"
+   },
+   {
+    "level": 3,
+    "text": "第一次开机等不及 / 旧镜像热点慢：以为板子坏了"
+   },
+   {
+    "level": 3,
+    "text": "站起 / 走路时整机突然掉电重启：多半是供电，不是软件"
+   },
+   {
+    "level": 3,
+    "text": "安全 SAFETY"
+   },
+   {
+    "level": 3,
+    "text": "急停按错 / 摔倒后直接扶：按住 2 秒是关机，摔倒不会自动卸力"
+   },
+   {
+    "level": 3,
+    "text": "锂电池当普通电池用：短路、过放、满电堵转都危险"
+   },
+   {
+    "level": 3,
+    "text": "带电插拔 / 带电焊接：烧板往往只在一瞬间"
+   },
+   {
+    "level": 2,
+    "text": "还是没解决？别硬猜，先收集证据"
+   },
+   {
+    "level": 3,
+    "text": "导出诊断包"
+   },
+   {
+    "level": 3,
+    "text": "翻上游《踩坑记录》"
+   },
+   {
+    "level": 3,
+    "text": "带着证据去问"
+   },
+   {
+    "level": 2,
+    "text": "安全红线：比“装出来”更重要"
+   },
+   {
+    "level": 3,
+    "text": "先断电，再动手"
+   },
+   {
+    "level": 3,
+    "text": "先核对极性，再上电"
+   },
+   {
+    "level": 3,
+    "text": "锂电池不是玩具"
+   },
+   {
+    "level": 3,
+    "text": "先学会急停，再让它走"
+   },
+   {
+    "level": 3,
+    "text": "低电量只警告，不会自动关机"
+   },
+   {
+    "level": 3,
+    "text": "第一次试动作，先清场"
+   },
+   {
+    "level": 3,
+    "text": "会发热：主板、舵机、电池都要摸一摸"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.pit-head__aside-link [直接看安全红线]",
+    "w": 108,
+    "h": 38,
+    "name": "直接看安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [高频 9 条]",
+    "w": 79,
+    "h": 38,
+    "name": "高频 9 条",
+    "tag": "A"
+   },
+   {
+    "el": "a [搜索全部]",
+    "w": 78,
+    "h": 38,
+    "name": "搜索全部",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 78,
+    "h": 38,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#NP-F550]",
+    "w": 59,
+    "h": 21,
+    "name": "用标签「NP-F550」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#电池]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「电池」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#BOM]",
+    "w": 41,
+    "h": 21,
+    "name": "用标签「BOM」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#ToF]",
+    "w": 36,
+    "h": 21,
+    "name": "用标签「ToF」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#VL53L5CX]",
+    "w": 64,
+    "h": 21,
+    "name": "用标签「VL53L5CX」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#传感器]",
+    "w": 49,
+    "h": 21,
+    "name": "用标签「传感器」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#HD-1910]",
+    "w": 55,
+    "h": 21,
+    "name": "用标签「HD-1910」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#XL330]",
+    "w": 48,
+    "h": 21,
+    "name": "用标签「XL330」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#舵机]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「舵机」搜索",
+    "tag": "BUTTON"
+   }
+  ],
+  "targetCount": 163,
+  "svgCount": 49,
+  "svgBad": [],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.cp-jump [本页 高频 9 条 搜索全部 安全红线]",
+    "pos": "sticky",
+    "top": 564,
+    "h": 58
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "pitfalls",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "nav.cp-jump",
+    "div.container"
+   ]
+  },
+  "shot": "X:/qa/verify-pitfalls-1440.png"
+ },
+ {
+  "title": "翻车急救 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 15267,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "翻车了？ 先别拆。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "翻车了？ 先别拆。"
+   },
+   {
+    "level": 2,
+    "text": "先看这 9 条：新手最容易翻的车"
+   },
+   {
+    "level": 2,
+    "text": "按现象搜，或按阶段筛"
+   },
+   {
+    "level": 3,
+    "text": "采购 SOURCING"
+   },
+   {
+    "level": 3,
+    "text": "电池买成 NP-F970：装不进去，还重得离谱"
+   },
+   {
+    "level": 3,
+    "text": "ToF 买错型号：L0X 不认，L7CX 固件不认，L8CX 大板装不进"
+   },
+   {
+    "level": 3,
+    "text": "舵机别买错：HD-1910 才配飞特版，脚序和 XL330 相反"
+   },
+   {
+    "level": 3,
+    "text": "只按 BOM 备钱：工具、充电器、螺纹胶和运费都还没算"
+   },
+   {
+    "level": 3,
+    "text": "URT2 调试板插不上飞特线：2.0 mm 线对不上 TTL 口"
+   },
+   {
+    "level": 3,
+    "text": "打印 PRINTING"
+   },
+   {
+    "level": 3,
+    "text": "打印件混版本：飞特版和 XL330 版的配合件不能混用"
+   },
+   {
+    "level": 3,
+    "text": "直接按 3MF 预设切片：打印机、喷嘴和耗材都不是你的"
+   },
+   {
+    "level": 3,
+    "text": "软嘴和软下巴打成硬 PLA：BOM 写了建议 TPU"
+   },
+   {
+    "level": 3,
+    "text": "轮滑件按 BOM 材料栏打 PLA：合体轮胎其实要 TPU"
+   },
+   {
+    "level": 3,
+    "text": "装配 ASSEMBLY"
+   },
+   {
+    "level": 3,
+    "text": "新舵机出厂 ID 全是 1：15 颗一起接，分不清谁是谁"
+   },
+   {
+    "level": 3,
+    "text": "先锁紧再归中 / 螺丝一次拧死：行程偏移、塑料件变形"
+   },
+   {
+    "level": 3,
+    "text": "左右件装反、线被外壳夹住：合壳前没试，合壳后返工"
+   },
+   {
+    "level": 3,
+    "text": "接线 WIRING"
+   },
+   {
+    "level": 3,
+    "text": "ToF 接 J5 线序对不上：丝印 VCC 在前，J5 是 GND 在前"
+   },
+   {
+    "level": 3,
+    "text": "摄像头排线插进去了却没画面：两端触点都要对"
+   },
+   {
+    "level": 3,
+    "text": "舵机总线串联顺序错：整条链不通或某颗不应答"
+   },
+   {
+    "level": 3,
+    "text": "两种 IMU 不要混用：小板和 I²C 模块只能二选一"
+   },
+   {
+    "level": 3,
+    "text": "香蕉板 → HUB 电源焊反 / 线太细：短路或走路掉电"
+   },
+   {
+    "level": 3,
+    "text": "软件 SOFTWARE"
+   },
+   {
+    "level": 3,
+    "text": "镜像刷错板 / 刷错舵机版本：烧完不开机或舵机不动"
+   },
+   {
+    "level": 3,
+    "text": "烧卡后点了“格式化” / 没核对哈希：启动异常还找不到原因"
+   },
+   {
+    "level": 3,
+    "text": "Studio 打不开：热点、IP、代理和 .local 总有一个在坑你"
+   },
+   {
+    "level": 3,
+    "text": "手柄配上了却不动 / 很快断开：先看档位，再看是不是换过卡"
+   },
+   {
+    "level": 3,
+    "text": "首跑 FIRST RUN"
+   },
+   {
+    "level": 3,
+    "text": "IMU 方向或零位没校好：一站起来就往一边倒 / 模型一接管就猛冲"
+   },
+   {
+    "level": 3,
+    "text": "IMU 步骤提示“主程序还没报用的是哪颗 IMU”"
+   },
+   {
+    "level": 3,
+    "text": "第一次开机等不及 / 旧镜像热点慢：以为板子坏了"
+   },
+   {
+    "level": 3,
+    "text": "站起 / 走路时整机突然掉电重启：多半是供电，不是软件"
+   },
+   {
+    "level": 3,
+    "text": "安全 SAFETY"
+   },
+   {
+    "level": 3,
+    "text": "急停按错 / 摔倒后直接扶：按住 2 秒是关机，摔倒不会自动卸力"
+   },
+   {
+    "level": 3,
+    "text": "锂电池当普通电池用：短路、过放、满电堵转都危险"
+   },
+   {
+    "level": 3,
+    "text": "带电插拔 / 带电焊接：烧板往往只在一瞬间"
+   },
+   {
+    "level": 2,
+    "text": "还是没解决？别硬猜，先收集证据"
+   },
+   {
+    "level": 3,
+    "text": "导出诊断包"
+   },
+   {
+    "level": 3,
+    "text": "翻上游《踩坑记录》"
+   },
+   {
+    "level": 3,
+    "text": "带着证据去问"
+   },
+   {
+    "level": 2,
+    "text": "安全红线：比“装出来”更重要"
+   },
+   {
+    "level": 3,
+    "text": "先断电，再动手"
+   },
+   {
+    "level": 3,
+    "text": "先核对极性，再上电"
+   },
+   {
+    "level": 3,
+    "text": "锂电池不是玩具"
+   },
+   {
+    "level": 3,
+    "text": "先学会急停，再让它走"
+   },
+   {
+    "level": 3,
+    "text": "低电量只警告，不会自动关机"
+   },
+   {
+    "level": 3,
+    "text": "第一次试动作，先清场"
+   },
+   {
+    "level": 3,
+    "text": "会发热：主板、舵机、电池都要摸一摸"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.pit-head__aside-link [直接看安全红线]",
+    "w": 108,
+    "h": 38,
+    "name": "直接看安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [高频 9 条]",
+    "w": 79,
+    "h": 38,
+    "name": "高频 9 条",
+    "tag": "A"
+   },
+   {
+    "el": "a [搜索全部]",
+    "w": 78,
+    "h": 38,
+    "name": "搜索全部",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 78,
+    "h": 38,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#NP-F550]",
+    "w": 59,
+    "h": 21,
+    "name": "用标签「NP-F550」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#电池]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「电池」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#BOM]",
+    "w": 41,
+    "h": 21,
+    "name": "用标签「BOM」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#ToF]",
+    "w": 36,
+    "h": 21,
+    "name": "用标签「ToF」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#VL53L5CX]",
+    "w": 64,
+    "h": 21,
+    "name": "用标签「VL53L5CX」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#传感器]",
+    "w": 49,
+    "h": 21,
+    "name": "用标签「传感器」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#HD-1910]",
+    "w": 55,
+    "h": 21,
+    "name": "用标签「HD-1910」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#XL330]",
+    "w": 48,
+    "h": 21,
+    "name": "用标签「XL330」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#舵机]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「舵机」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#脚序]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「脚序」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#预算]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「预算」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#工具]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「工具」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#隐藏成本]",
+    "w": 59,
+    "h": 21,
+    "name": "用标签「隐藏成本」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游 BOM（2026-11-02） （在新窗口打开）]",
+    "w": 143,
+    "h": 32,
+    "name": "上游 BOM（2026-11-02） （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#URT2]",
+    "w": 43,
+    "h": 21,
+    "name": "用标签「URT2」搜索",
+    "tag": "BUTTON"
+   }
+  ],
+  "targetCount": 156,
+  "svgCount": 50,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.cp-jump [本页 高频 9 条 搜索全部 安全红线]",
+    "pos": "sticky",
+    "top": 802,
+    "h": 58
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "pitfalls",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "header.page-head"
+   ]
+  },
+  "shot": "X:/qa/verify-pitfalls-768.png"
+ },
+ {
+  "title": "翻车急救 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 19972,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "翻车了？ 先别拆。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "翻车了？ 先别拆。"
+   },
+   {
+    "level": 2,
+    "text": "先看这 9 条：新手最容易翻的车"
+   },
+   {
+    "level": 2,
+    "text": "按现象搜，或按阶段筛"
+   },
+   {
+    "level": 3,
+    "text": "采购 SOURCING"
+   },
+   {
+    "level": 3,
+    "text": "电池买成 NP-F970：装不进去，还重得离谱"
+   },
+   {
+    "level": 3,
+    "text": "ToF 买错型号：L0X 不认，L7CX 固件不认，L8CX 大板装不进"
+   },
+   {
+    "level": 3,
+    "text": "舵机别买错：HD-1910 才配飞特版，脚序和 XL330 相反"
+   },
+   {
+    "level": 3,
+    "text": "只按 BOM 备钱：工具、充电器、螺纹胶和运费都还没算"
+   },
+   {
+    "level": 3,
+    "text": "URT2 调试板插不上飞特线：2.0 mm 线对不上 TTL 口"
+   },
+   {
+    "level": 3,
+    "text": "打印 PRINTING"
+   },
+   {
+    "level": 3,
+    "text": "打印件混版本：飞特版和 XL330 版的配合件不能混用"
+   },
+   {
+    "level": 3,
+    "text": "直接按 3MF 预设切片：打印机、喷嘴和耗材都不是你的"
+   },
+   {
+    "level": 3,
+    "text": "软嘴和软下巴打成硬 PLA：BOM 写了建议 TPU"
+   },
+   {
+    "level": 3,
+    "text": "轮滑件按 BOM 材料栏打 PLA：合体轮胎其实要 TPU"
+   },
+   {
+    "level": 3,
+    "text": "装配 ASSEMBLY"
+   },
+   {
+    "level": 3,
+    "text": "新舵机出厂 ID 全是 1：15 颗一起接，分不清谁是谁"
+   },
+   {
+    "level": 3,
+    "text": "先锁紧再归中 / 螺丝一次拧死：行程偏移、塑料件变形"
+   },
+   {
+    "level": 3,
+    "text": "左右件装反、线被外壳夹住：合壳前没试，合壳后返工"
+   },
+   {
+    "level": 3,
+    "text": "接线 WIRING"
+   },
+   {
+    "level": 3,
+    "text": "ToF 接 J5 线序对不上：丝印 VCC 在前，J5 是 GND 在前"
+   },
+   {
+    "level": 3,
+    "text": "摄像头排线插进去了却没画面：两端触点都要对"
+   },
+   {
+    "level": 3,
+    "text": "舵机总线串联顺序错：整条链不通或某颗不应答"
+   },
+   {
+    "level": 3,
+    "text": "两种 IMU 不要混用：小板和 I²C 模块只能二选一"
+   },
+   {
+    "level": 3,
+    "text": "香蕉板 → HUB 电源焊反 / 线太细：短路或走路掉电"
+   },
+   {
+    "level": 3,
+    "text": "软件 SOFTWARE"
+   },
+   {
+    "level": 3,
+    "text": "镜像刷错板 / 刷错舵机版本：烧完不开机或舵机不动"
+   },
+   {
+    "level": 3,
+    "text": "烧卡后点了“格式化” / 没核对哈希：启动异常还找不到原因"
+   },
+   {
+    "level": 3,
+    "text": "Studio 打不开：热点、IP、代理和 .local 总有一个在坑你"
+   },
+   {
+    "level": 3,
+    "text": "手柄配上了却不动 / 很快断开：先看档位，再看是不是换过卡"
+   },
+   {
+    "level": 3,
+    "text": "首跑 FIRST RUN"
+   },
+   {
+    "level": 3,
+    "text": "IMU 方向或零位没校好：一站起来就往一边倒 / 模型一接管就猛冲"
+   },
+   {
+    "level": 3,
+    "text": "IMU 步骤提示“主程序还没报用的是哪颗 IMU”"
+   },
+   {
+    "level": 3,
+    "text": "第一次开机等不及 / 旧镜像热点慢：以为板子坏了"
+   },
+   {
+    "level": 3,
+    "text": "站起 / 走路时整机突然掉电重启：多半是供电，不是软件"
+   },
+   {
+    "level": 3,
+    "text": "安全 SAFETY"
+   },
+   {
+    "level": 3,
+    "text": "急停按错 / 摔倒后直接扶：按住 2 秒是关机，摔倒不会自动卸力"
+   },
+   {
+    "level": 3,
+    "text": "锂电池当普通电池用：短路、过放、满电堵转都危险"
+   },
+   {
+    "level": 3,
+    "text": "带电插拔 / 带电焊接：烧板往往只在一瞬间"
+   },
+   {
+    "level": 2,
+    "text": "还是没解决？别硬猜，先收集证据"
+   },
+   {
+    "level": 3,
+    "text": "导出诊断包"
+   },
+   {
+    "level": 3,
+    "text": "翻上游《踩坑记录》"
+   },
+   {
+    "level": 3,
+    "text": "带着证据去问"
+   },
+   {
+    "level": 2,
+    "text": "安全红线：比“装出来”更重要"
+   },
+   {
+    "level": 3,
+    "text": "先断电，再动手"
+   },
+   {
+    "level": 3,
+    "text": "先核对极性，再上电"
+   },
+   {
+    "level": 3,
+    "text": "锂电池不是玩具"
+   },
+   {
+    "level": 3,
+    "text": "先学会急停，再让它走"
+   },
+   {
+    "level": 3,
+    "text": "低电量只警告，不会自动关机"
+   },
+   {
+    "level": 3,
+    "text": "第一次试动作，先清场"
+   },
+   {
+    "level": 3,
+    "text": "会发热：主板、舵机、电池都要摸一摸"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.pit-head__aside-link [直接看安全红线]",
+    "w": 108,
+    "h": 38,
+    "name": "直接看安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "a [高频 9 条]",
+    "w": 73,
+    "h": 38,
+    "name": "高频 9 条",
+    "tag": "A"
+   },
+   {
+    "el": "a [搜索全部]",
+    "w": 72,
+    "h": 38,
+    "name": "搜索全部",
+    "tag": "A"
+   },
+   {
+    "el": "a [安全红线]",
+    "w": 72,
+    "h": 38,
+    "name": "安全红线",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-cat.is-active [全部 28]",
+    "w": 72,
+    "h": 38,
+    "name": "全部 28",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [采购 5]",
+    "w": 70,
+    "h": 38,
+    "name": "采购 5",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [打印 4]",
+    "w": 70,
+    "h": 38,
+    "name": "打印 4",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [装配 3]",
+    "w": 70,
+    "h": 38,
+    "name": "装配 3",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [接线 5]",
+    "w": 70,
+    "h": 38,
+    "name": "接线 5",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [软件 4]",
+    "w": 70,
+    "h": 38,
+    "name": "软件 4",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [首跑 4]",
+    "w": 70,
+    "h": 38,
+    "name": "首跑 4",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-cat [安全 3]",
+    "w": 70,
+    "h": 38,
+    "name": "安全 3",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#NP-F550]",
+    "w": 59,
+    "h": 21,
+    "name": "用标签「NP-F550」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#电池]",
+    "w": 40,
+    "h": 21,
+    "name": "用标签「电池」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#BOM]",
+    "w": 41,
+    "h": 21,
+    "name": "用标签「BOM」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#ToF]",
+    "w": 36,
+    "h": 21,
+    "name": "用标签「ToF」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#VL53L5CX]",
+    "w": 64,
+    "h": 21,
+    "name": "用标签「VL53L5CX」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#传感器]",
+    "w": 49,
+    "h": 21,
+    "name": "用标签「传感器」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "a.pit-card__source [上游《踩坑记录》 （在新窗口打开）]",
+    "w": 101,
+    "h": 32,
+    "name": "上游《踩坑记录》 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "button.pit-card__tag [#HD-1910]",
+    "w": 55,
+    "h": 21,
+    "name": "用标签「HD-1910」搜索",
+    "tag": "BUTTON"
+   },
+   {
+    "el": "button.pit-card__tag [#XL330]",
+    "w": 48,
+    "h": 21,
+    "name": "用标签「XL330」搜索",
+    "tag": "BUTTON"
+   }
+  ],
+  "targetCount": 164,
+  "svgCount": 49,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   },
+   {
+    "el": "nav.cp-jump [高频 9 条 搜索全部 安全红线]",
+    "pos": "sticky",
+    "top": 799,
+    "h": 54
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "pitfalls",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "aside.pit-head__aside"
+   ]
+  },
+  "shot": "X:/qa/verify-pitfalls-390.png"
+ },
+ {
+  "title": "资料库 · MicroDuck 手搓手册",
+  "vw": 1440,
+  "docScrollW": 1440,
+  "bodyScrollW": 1440,
+  "clientW": 1440,
+  "scrollH": 10385,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "把出处， 摆在桌面上。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "把出处， 摆在桌面上。"
+   },
+   {
+    "level": 2,
+    "text": "版本矩阵：别拿旧版对不上"
+   },
+   {
+    "level": 3,
+    "text": "飞特线 · 打印与装配 PRINT & BUILD"
+   },
+   {
+    "level": 3,
+    "text": "飞特线 · 软件与镜像 SOFTWARE & IMAGE"
+   },
+   {
+    "level": 3,
+    "text": "其他路线与参考 OTHER ROUTES"
+   },
+   {
+    "level": 3,
+    "text": "官方上游 UPSTREAM"
+   },
+   {
+    "level": 3,
+    "text": "本手册 THIS HANDBOOK"
+   },
+   {
+    "level": 2,
+    "text": "资源分组：按要做的事找"
+   },
+   {
+    "level": 3,
+    "text": "飞特复刻 · 硬件与装配"
+   },
+   {
+    "level": 3,
+    "text": "飞特复刻 · 软件与训练"
+   },
+   {
+    "level": 3,
+    "text": "官方上游"
+   },
+   {
+    "level": 3,
+    "text": "其他路线与社区"
+   },
+   {
+    "level": 3,
+    "text": "工具与环境"
+   },
+   {
+    "level": 2,
+    "text": "常见问题：先看这里，再开新帖"
+   },
+   {
+    "level": 3,
+    "text": "先做决定 DECIDE"
+   },
+   {
+    "level": 4,
+    "text": "01 这本手册是官方的吗？跟 Pollen Robotics 是什么关系？ +"
+   },
+   {
+    "level": 4,
+    "text": "02 我完全没经验，能装吗？要多久？ +"
+   },
+   {
+    "level": 4,
+    "text": "03 手搓一套到底多少钱？ +"
+   },
+   {
+    "level": 4,
+    "text": "04 不想焊接、不想画板，选哪条？ +"
+   },
+   {
+    "level": 4,
+    "text": "05 官方成品现在能买吗？什么时候发货？ +"
+   },
+   {
+    "level": 3,
+    "text": "硬件与打印 HARDWARE & PRINT"
+   },
+   {
+    "level": 4,
+    "text": "06 飞特版和 XL330 的打印件、舵机线、零件能混用吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "07 没有 3D 打印机怎么办？ +"
+   },
+   {
+    "level": 4,
+    "text": "08 有哪些东西是 BOM 里没有、但最好提前准备的？ +"
+   },
+   {
+    "level": 3,
+    "text": "软件与首跑 SOFTWARE & FIRST RUN"
+   },
+   {
+    "level": 4,
+    "text": "09 镜像和软件现在是什么版本？新卡、旧卡分别怎么更新？ +"
+   },
+   {
+    "level": 4,
+    "text": "10 第一次配网 / Studio 打不开怎么办？ +"
+   },
+   {
+    "level": 4,
+    "text": "11 它一定能走吗？能像官方一样翻、跳、捡东西吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "12 自己训练走路策略难吗？ +"
+   },
+   {
+    "level": 3,
+    "text": "许可与边界 LICENSE & LIMITS"
+   },
+   {
+    "level": 4,
+    "text": "13 镜像、模型、图纸能商用或转卖吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "14 链接失效 / 内容有误怎么办？ +"
+   },
+   {
+    "level": 2,
+    "text": "署名与许可：谁做了什么，能怎么用"
+   },
+   {
+    "level": 3,
+    "text": "Pollen Robotics · Hugging Face"
+   },
+   {
+    "level": 3,
+    "text": "fanhao375 与鸭友贡献者"
+   },
+   {
+    "level": 3,
+    "text": "机械行者Robo"
+   },
+   {
+    "level": 3,
+    "text": "复刻主仓的社区贡献者"
+   },
+   {
+    "level": 3,
+    "text": "7757 · Fanduck（超能花钱鸭）"
+   },
+   {
+    "level": 3,
+    "text": "Qiaozhi012 · Microduck-S288"
+   },
+   {
+    "level": 3,
+    "text": "joeynyc 与各社区项目作者"
+   },
+   {
+    "level": 3,
+    "text": "微鸭手搓手册 · 独立整理"
+   },
+   {
+    "level": 3,
+    "text": "许可一览：代码、文档、模型、镜像不是同一个许可"
+   },
+   {
+    "level": 4,
+    "text": "官方 microduck 软件"
+   },
+   {
+    "level": 4,
+    "text": "官方 microduck_rl"
+   },
+   {
+    "level": 4,
+    "text": "RPI Robot HAT"
+   },
+   {
+    "level": 4,
+    "text": "飞特 / XL330 CAD、图纸与说明书"
+   },
+   {
+    "level": 4,
+    "text": "飞特复刻代码"
+   },
+   {
+    "level": 4,
+    "text": "飞特复刻文档与原创素材"
+   },
+   {
+    "level": 4,
+    "text": "复刻镜像与内置模型"
+   },
+   {
+    "level": 4,
+    "text": "Fanduck 资料包"
+   },
+   {
+    "level": 4,
+    "text": "Microduck-S288"
+   },
+   {
+    "level": 4,
+    "text": "本手册的原创文字与页面"
+   },
+   {
+    "level": 3,
+    "text": "想引用这本手册？可以，但请带上出处"
+   },
+   {
+    "level": 2,
+    "text": "资料对完了？回去动手。"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [路线]",
+    "w": 58,
+    "h": 39,
+    "name": "路线",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [手搓步骤]",
+    "w": 84,
+    "h": 39,
+    "name": "手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [采购清单]",
+    "w": 84,
+    "h": 39,
+    "name": "采购清单",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [接线图]",
+    "w": 71,
+    "h": 39,
+    "name": "接线图",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [首跑操控]",
+    "w": 84,
+    "h": 39,
+    "name": "首跑操控",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link [翻车急救]",
+    "w": 84,
+    "h": 39,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__link.is-active [资料库]",
+    "w": 71,
+    "h": 39,
+    "name": "资料库",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-head__aside-link [直接看版本矩阵]",
+    "w": 103,
+    "h": 36,
+    "name": "直接看版本矩阵",
+    "tag": "A"
+   },
+   {
+    "el": "a [版本矩阵]",
+    "w": 78,
+    "h": 38,
+    "name": "版本矩阵",
+    "tag": "A"
+   },
+   {
+    "el": "a [资源分组]",
+    "w": 78,
+    "h": 38,
+    "name": "资源分组",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 78,
+    "h": 38,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [署名与许可]",
+    "w": 91,
+    "h": 38,
+    "name": "署名与许可",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD 仓库 · 打印资料 （在新窗口打开）]",
+    "w": 128,
+    "h": 30,
+    "name": "CAD 仓库 · 打印资料 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD Releases · v2.2 （在新窗口打开）]",
+    "w": 133,
+    "h": 30,
+    "name": "CAD Releases · v2.2 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [下载指导书 PDF （在新窗口打开）]",
+    "w": 100,
+    "h": 30,
+    "name": "下载指导书 PDF （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [在线 BOM （在新窗口打开）]",
+    "w": 69,
+    "h": 30,
+    "name": "在线 BOM （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [B 站合集 （在新窗口打开）]",
+    "w": 62,
+    "h": 30,
+    "name": "B 站合集 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [镜像发布页 （在新窗口打开）]",
+    "w": 75,
+    "h": 30,
+    "name": "镜像发布页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [2026.12.9 发布页 （在新窗口打开）]",
+    "w": 109,
+    "h": 30,
+    "name": "2026.12.9 发布页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [首次使用指南 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "首次使用指南 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [打开动作广场 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "打开动作广场 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD Releases · v1.1 （在新窗口打开）]",
+    "w": 133,
+    "h": 30,
+    "name": "CAD Releases · v1.1 （在新窗口打开）",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 74,
+  "svgCount": 82,
+  "svgBad": [],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 路线 手搓步骤 采购]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.cp-jump [本页 版本矩阵 资源分组 常见问题 署名与许可]",
+    "pos": "sticky",
+    "top": 596,
+    "h": 58
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "resources",
+  "vp": "1440",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "nav.cp-jump",
+    "div.container"
+   ]
+  },
+  "shot": "X:/qa/verify-resources-1440.png"
+ },
+ {
+  "title": "资料库 · MicroDuck 手搓手册",
+  "vw": 768,
+  "docScrollW": 768,
+  "bodyScrollW": 768,
+  "clientW": 768,
+  "scrollH": 13110,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "把出处， 摆在桌面上。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "把出处， 摆在桌面上。"
+   },
+   {
+    "level": 2,
+    "text": "版本矩阵：别拿旧版对不上"
+   },
+   {
+    "level": 3,
+    "text": "飞特线 · 打印与装配 PRINT & BUILD"
+   },
+   {
+    "level": 3,
+    "text": "飞特线 · 软件与镜像 SOFTWARE & IMAGE"
+   },
+   {
+    "level": 3,
+    "text": "其他路线与参考 OTHER ROUTES"
+   },
+   {
+    "level": 3,
+    "text": "官方上游 UPSTREAM"
+   },
+   {
+    "level": 3,
+    "text": "本手册 THIS HANDBOOK"
+   },
+   {
+    "level": 2,
+    "text": "资源分组：按要做的事找"
+   },
+   {
+    "level": 3,
+    "text": "飞特复刻 · 硬件与装配"
+   },
+   {
+    "level": 3,
+    "text": "飞特复刻 · 软件与训练"
+   },
+   {
+    "level": 3,
+    "text": "官方上游"
+   },
+   {
+    "level": 3,
+    "text": "其他路线与社区"
+   },
+   {
+    "level": 3,
+    "text": "工具与环境"
+   },
+   {
+    "level": 2,
+    "text": "常见问题：先看这里，再开新帖"
+   },
+   {
+    "level": 3,
+    "text": "先做决定 DECIDE"
+   },
+   {
+    "level": 4,
+    "text": "01 这本手册是官方的吗？跟 Pollen Robotics 是什么关系？ +"
+   },
+   {
+    "level": 4,
+    "text": "02 我完全没经验，能装吗？要多久？ +"
+   },
+   {
+    "level": 4,
+    "text": "03 手搓一套到底多少钱？ +"
+   },
+   {
+    "level": 4,
+    "text": "04 不想焊接、不想画板，选哪条？ +"
+   },
+   {
+    "level": 4,
+    "text": "05 官方成品现在能买吗？什么时候发货？ +"
+   },
+   {
+    "level": 3,
+    "text": "硬件与打印 HARDWARE & PRINT"
+   },
+   {
+    "level": 4,
+    "text": "06 飞特版和 XL330 的打印件、舵机线、零件能混用吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "07 没有 3D 打印机怎么办？ +"
+   },
+   {
+    "level": 4,
+    "text": "08 有哪些东西是 BOM 里没有、但最好提前准备的？ +"
+   },
+   {
+    "level": 3,
+    "text": "软件与首跑 SOFTWARE & FIRST RUN"
+   },
+   {
+    "level": 4,
+    "text": "09 镜像和软件现在是什么版本？新卡、旧卡分别怎么更新？ +"
+   },
+   {
+    "level": 4,
+    "text": "10 第一次配网 / Studio 打不开怎么办？ +"
+   },
+   {
+    "level": 4,
+    "text": "11 它一定能走吗？能像官方一样翻、跳、捡东西吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "12 自己训练走路策略难吗？ +"
+   },
+   {
+    "level": 3,
+    "text": "许可与边界 LICENSE & LIMITS"
+   },
+   {
+    "level": 4,
+    "text": "13 镜像、模型、图纸能商用或转卖吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "14 链接失效 / 内容有误怎么办？ +"
+   },
+   {
+    "level": 2,
+    "text": "署名与许可：谁做了什么，能怎么用"
+   },
+   {
+    "level": 3,
+    "text": "Pollen Robotics · Hugging Face"
+   },
+   {
+    "level": 3,
+    "text": "fanhao375 与鸭友贡献者"
+   },
+   {
+    "level": 3,
+    "text": "机械行者Robo"
+   },
+   {
+    "level": 3,
+    "text": "复刻主仓的社区贡献者"
+   },
+   {
+    "level": 3,
+    "text": "7757 · Fanduck（超能花钱鸭）"
+   },
+   {
+    "level": 3,
+    "text": "Qiaozhi012 · Microduck-S288"
+   },
+   {
+    "level": 3,
+    "text": "joeynyc 与各社区项目作者"
+   },
+   {
+    "level": 3,
+    "text": "微鸭手搓手册 · 独立整理"
+   },
+   {
+    "level": 3,
+    "text": "许可一览：代码、文档、模型、镜像不是同一个许可"
+   },
+   {
+    "level": 4,
+    "text": "官方 microduck 软件"
+   },
+   {
+    "level": 4,
+    "text": "官方 microduck_rl"
+   },
+   {
+    "level": 4,
+    "text": "RPI Robot HAT"
+   },
+   {
+    "level": 4,
+    "text": "飞特 / XL330 CAD、图纸与说明书"
+   },
+   {
+    "level": 4,
+    "text": "飞特复刻代码"
+   },
+   {
+    "level": 4,
+    "text": "飞特复刻文档与原创素材"
+   },
+   {
+    "level": 4,
+    "text": "复刻镜像与内置模型"
+   },
+   {
+    "level": 4,
+    "text": "Fanduck 资料包"
+   },
+   {
+    "level": 4,
+    "text": "Microduck-S288"
+   },
+   {
+    "level": 4,
+    "text": "本手册的原创文字与页面"
+   },
+   {
+    "level": 3,
+    "text": "想引用这本手册？可以，但请带上出处"
+   },
+   {
+    "level": 2,
+    "text": "资料对完了？回去动手。"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册 MICRODUCK FIELD MANUAL]",
+    "w": 195,
+    "h": 38,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 78,
+    "h": 38,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-head__aside-link [直接看版本矩阵]",
+    "w": 103,
+    "h": 36,
+    "name": "直接看版本矩阵",
+    "tag": "A"
+   },
+   {
+    "el": "a [版本矩阵]",
+    "w": 78,
+    "h": 38,
+    "name": "版本矩阵",
+    "tag": "A"
+   },
+   {
+    "el": "a [资源分组]",
+    "w": 78,
+    "h": 38,
+    "name": "资源分组",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 78,
+    "h": 38,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [署名与许可]",
+    "w": 91,
+    "h": 38,
+    "name": "署名与许可",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD 仓库 · 打印资料 （在新窗口打开）]",
+    "w": 128,
+    "h": 30,
+    "name": "CAD 仓库 · 打印资料 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD Releases · v2.2 （在新窗口打开）]",
+    "w": 133,
+    "h": 30,
+    "name": "CAD Releases · v2.2 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [下载指导书 PDF （在新窗口打开）]",
+    "w": 100,
+    "h": 30,
+    "name": "下载指导书 PDF （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [在线 BOM （在新窗口打开）]",
+    "w": 69,
+    "h": 30,
+    "name": "在线 BOM （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [B 站合集 （在新窗口打开）]",
+    "w": 62,
+    "h": 30,
+    "name": "B 站合集 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [镜像发布页 （在新窗口打开）]",
+    "w": 75,
+    "h": 30,
+    "name": "镜像发布页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [2026.12.9 发布页 （在新窗口打开）]",
+    "w": 108,
+    "h": 30,
+    "name": "2026.12.9 发布页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [首次使用指南 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "首次使用指南 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [打开动作广场 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "打开动作广场 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD Releases · v1.1 （在新窗口打开）]",
+    "w": 133,
+    "h": 30,
+    "name": "CAD Releases · v1.1 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [S288 仓库 （在新窗口打开）]",
+    "w": 70,
+    "h": 30,
+    "name": "S288 仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [Fanduck 仓库 （在新窗口打开）]",
+    "w": 91,
+    "h": 30,
+    "name": "Fanduck 仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [官方产品页 （在新窗口打开）]",
+    "w": 75,
+    "h": 30,
+    "name": "官方产品页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [官方软件仓库 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "官方软件仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [打开仿真 （在新窗口打开）]",
+    "w": 63,
+    "h": 30,
+    "name": "打开仿真 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.btn.btn--dark.btn--sm [翻车急救]",
+    "w": 105,
+    "h": 36,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.btn.btn--ghost.btn--sm [复刻主仓 Issues （在新窗口打开）]",
+    "w": 147,
+    "h": 36,
+    "name": "复刻主仓 Issues （在新窗口打开）",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 67,
+  "svgCount": 83,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 MICRODUCK FIELD MANUAL 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 73
+   },
+   {
+    "el": "nav.cp-jump [本页 版本矩阵 资源分组 常见问题 署名与许可]",
+    "pos": "sticky",
+    "top": 895,
+    "h": 58
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "resources",
+  "vp": "768",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 73,
+    "bottom": 73
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 73,
+   "hits": [
+    "aside.res-head__aside",
+    "em.",
+    "div.res-head__grid"
+   ]
+  },
+  "shot": "X:/qa/verify-resources-768.png"
+ },
+ {
+  "title": "资料库 · MicroDuck 手搓手册",
+  "vw": 390,
+  "docScrollW": 390,
+  "bodyScrollW": 390,
+  "clientW": 390,
+  "scrollH": 14231,
+  "h1s": [
+   {
+    "level": 1,
+    "text": "把出处， 摆在桌面上。"
+   }
+  ],
+  "headings": [
+   {
+    "level": 1,
+    "text": "把出处， 摆在桌面上。"
+   },
+   {
+    "level": 2,
+    "text": "版本矩阵：别拿旧版对不上"
+   },
+   {
+    "level": 3,
+    "text": "飞特线 · 打印与装配 PRINT & BUILD"
+   },
+   {
+    "level": 3,
+    "text": "飞特线 · 软件与镜像 SOFTWARE & IMAGE"
+   },
+   {
+    "level": 3,
+    "text": "其他路线与参考 OTHER ROUTES"
+   },
+   {
+    "level": 3,
+    "text": "官方上游 UPSTREAM"
+   },
+   {
+    "level": 3,
+    "text": "本手册 THIS HANDBOOK"
+   },
+   {
+    "level": 2,
+    "text": "资源分组：按要做的事找"
+   },
+   {
+    "level": 3,
+    "text": "飞特复刻 · 硬件与装配"
+   },
+   {
+    "level": 3,
+    "text": "飞特复刻 · 软件与训练"
+   },
+   {
+    "level": 3,
+    "text": "官方上游"
+   },
+   {
+    "level": 3,
+    "text": "其他路线与社区"
+   },
+   {
+    "level": 3,
+    "text": "工具与环境"
+   },
+   {
+    "level": 2,
+    "text": "常见问题：先看这里，再开新帖"
+   },
+   {
+    "level": 3,
+    "text": "先做决定 DECIDE"
+   },
+   {
+    "level": 4,
+    "text": "01 这本手册是官方的吗？跟 Pollen Robotics 是什么关系？ +"
+   },
+   {
+    "level": 4,
+    "text": "02 我完全没经验，能装吗？要多久？ +"
+   },
+   {
+    "level": 4,
+    "text": "03 手搓一套到底多少钱？ +"
+   },
+   {
+    "level": 4,
+    "text": "04 不想焊接、不想画板，选哪条？ +"
+   },
+   {
+    "level": 4,
+    "text": "05 官方成品现在能买吗？什么时候发货？ +"
+   },
+   {
+    "level": 3,
+    "text": "硬件与打印 HARDWARE & PRINT"
+   },
+   {
+    "level": 4,
+    "text": "06 飞特版和 XL330 的打印件、舵机线、零件能混用吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "07 没有 3D 打印机怎么办？ +"
+   },
+   {
+    "level": 4,
+    "text": "08 有哪些东西是 BOM 里没有、但最好提前准备的？ +"
+   },
+   {
+    "level": 3,
+    "text": "软件与首跑 SOFTWARE & FIRST RUN"
+   },
+   {
+    "level": 4,
+    "text": "09 镜像和软件现在是什么版本？新卡、旧卡分别怎么更新？ +"
+   },
+   {
+    "level": 4,
+    "text": "10 第一次配网 / Studio 打不开怎么办？ +"
+   },
+   {
+    "level": 4,
+    "text": "11 它一定能走吗？能像官方一样翻、跳、捡东西吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "12 自己训练走路策略难吗？ +"
+   },
+   {
+    "level": 3,
+    "text": "许可与边界 LICENSE & LIMITS"
+   },
+   {
+    "level": 4,
+    "text": "13 镜像、模型、图纸能商用或转卖吗？ +"
+   },
+   {
+    "level": 4,
+    "text": "14 链接失效 / 内容有误怎么办？ +"
+   },
+   {
+    "level": 2,
+    "text": "署名与许可：谁做了什么，能怎么用"
+   },
+   {
+    "level": 3,
+    "text": "Pollen Robotics · Hugging Face"
+   },
+   {
+    "level": 3,
+    "text": "fanhao375 与鸭友贡献者"
+   },
+   {
+    "level": 3,
+    "text": "机械行者Robo"
+   },
+   {
+    "level": 3,
+    "text": "复刻主仓的社区贡献者"
+   },
+   {
+    "level": 3,
+    "text": "7757 · Fanduck（超能花钱鸭）"
+   },
+   {
+    "level": 3,
+    "text": "Qiaozhi012 · Microduck-S288"
+   },
+   {
+    "level": 3,
+    "text": "joeynyc 与各社区项目作者"
+   },
+   {
+    "level": 3,
+    "text": "微鸭手搓手册 · 独立整理"
+   },
+   {
+    "level": 3,
+    "text": "许可一览：代码、文档、模型、镜像不是同一个许可"
+   },
+   {
+    "level": 4,
+    "text": "官方 microduck 软件"
+   },
+   {
+    "level": 4,
+    "text": "官方 microduck_rl"
+   },
+   {
+    "level": 4,
+    "text": "RPI Robot HAT"
+   },
+   {
+    "level": 4,
+    "text": "飞特 / XL330 CAD、图纸与说明书"
+   },
+   {
+    "level": 4,
+    "text": "飞特复刻代码"
+   },
+   {
+    "level": 4,
+    "text": "飞特复刻文档与原创素材"
+   },
+   {
+    "level": 4,
+    "text": "复刻镜像与内置模型"
+   },
+   {
+    "level": 4,
+    "text": "Fanduck 资料包"
+   },
+   {
+    "level": 4,
+    "text": "Microduck-S288"
+   },
+   {
+    "level": 4,
+    "text": "本手册的原创文字与页面"
+   },
+   {
+    "level": 3,
+    "text": "想引用这本手册？可以，但请带上出处"
+   },
+   {
+    "level": 2,
+    "text": "资料对完了？回去动手。"
+   },
+   {
+    "level": 2,
+    "text": "别只看。 开始装。"
+   },
+   {
+    "level": 3,
+    "text": "开始手搓"
+   },
+   {
+    "level": 3,
+    "text": "遇到问题"
+   },
+   {
+    "level": 3,
+    "text": "原始资料"
+   }
+  ],
+  "skips": [],
+  "offenders": [],
+  "targets": [
+   {
+    "el": "a.brand [微鸭手搓手册]",
+    "w": 135,
+    "h": 34,
+    "name": "MicroDuck 手搓手册 · 返回首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.nav__progress [0/56]",
+    "w": 73,
+    "h": 36,
+    "name": "搭建进度：已完成 0 / 56 步，前往手搓步骤",
+    "tag": "A"
+   },
+   {
+    "el": "a [首页]",
+    "w": 25,
+    "h": 20,
+    "name": "首页",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-head__aside-link [直接看版本矩阵]",
+    "w": 103,
+    "h": 36,
+    "name": "直接看版本矩阵",
+    "tag": "A"
+   },
+   {
+    "el": "a [版本矩阵]",
+    "w": 72,
+    "h": 38,
+    "name": "版本矩阵",
+    "tag": "A"
+   },
+   {
+    "el": "a [资源分组]",
+    "w": 72,
+    "h": 38,
+    "name": "资源分组",
+    "tag": "A"
+   },
+   {
+    "el": "a [常见问题]",
+    "w": 72,
+    "h": 38,
+    "name": "常见问题",
+    "tag": "A"
+   },
+   {
+    "el": "a [署名与许可]",
+    "w": 84,
+    "h": 38,
+    "name": "署名与许可",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD 仓库 · 打印资料 （在新窗口打开）]",
+    "w": 128,
+    "h": 30,
+    "name": "CAD 仓库 · 打印资料 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD Releases · v2.2 （在新窗口打开）]",
+    "w": 131,
+    "h": 30,
+    "name": "CAD Releases · v2.2 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [下载指导书 PDF （在新窗口打开）]",
+    "w": 100,
+    "h": 30,
+    "name": "下载指导书 PDF （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [在线 BOM （在新窗口打开）]",
+    "w": 69,
+    "h": 30,
+    "name": "在线 BOM （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [B 站合集 （在新窗口打开）]",
+    "w": 62,
+    "h": 30,
+    "name": "B 站合集 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [镜像发布页 （在新窗口打开）]",
+    "w": 75,
+    "h": 30,
+    "name": "镜像发布页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [2026.12.9 发布页 （在新窗口打开）]",
+    "w": 106,
+    "h": 30,
+    "name": "2026.12.9 发布页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [首次使用指南 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "首次使用指南 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [打开动作广场 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "打开动作广场 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [CAD Releases · v1.1 （在新窗口打开）]",
+    "w": 133,
+    "h": 30,
+    "name": "CAD Releases · v1.1 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [S288 仓库 （在新窗口打开）]",
+    "w": 70,
+    "h": 30,
+    "name": "S288 仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [Fanduck 仓库 （在新窗口打开）]",
+    "w": 91,
+    "h": 30,
+    "name": "Fanduck 仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [官方产品页 （在新窗口打开）]",
+    "w": 75,
+    "h": 30,
+    "name": "官方产品页 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [官方软件仓库 （在新窗口打开）]",
+    "w": 86,
+    "h": 30,
+    "name": "官方软件仓库 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.res-vtable__link [打开仿真 （在新窗口打开）]",
+    "w": 63,
+    "h": 30,
+    "name": "打开仿真 （在新窗口打开）",
+    "tag": "A"
+   },
+   {
+    "el": "a.btn.btn--dark.btn--sm [翻车急救]",
+    "w": 105,
+    "h": 36,
+    "name": "翻车急救",
+    "tag": "A"
+   },
+   {
+    "el": "a.btn.btn--ghost.btn--sm [复刻主仓 Issues （在新窗口打开）]",
+    "w": 147,
+    "h": 36,
+    "name": "复刻主仓 Issues （在新窗口打开）",
+    "tag": "A"
+   }
+  ],
+  "targetCount": 67,
+  "svgCount": 83,
+  "svgBad": [
+   "svg"
+  ],
+  "landmarks": {
+   "header": true,
+   "main": true,
+   "footer": true,
+   "nav": 3,
+   "skip": true
+  },
+  "fixedEls": [
+   {
+    "el": "a.skip-link [跳到正文]",
+    "pos": "fixed",
+    "top": -60,
+    "h": 48
+   },
+   {
+    "el": "header.site-header [微鸭手搓手册 0/56]",
+    "pos": "sticky",
+    "top": 0,
+    "h": 65
+   },
+   {
+    "el": "nav.cp-jump [版本矩阵 资源分组 常见问题 署名与许可]",
+    "pos": "sticky",
+    "top": 901,
+    "h": 54
+   }
+  ],
+  "lang": "zh-CN",
+  "desc": "MicroDuck 手搓手册：从零开始，一步步装出一只 MicroDuck 机器鸭。路线选择、采购清单、打印装配、接线、烧录标定与首跑，一份写给新手的本地交互式指南。",
+  "route": "resources",
+  "vp": "390",
+  "errors": [],
+  "stickyAt700": [
+   {
+    "el": "site-header",
+    "top": 0,
+    "h": 65,
+    "bottom": 65
+   }
+  ],
+  "coverAt700": {
+   "stickyBottom": 65,
+   "hits": [
+    "span.",
+    "b."
+   ]
+  },
+  "shot": "X:/qa/verify-resources-390.png"
+ }
+]

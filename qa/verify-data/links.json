@@ -1,0 +1,1049 @@
+{
+ "external": [
+  {
+   "href": "https://store.pollen-robotics.com/products/microduck",
+   "pages": [
+    "/",
+    "/routes",
+    "/resources"
+   ],
+   "text": "01 / BUY 官方成品 $399 预购价（不含税运，以官网为准）↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 4
+  },
+  {
+   "href": "https://huggingface.co/spaces/pollen-robotics/microduck-simulator",
+   "pages": [
+    "/",
+    "/routes",
+    "/guide",
+    "/bom",
+    "/wiring",
+    "/software",
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "02 / SIM 浏览器仿真 免费，先看它怎么走 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 14
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica",
+   "pages": [
+    "/",
+    "/routes",
+    "/guide",
+    "/bom",
+    "/wiring",
+    "/software",
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "飞特复刻主仓库 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 20
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica-cad",
+   "pages": [
+    "/",
+    "/routes",
+    "/guide",
+    "/bom",
+    "/wiring",
+    "/software",
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "CAD 与打印资料 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 23
+  },
+  {
+   "href": "https://github.com/pollen-robotics/microduck",
+   "pages": [
+    "/",
+    "/routes",
+    "/guide",
+    "/bom",
+    "/wiring",
+    "/software",
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "官方软件仓库 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 14
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/BOM/README.md",
+   "pages": [
+    "/routes",
+    "/guide",
+    "/bom",
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "在线 BOM （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 7
+  },
+  {
+   "href": "https://fanhao375.github.io/microduck-replica/wiring3d/",
+   "pages": [
+    "/routes",
+    "/guide",
+    "/wiring",
+    "/resources"
+   ],
+   "text": "3D 接线图 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 8
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/%E7%83%A7%E5%BD%95%E5%92%8C%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8.md",
+   "pages": [
+    "/routes",
+    "/guide",
+    "/wiring",
+    "/software",
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "烧录和第一次使用 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 20
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/raw/refs/heads/master/docs/MicroDuck-Installation-Guide.pdf",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "24 页装配指导书 PDF （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 3
+  },
+  {
+   "href": "https://github.com/pollen-robotics/microduck_rl",
+   "pages": [
+    "/routes",
+    "/guide",
+    "/resources"
+   ],
+   "text": "官方训练 microduck_rl （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://github.com/pollen-robotics/elec_RPI_Robot_HAT",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "官方 RPI Robot HAT 工程 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 4
+  },
+  {
+   "href": "https://github.com/7757/fanduck",
+   "pages": [
+    "/routes",
+    "/bom",
+    "/resources"
+   ],
+   "text": "Fanduck XL330 资料包 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 8
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "XL330 CAD v1.1 源文件 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://github.com/Qiaozhi012/microduck-s288",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "Microduck-S288 仓库 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 4
+  },
+  {
+   "href": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/BUILD_GUIDE.md",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "安装教程 BUILD_GUIDE （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/TRAIN_GUIDE.md",
+   "pages": [
+    "/routes"
+   ],
+   "text": "训练教程 TRAIN_GUIDE （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/07-deployment.md",
+   "pages": [
+    "/routes"
+   ],
+   "text": "部署教程 07-deployment （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/DESIGN_GUIDE.md",
+   "pages": [
+    "/routes"
+   ],
+   "text": "选型思路 DESIGN_GUIDE （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://pollen-robotics.com/microduck/",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "官方产品页 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://duck.fandcode.com/",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "Fanduck 官网 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 3
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/NOTICE.md",
+   "pages": [
+    "/routes",
+    "/resources"
+   ],
+   "text": "复刻主仓 NOTICE （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://fanhao375.github.io/microduck-replica/motion-plaza/",
+   "pages": [
+    "/guide",
+    "/resources"
+   ],
+   "text": "复刻动作广场 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://space.bilibili.com/312747174/lists/9279084?type=season",
+   "pages": [
+    "/guide",
+    "/resources"
+   ],
+   "text": "B 站装配合集 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf",
+   "pages": [
+    "/guide"
+   ],
+   "text": "安装指导书 PDF ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://www.bilibili.com/video/BV1Eih46HE8C/",
+   "pages": [
+    "/guide"
+   ],
+   "text": "B 站第 11 集：ID 与零点 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://www.bilibili.com/video/BV1Xppb6tECr/",
+   "pages": [
+    "/guide"
+   ],
+   "text": "B 站第 2 集：小腿安装 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://www.bilibili.com/video/BV1ycpb6yEwB/",
+   "pages": [
+    "/guide"
+   ],
+   "text": "B 站第 3 集：大腿安装 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-replica-image-20261104",
+   "pages": [
+    "/guide",
+    "/software",
+    "/resources"
+   ],
+   "text": "镜像发布页（20261104） ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 8
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.9",
+   "pages": [
+    "/guide",
+    "/software",
+    "/resources"
+   ],
+   "text": "最新软件发布（2026.12.9） ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 6
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/tree/master/software/training",
+   "pages": [
+    "/guide",
+    "/resources"
+   ],
+   "text": "飞特训练工程 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/tree/master/software/training-studio",
+   "pages": [
+    "/guide",
+    "/resources"
+   ],
+   "text": "训练平台 / 动作实验室 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://github.com/joeynyc/awesome-microduck",
+   "pages": [
+    "/guide",
+    "/resources"
+   ],
+   "text": "Awesome Microduck 社区清单 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 4
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica#-鸭友贡献",
+   "pages": [
+    "/guide"
+   ],
+   "text": "主仓库的鸭友项目 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://raw.githubusercontent.com/fanhao375/microduck-replica/master/BOM/%E8%A3%85%E9%85%8DBOM-%E6%9C%BA%E6%A2%B0%E8%A1%8C%E8%80%85Robo-2026-11-02-%E5%B8%A6%E9%87%87%E8%B4%AD%E9%93%BE%E6%8E%A5.xlsx",
+   "pages": [
+    "/bom"
+   ],
+   "text": "下载 Excel ↓",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=763812025816",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=1095772009248&skuId=6320047714661",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 5
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=575365901461&skuId=5435424470243",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=769425140324&skuId=5445604550341",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=1089647066599&skuId=6146736860515",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://detail.tmall.com/item.htm?id=775872575316",
+   "pages": [
+    "/bom"
+   ],
+   "text": "天猫采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=737603917521&skuId=5090650052053",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=683920556900&skuId=5062399686519",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=670727787832",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=539024647147&skuId=5716548727712",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=963037239628&skuId=6068333830994",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://detail.tmall.com/item.htm?id=534923831046",
+   "pages": [
+    "/bom"
+   ],
+   "text": "天猫采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 3
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=534923831046&skuId=5947341310639",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.taobao.com/item.htm?id=534923831046&skuId=5947341310640",
+   "pages": [
+    "/bom"
+   ],
+   "text": "淘宝采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://detail.tmall.com/item.htm?id=888852278057&skuId=5902232407790",
+   "pages": [
+    "/bom"
+   ],
+   "text": "天猫采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://item.jd.com/100076261957.html",
+   "pages": [
+    "/bom"
+   ],
+   "text": "京东采购 ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/docs/wiring3d/app.js",
+   "pages": [
+    "/wiring"
+   ],
+   "text": "步骤原文 docs/wiring3d/app.js ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/calib/hd1910-calibration.option-a.toml",
+   "pages": [
+    "/wiring"
+   ],
+   "text": "飞特版标定文件 hd1910-calibration.option-a.toml ↗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/radxa-cubie-a7z/image/README.md",
+   "pages": [
+    "/software"
+   ],
+   "text": "A7Z 烧录与配网说明 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/software/orangepi-zero3w/image/README.md",
+   "pages": [
+    "/software"
+   ],
+   "text": "Orange Pi 说明 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104.img.xz",
+   "pages": [
+    "/software"
+   ],
+   "text": "镜像 .img.xz（约 756 MB）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104.img.xz.sha256",
+   "pages": [
+    "/software"
+   ],
+   "text": "校验文件 .sha256",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://etcher.balena.io/",
+   "pages": [
+    "/software",
+    "/resources"
+   ],
+   "text": "balenaEtcher",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://www.raspberrypi.com/software/",
+   "pages": [
+    "/software"
+   ],
+   "text": "Raspberry Pi Imager",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/overlay/usr/share/doc/microduck/%E6%A8%A1%E5%9E%8B%E8%AF%B4%E6%98%8E.txt",
+   "pages": [
+    "/software"
+   ],
+   "text": "/usr/share/doc/microduck/模型说明.txt",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3",
+   "pages": [
+    "/software"
+   ],
+   "text": "2026.12.3 发布说明 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/microduck-software-v2026.11.20/software/updater/stock1104/README.md",
+   "pages": [
+    "/software"
+   ],
+   "text": "原版 1104 原卡准备说明 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104-licenses.txt",
+   "pages": [
+    "/software"
+   ],
+   "text": "licenses.txt · 许可清单 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104-models.txt",
+   "pages": [
+    "/software"
+   ],
+   "text": "models.txt · 模型 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104-third-party.txt",
+   "pages": [
+    "/software"
+   ],
+   "text": "third-party.txt · 第三方组件 →",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/software/studio/deploy/OFFLINE.md",
+   "pages": [
+    "/software"
+   ],
+   "text": "",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/踩坑记录.md",
+   "pages": [
+    "/pitfalls"
+   ],
+   "text": "上游《踩坑记录》 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 9
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/docs/Xbox%E6%89%8B%E6%9F%84%E8%93%9D%E7%89%99%E5%8F%8D%E5%A4%8D%E6%96%AD%E7%BA%BF-20261208.md",
+   "pages": [
+    "/pitfalls"
+   ],
+   "text": "上游《Xbox 手柄蓝牙反复断线》 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/blob/master/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95.md",
+   "pages": [
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "上游《踩坑记录》 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/issues",
+   "pages": [
+    "/pitfalls",
+    "/resources"
+   ],
+   "text": "复刻主仓 Issues （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 4
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica-cad/releases/tag/v2.2",
+   "pages": [
+    "/resources"
+   ],
+   "text": "CAD Releases · v2.2 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/raw/refs/heads/master/BOM/%E8%A3%85%E9%85%8DBOM-%E6%9C%BA%E6%A2%B0%E8%A1%8C%E8%80%85Robo-2026-11-02-%E5%B8%A6%E9%87%87%E8%B4%AD%E9%93%BE%E6%8E%A5.xlsx",
+   "pages": [
+    "/resources"
+   ],
+   "text": "BOM 原表 Excel 带原始采购链接的 Excel；与在线页同步。 文件 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica/releases",
+   "pages": [
+    "/resources"
+   ],
+   "text": "全部发布记录 镜像与软件版本历史；旧卡更新前先看对应说明。 发布 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://lathamz.github.io/microduck-color-studio/",
+   "pages": [
+    "/resources"
+   ],
+   "text": "Microduck 配色工作室 打印前在网页里给 70 个零件上色，按库存推荐配色，导出 3MF（LathamZ）。 工",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/kissqy/Microduck-kissqy",
+   "pages": [
+    "/resources"
+   ],
+   "text": "Microduck-kissqy 飞特 HD1910 的训练流程与控制实现参考（kissqy）。 参考 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 2
+  },
+  {
+   "href": "https://docs.radxa.com/en/zero/zero3",
+   "pages": [
+    "/resources"
+   ],
+   "text": "Radxa ZERO 3 官方文档 主板硬件设计、系统与下载资料。 文档 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "http://doc.feetech.cn/",
+   "pages": [
+    "/resources"
+   ],
+   "text": "飞特官网资料站 飞特 FD 调试软件与产品资料（HTTP 站点）；HD-1910 波特率 1 Mbps。 工具 （在新窗",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/fanhao375/microduck-replica-cad/issues",
+   "pages": [
+    "/resources"
+   ],
+   "text": "CAD 仓库 Issues （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://space.bilibili.com/312747174",
+   "pages": [
+    "/resources"
+   ],
+   "text": "B 站 · 机械行者Robo （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/LathamZ/microduck-color-studio",
+   "pages": [
+    "/resources"
+   ],
+   "text": "配色工作室 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/pollen-robotics/microduck/blob/main/LICENSE",
+   "pages": [
+    "/resources"
+   ],
+   "text": "LICENSE （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh",
+   "pages": [
+    "/resources"
+   ],
+   "text": "许可说明 （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/7757/fanduck/blob/main/LICENSES.md",
+   "pages": [
+    "/resources"
+   ],
+   "text": "LICENSES.md （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  },
+  {
+   "href": "https://github.com/Qiaozhi012/microduck-s288/blob/main/NOTICE.md",
+   "pages": [
+    "/resources"
+   ],
+   "text": "S288 NOTICE （在新窗口打开）",
+   "target": "_blank",
+   "rel": "noreferrer noopener",
+   "count": 1
+  }
+ ],
+ "internalCount": 272,
+ "badInternal": [
+  {
+   "from": "/",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/routes",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/guide",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/bom",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/wiring",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/software",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/pitfalls",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  },
+  {
+   "from": "/resources",
+   "href": "#main-content",
+   "text": "跳到正文",
+   "reason": "unknown route"
+  }
+ ],
+ "anchors": [
+  {
+   "path": "/routes",
+   "id": "quiz"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p0"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p1"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p2"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p3"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p4"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p5"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p6"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p7"
+  },
+  {
+   "path": "/guide",
+   "id": "phase-p8"
+  },
+  {
+   "path": "/pitfalls",
+   "id": "safety"
+  },
+  {
+   "path": "/resources",
+   "id": "faq"
+  },
+  {
+   "path": "/routes",
+   "id": "compare"
+  },
+  {
+   "path": "/routes",
+   "id": "routes"
+  },
+  {
+   "path": "/routes",
+   "id": "other-options"
+  },
+  {
+   "path": "/routes",
+   "id": "honesty"
+  },
+  {
+   "path": "/routes",
+   "id": "route-feitech"
+  },
+  {
+   "path": "/routes",
+   "id": "route-xl330"
+  },
+  {
+   "path": "/routes",
+   "id": "route-s288"
+  },
+  {
+   "path": "/pitfalls",
+   "id": "featured"
+  },
+  {
+   "path": "/pitfalls",
+   "id": "all"
+  },
+  {
+   "path": "/resources",
+   "id": "versions"
+  },
+  {
+   "path": "/resources",
+   "id": "links"
+  },
+  {
+   "path": "/resources",
+   "id": "credits"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+﻿{
+ "bodyH": 17863,
+ "scrollW": 794,
+ "clientW": 794,
+ "printBtn": "hidden",
+ "resetBtn": "hidden",
+ "header": "hidden",
+ "footer": "hidden",
+ "rail": "hidden",
+ "mobilenav": "hidden",
+ "phaseActions": "hidden",
+ "stepLinks": "hidden",
+ "titles": 56,
+ "checked": [
+  {
+   "bg": "rgb(23, 25, 30)",
+   "svg": "rgb(255, 212, 59)"
+  },
+  {
+   "bg": "rgb(23, 25, 30)",
+   "svg": "rgb(255, 212, 59)"
+  }
+ ],
+ "revealed": 0,
+ "pageRule": "@media print {\n  @page { size: a4; margin: 14mm 12mm; }\n  body { print-color-adj"
+}

@@ -1,0 +1,9 @@
+﻿CHIPS [{"w":142,"h":30},{"w":117,"h":30},{"w":143,"h":30}] PRINTBTN {"w":132,"h":36}
+CPJUMP {"overflowX":"visible","mask":"none","after":"none","afterBg":"none","sw":390,"cw":390}
+WIRING {"officialOld":0,"newLabel":10,"hasDisclaimer":true}
+BOM_PRINT [{"tab":"purchased","display":"block","h":7989},{"tab":"prints","display":"none","h":0},{"tab":"hidden","display":"none","h":0}]
+HOME {"headerH":65,"nav":["路线","手搓步骤","采购清单","接线图","首跑操控","翻车急救","资料库"],"heroBtns":[{"t":"开始手搓 →","w":117,"h":44},{"t":"先选路线","w":94,"h":44}]}
+/routes {"scrollable":null,"chain":[{"cls":"cp-jump","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"routes-page content-page","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"MAIN","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"app","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"DIV","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390}]}
+/pitfalls {"scrollable":null,"chain":[{"cls":"cp-jump","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"pit-page content-page","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"MAIN","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"app","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"DIV","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390}]}
+/resources {"scrollable":null,"chain":[{"cls":"cp-jump","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"res-page content-page","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"MAIN","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"app","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390},{"cls":"DIV","ovx":"visible","sw":390,"cw":390,"w":390,"left":0,"right":390}]}
+LAST_LINK {"text":"诚实说明","left":349,"right":421,"vw":390,"inView":false}

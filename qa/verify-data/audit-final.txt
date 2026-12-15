@@ -1,0 +1,25 @@
+﻿[home@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=28 svgBad=2 h=6659
+[home@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=21 svgBad=3 h=10511
+[home@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=21 svgBad=3 h=11377
+[routes@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=65 svgBad=0 h=9128
+[routes@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=59 svgBad=1 h=12333
+[routes@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=59 svgBad=1 h=15109
+[guide@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=90 svgBad=0 h=17193
+[guide@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=91 svgBad=1 h=20050
+[guide@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=91 svgBad=1 h=28243
+[bom@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=28 svgBad=1 h=6993
+[bom@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=21 svgBad=2 h=14450
+[bom@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=21 svgBad=2 h=15556
+[wiring@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=39 svgBad=0 h=6445
+[wiring@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=32 svgBad=1 h=10349
+[wiring@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=32 svgBad=1 h=11282
+[software@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=45 svgBad=2 h=13150
+[software@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=38 svgBad=3 h=15136
+[software@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=38 svgBad=3 h=19940
+[pitfalls@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=163 svgBad=0 h=10431
+[pitfalls@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=156 svgBad=1 h=15267
+[pitfalls@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=164 svgBad=1 h=19972
+[resources@1440] ok h1=1 ovf=0 scrW=1440/1440 errors=0 targets<40=74 svgBad=0 h=10385
+[resources@768] ok h1=1 ovf=0 scrW=768/768 errors=0 targets<40=67 svgBad=1 h=13110
+[resources@390] ok h1=1 ovf=0 scrW=390/390 errors=0 targets<40=67 svgBad=1 h=14231
+DONE

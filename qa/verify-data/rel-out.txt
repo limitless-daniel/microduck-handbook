@@ -1,0 +1,62 @@
+﻿== microduck-software-v2026.12.9 == published: 2026-12-11T02:29:57Z | name: 2026.12.9 正式软件 · 手柄按键设置（每个键都能改）、13 个官方情绪 · 配套驱动 control.69
+适用于 **Radxa ZERO 3W + 飞特 HD-1910** 的公开 1104 系列。在 2026.12.8 上加了两样：手柄按键设置、官方情绪，另外修了几个问题。新功能要配套驱动 control.69。
+### 手柄 → 按键设置
+- 新页面「手柄 → 按键设置」：每个功能一行，写着现在用哪个键。点「改」，再按一下手柄上的键（也可以从下拉里挑），直接顶替旧的，提示里能撤销；一个功能可以放在几个键上。右边是手柄图，每个键拉一条线写它现在做什么。
+- **组合键**：LB / RB / LT / RT 可以设成修饰键，按住它再按别的键就是组合键。
+- **摇杆**：四个摇杆轴各管什么（走路前后 / 横移 / 转向 / 头）、反向、最大速度、死区都能改。至少要有一个轴管走路前后。
+- **开关也能放到键上**：追激光、自主、跟随、合唱、允许合唱、东张西望、开机打招呼。按一下马上生效，打开叫一声，关掉叫两声。
+- **按键测试**：按什么键都只在图上显示它会做什么，鸭子不动（Select 照样能卸力）。
+- **锁定的键**：Start（进出模型接管）和 Select（卸力 / 按住关机）不能改；R3 留给语音（按住说话），不放功能。
+- **默认键**跟以前一样，另外加了 十字左 = 倒立、L3 = 跳跃。以前在「动作」页绑过的键照旧保留，跟新默认键重复时自动整理（保留你自己绑的），页面上写明改了什么。
+- 设置存在鸭子卡上，重启、更新以后都还在，网页关着手柄也照这份设置来。可以导出 / 导入 JSON，搬到另一只鸭子上。
+### 官方情绪
+- 「动作」页新加一组「官方情绪」，13 个：难过、委屈、好奇、疑惑、点头、爽快答应、摇头、不服气、生气、调皮、兴奋、不耐烦、大笑。
+- 鸭子主程序自己做（头、身体、嘴巴一起动，配上叫声），手柄连着也能用。做的时候摇杆暂停，做完接着走。
+- 可以在动作页点播放，也可以在按键设置里放到手柄键上。先按 Start 站好再做。
+- 「动作」页的「我的动作」改成一个固定高度的框，里面上下滑；顶上加了筛选：全部 / 内置 / 导入 / 情
+
+== microduck-software-v2026.12.3 == published: 2026-12-01T15:15:19Z | name: 2026.12.3 正式软件 · 追激光，可选的新版配套驱动
+适用于 **Radxa ZERO 3W + 飞特 HD-1910** 的公开 1104 系列。
+### 新增：追激光
+- 在手柄页下方的网页开关里打开「追激光」：鸭子的头跟着地上的红色激光点转，腿跟着走过去。手柄摇杆随时可以接管。
+- 需要三样：接好摄像头并且摄像头页有画面；一支红色激光笔；装好下面的新版配套驱动。没装新驱动时「追激光」按钮不可用。
+- 「自主模式」这一版没有开放，按钮仍不可用。
+### 新版配套驱动（可选，还没有在真鸭子上验证）
+- 主程序 robotd（`replica-0211-feetech-control.60`）、手柄程序 padd、摄像头程序 mediad 换成基于官方 daemon 0.21.1 的版本。**只有追激光需要它。不装照常使用**，鸭子继续跑原来的主程序。
+- 安装分两步：
+  1. 在 Studio → 设置 → 软件更新 里装 **2026.12.3**（只换网页和语音）。
+  2. 在同一页的「配套驱动更新」里点安装。这时鸭子要已经标定好、处在运动控制模式，关掉策略并卸力，放稳或扶稳。安装会停掉控制服务、换上三个程序、重启并逐项核验；核验不过会自动换回旧的。
+- 退回：同一处点「恢复旧配套驱动」。**注意**：装完新驱动以后，如果重新标定、改了主程序参数或手柄设置，「恢复旧配套驱动」会拒绝执行。想留退路的话，装完先试用，确定要留下再动标定。
+- 没有摄像头、或者暂时不玩追激光的，建议先不要装新驱动。
+### 安装软件
+- **已经是 2026.12.2，或 2026.11.25 及更早、已开通在线更新的卡**：Studio → 设置 → 软件更新 → 检查更新，安装 **2026.12.3**。装之前退出运动模型即可，站着、卸力都可以。
+- **还停在 2026.11.27 到 2026.12.1 的卡**：网页上装不了任何更新包，先按 [2026.12.2 的说明](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-softwar
+
+== microduck-replica-image-20261104 == published: 2026-11-04T10:57:46Z | name: 1104 正式镜像 · Radxa ZERO 3W · 预装软件 2026.12.9
+**新卡烧录**　Radxa ZERO 3W + 飞特 HD-1910 的 1104 镜像已预装正式软件 **2026.12.9**。下载 [整卡镜像](https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104.img.xz) 和 [同名校验文件](https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104.img.xz.sha256)，核对 SHA-256 后烧录到新卡，完成配网、调零和标定。
+镜像 SHA-256：`5a4b9e7e6030931b881c8bb664f74d046962dc65a698fa87bba0154ad189a1c4`
+**已有 1104 卡**　已经准备过的卡可打开 **Studio → 设置 → 软件更新** 查看说明并确认安装。原版 1104 首次在线升级，请先按 [原卡准备说明](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.11.20) 验签并运行工具，重启一次。[2026.12.9 正式软件说明和离线更新包](https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.9)。这条发布流程只更新下载文件，已经烧录的卡由使用者决定何时安装。
+本次构建以 1104 原厂镜像为底，保留其主板和舵机适配。镜像与签名软件的构建核验结果见 [1104-build.json](https://github.com/fanhao375/
+
+node : node:internal/deps/undici/undici:13510
+所在位置 行:14 字符: 64
++ ... P\md-verify\rel.mjs"; node "$env:TEMP\md-verify\rel.mjs" 2>&1 | Out-F ...
++                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/deps/undici/undici:13510:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+      Error.captureStackTrace(err);
+            ^
+
+TypeError: fetch failed
+    at node:internal/deps/undici/undici:13510:13
+    at async file:///C:/Users/daniel.lee/AppData/Local/Temp/md-verify/rel.mjs:9:9 {
+  [cause]: Error: read ECONNRESET
+      at TLSWrap.onStreamRead (node:internal/stream_base_commons:216:20) {
+    errno: -4077,
+    code: 'ECONNRESET',
+    syscall: 'read'
+  }
+}
+
+Node.js v22.20.0

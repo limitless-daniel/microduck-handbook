@@ -1,0 +1,19 @@
+﻿
+> microduck-handbook@1.0.0 test:e2e
+> node tests/e2e.mjs
+
+✓ 首页：主视觉、路线卡、九阶段、成本合计 — 3 cards / 9 phases / ¥2,969.23 / 60.6%
+✓ 移动端：菜单可开合，导航到步骤页 — menu → #/guide
+✓ 响应式：1440 / 768 / 390 全站无横向溢出、无 console 错误 — 8 routes × 3 widths clean
+✓ 跳过导航：跳转正文不触发路由回首页，焦点落在 main — hash intact / main focused
+✓ 选路线：3 题问答给出「飞特 HD-1910 复刻」推荐 — 飞特 HD-1910 复刻
+✓ 手搓步骤：勾选、持久化、深链定位、完成阶段、重置 — 56 steps / persist / deep-link / reset / print
+✓ 采购清单：合计 2,969.23，打印件开关、勾选、持久化与恢复 — 2969.23 → 2830.23 → 2660.23 → reset
+✓ 接线图：10 步切换、高亮、文字表、检查清单 — 10 steps / table / 11 checks
+✓ 首跑：检查清单持久化、复制按钮、手柄键位与安全提示 — 6 checks / copy / keymap / safety
+✓ 翻车急救：28 条、搜索、分类筛选、空状态、安全红线 — 28 cards / search 3 / safety 3
+✓ 资料库：版本矩阵、FAQ 展开、来源与许可 — versions / FAQ / licenses
+✓ 链接：外链新窗口 + noopener，站内 hash 路由均有效 — 268 external / 264 internal
+✓ 未知路由回退首页，标题正确 — fallback → home
+
+13/13 项通过

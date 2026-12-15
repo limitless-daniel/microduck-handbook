@@ -1,0 +1,934 @@
+﻿{
+ "/": [],
+ "/routes": [
+  {
+   "cls": "btn.btn--sm",
+   "name": "去官网看看 （在新窗口打开）",
+   "w": 118,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--sm",
+   "name": "打开仿真玩五分钟 （在新窗口打开）",
+   "w": 157,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--sm",
+   "name": "看 Fanduck 资料 （在新窗口打开）",
+   "w": 154,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "先看翻车急救 →",
+   "w": 129,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "去资料库核对原始资料 →",
+   "w": 181,
+   "h": 36
+  }
+ ],
+ "/guide": [
+  {
+   "cls": "btn.btn--ghost",
+   "name": "打印 / 存 PDF",
+   "w": 132,
+   "h": 36
+  },
+  {
+   "cls": "guide-chip.is-active",
+   "name": "00 先看懂，再决定 0/7",
+   "w": 142,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "01 备料与下单 0/6",
+   "w": 117,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "02 收货验收与打印 0/5",
+   "w": 143,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "03 舵机编号与中位 0/5",
+   "w": 143,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "04 机械装配 0/6",
+   "w": 108,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "05 电气接线 0/7",
+   "w": 108,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "06 烧录镜像与配网 0/6",
+   "w": 142,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "07 标定、手柄、急停、首跑 0/8",
+   "w": 188,
+   "h": 30
+  },
+  {
+   "cls": "guide-chip",
+   "name": "08 从走到“活” 0/6",
+   "w": 131,
+   "h": 30
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：备料与下单 →",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：收货验收与打印 →",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：舵机编号与中位 →",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 150,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：机械装配 →",
+   "w": 169,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 150,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：电气接线 →",
+   "w": 169,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：烧录镜像与配网 →",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：标定、手柄、急停、首跑 →",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "下一阶段：从走到“活” →",
+   "w": 326,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "标记本阶段全部完成",
+   "w": 170,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "去资料库看看 →",
+   "w": 150,
+   "h": 36
+  }
+ ],
+ "/bom": [
+  {
+   "cls": "bom-reserve__preset",
+   "name": "¥0",
+   "w": 36,
+   "h": 42
+  }
+ ],
+ "/wiring": [
+  {
+   "cls": "wiring-reset",
+   "name": "清空勾选",
+   "w": 38,
+   "h": 36
+  }
+ ],
+ "/software": [],
+ "/pitfalls": [
+  {
+   "cls": "pit-cat.is-active",
+   "name": "全部 28",
+   "w": 72,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "采购 5",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "打印 4",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "装配 3",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "接线 5",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "软件 4",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "首跑 4",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-cat",
+   "name": "安全 3",
+   "w": 70,
+   "h": 38
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「NP-F550」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「电池」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「BOM」搜索",
+   "w": 41,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「ToF」搜索",
+   "w": 36,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「VL53L5CX」搜索",
+   "w": 64,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「传感器」搜索",
+   "w": 49,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「HD-1910」搜索",
+   "w": 55,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「XL330」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「舵机」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「脚序」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「预算」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「工具」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「隐藏成本」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「URT2」搜索",
+   "w": 43,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「调试板」搜索",
+   "w": 49,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「配 ID」搜索",
+   "w": 42,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「2.0 mm」搜索",
+   "w": 52,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「3MF」搜索",
+   "w": 39,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「XL330」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「版本」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「3MF」搜索",
+   "w": 39,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「切片」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「耗材」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「Bambu P2S」搜索",
+   "w": 70,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「TPU」搜索",
+   "w": 38,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「3MF」搜索",
+   "w": 39,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「软嘴」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「TPU」搜索",
+   "w": 38,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「轮滑」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「选装」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「舵机 ID」搜索",
+   "w": 52,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「总线」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「/dev/ttyS2」搜索",
+   "w": 65,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「舵机中位」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「螺丝」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「装配顺序」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「左右」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「线束」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「HUB 开关」搜索",
+   "w": 61,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「ToF」搜索",
+   "w": 36,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「J5」搜索",
+   "w": 32,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「I²C」搜索",
+   "w": 33,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「3.3 V」搜索",
+   "w": 42,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「摄像头」搜索",
+   "w": 49,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「IMX219」搜索",
+   "w": 50,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「排线」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「CSI」搜索",
+   "w": 36,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「总线」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「HUB」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「舵机链」搜索",
+   "w": 49,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「J14」搜索",
+   "w": 35,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「IMU」搜索",
+   "w": 38,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「ID 200」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「BNO085」搜索",
+   "w": 56,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「LSM6DSV16X」搜索",
+   "w": 75,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「香蕉板」搜索",
+   "w": 49,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「HUB J3」搜索",
+   "w": 52,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「焊接」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「供电」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「镜像」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「ZERO 3W」搜索",
+   "w": 60,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「XL330」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「S288」搜索",
+   "w": 43,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「镜像」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「烧录」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「SHA-256」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「SD 卡」搜索",
+   "w": 45,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「热点」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「Studio」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「10.42.0.1:8000」搜索",
+   "w": 77,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「Clash」搜索",
+   "w": 45,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「配网」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「手柄」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「G50 Pro」搜索",
+   "w": 55,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「X 档」搜索",
+   "w": 39,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「蓝牙」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「IMU 方向」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「零位」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「标定」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「上手清单」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「IMU」搜索",
+   "w": 38,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「首次开机」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「0x6B」搜索",
+   "w": 43,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「诊断」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「首次开机」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「热点」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「3 分钟」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「掉电」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「供电」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「电池」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「移动电源」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「急停」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「Select」搜索",
+   "w": 48,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「卸力」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「低电量」搜索",
+   "w": 49,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「锂电」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「NP-F550」搜索",
+   "w": 59,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「充电」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「安全」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「断电」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「焊接」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「排线」搜索",
+   "w": 40,
+   "h": 21
+  },
+  {
+   "cls": "pit-card__tag",
+   "name": "用标签「极性」搜索",
+   "w": 40,
+   "h": 21
+  }
+ ],
+ "/resources": [
+  {
+   "cls": "btn.btn--dark",
+   "name": "翻车急救",
+   "w": 105,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "复刻主仓 Issues （在新窗口打开）",
+   "w": 147,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "去复刻主仓库 （在新窗口打开）",
+   "w": 129,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "去 CAD 仓库 （在新窗口打开）",
+   "w": 123,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--dark",
+   "name": "回到路线对比",
+   "w": 168,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--primary",
+   "name": "从第 0 阶段开始",
+   "w": 182,
+   "h": 36
+  },
+  {
+   "cls": "btn.btn--ghost",
+   "name": "翻车急救",
+   "w": 358,
+   "h": 36
+  }
+ ]
+}

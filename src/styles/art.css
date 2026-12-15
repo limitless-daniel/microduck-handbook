@@ -1,0 +1,169 @@
+/* ============================================================
+   MicroDuck 手搓手册 · Artwork
+   Hero mascot (DuckHero), brand mark (DuckMark), footer mini
+   duck (DuckMini). Animations are subtle and fully disabled
+   under prefers-reduced-motion.
+   ============================================================ */
+
+/* ============================================================
+   DuckHero
+   ============================================================ */
+.duck-hero {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* whole character bobs while the shadow stays on the ground */
+.duck-hero__float {
+  animation: duck-bob 4.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  will-change: transform;
+}
+.duck-hero__shadow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: duck-shadow 4.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  will-change: transform;
+}
+
+.duck-hero__spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: duck-twinkle 3.8s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+.duck-hero__spark--2 {
+  animation-delay: -1.3s;
+  animation-duration: 4.4s;
+}
+.duck-hero__spark--3 {
+  animation-delay: -2.5s;
+  animation-duration: 3.2s;
+}
+.duck-hero__spark--4 {
+  animation-delay: -0.7s;
+  animation-duration: 5s;
+}
+
+/* camera-lens shutter blink */
+.duck-hero__lid {
+  transform-box: fill-box;
+  transform-origin: 50% 0%;
+  transform: scaleY(0);
+  animation: duck-blink 5.8s infinite;
+  will-change: transform;
+}
+.duck-hero__blink-line {
+  opacity: 0;
+  animation: duck-blink-line 5.8s infinite;
+}
+
+@keyframes duck-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-7px);
+  }
+}
+@keyframes duck-shadow {
+  from {
+    transform: scaleX(1);
+  }
+  to {
+    transform: scaleX(0.93);
+  }
+}
+@keyframes duck-twinkle {
+  0%,
+  100% {
+    transform: scale(0.8) rotate(-8deg);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scale(1.08) rotate(6deg);
+    opacity: 1;
+  }
+}
+@keyframes duck-blink {
+  0%,
+  86%,
+  100% {
+    transform: scaleY(0);
+  }
+  89%,
+  92% {
+    transform: scaleY(1);
+  }
+  94% {
+    transform: scaleY(0);
+  }
+}
+@keyframes duck-blink-line {
+  0%,
+  87%,
+  94%,
+  100% {
+    opacity: 0;
+  }
+  88.5%,
+  92% {
+    opacity: 1;
+  }
+}
+/* ============================================================
+   DuckMark
+   ============================================================ */
+.duck-mark {
+  display: block;
+  max-width: 100%;
+}
+
+/* ============================================================
+   DuckMini (dark footer)
+   ============================================================ */
+.duck-mini {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.duck-mini__float {
+  animation: duck-mini-bob 4.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  will-change: transform;
+}
+.duck-mini__spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: duck-twinkle 3.6s ease-in-out infinite;
+}
+.duck-mini__spark--2 {
+  animation-delay: -1.6s;
+  animation-duration: 4.6s;
+}
+@keyframes duck-mini-bob {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-4px);
+  }
+}
+/* ============================================================
+   Reduced motion: freeze everything in place
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  .duck-hero__float,
+  .duck-hero__shadow,
+  .duck-hero__spark,
+  .duck-hero__lid,
+  .duck-hero__blink-line,
+  .duck-mini__float,
+  .duck-mini__spark {
+    animation: none !important;
+  }
+  .duck-hero__lid {
+    transform: scaleY(0);
+  }
+}

@@ -1,0 +1,7 @@
+﻿BOM_PRINT [{"tab":"purchased","display":"block","hidden":false,"h":2346,"sw":1240},{"tab":"prints","display":"none","hidden":true,"h":0,"sw":0},{"tab":"hidden","display":"none","hidden":true,"h":0,"sw":0}]
+SW_STICKY {"sy":700,"toc":{"top":226,"bottom":287,"pos":"sticky"},"headerBottom":65}
+SW_STICKY {"sy":3000,"toc":{"top":64,"bottom":125,"pos":"sticky"},"headerBottom":65}
+SW_STICKY {"sy":6000,"toc":{"top":64,"bottom":125,"pos":"sticky"},"headerBottom":65}
+SW_TOC [{"tag":"BUTTON","text":"01\n开跑前检查","href":null},{"tag":"BUTTON","text":"02\n下载与烧卡","href":null},{"tag":"BUTTON","text":"03\n首次开机配网","href":null},{"tag":"BUTTON","text":"04\n上手清单","href":null},{"tag":"BUTTON","text":"05\n手柄键位","href":null},{"tag":"BUTTON","text":"06\n安全与急停","href":null},{"tag":"BUTTON","text":"07\n故障速查","href":null},{"tag":"BUTTON","text":"08\n更新与许可","href":null},{"tag":"BUTTON","text":"急停","href":null}]
+SW_CLICK {"sy":4952,"tocTop":64,"tocBottom":125,"headerBottom":65,"heads":[{"id":"","top":213}]}
+GUIDE_STICKY {"toc":{"top":64,"bottom":112,"h":48,"pos":"sticky"},"headerBottom":65}

@@ -1,0 +1,614 @@
+[
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/BOM/README.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/BOM/README.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://store.pollen-robotics.com/products/microduck",
+  "status": 429,
+  "ok": false,
+  "finalUrl": "https://store.pollen-robotics.com/products/microduck",
+  "ct": "text/plain",
+  "body": "local_rate_limited"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica-cad",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica-cad",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/pollen-robotics/microduck",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/pollen-robotics/microduck",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/%E7%83%A7%E5%BD%95%E5%92%8C%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8.md",
+  "status": 429,
+  "ok": false,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/%E7%83%A7%E5%BD%95%E5%92%8C%E7%AC%AC%E4%B8%80%E6%AC%A1%E4%BD%BF%E7%94%A8.md",
+  "ct": "text/html; charset=utf-8",
+  "body": "<html> <head> <meta content=\"origin\" name=\"referrer\"> <title>Rate limit &middot; GitHub</title> <meta name=\"viewport\" co"
+ },
+ {
+  "url": "https://github.com/pollen-robotics/elec_RPI_Robot_HAT",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/pollen-robotics/elec_RPI_Robot_HAT",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/pollen-robotics/microduck_rl",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/pollen-robotics/microduck_rl",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/7757/fanduck",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/7757/fanduck",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica-cad/releases/tag/v1.1",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://huggingface.co/spaces/pollen-robotics/microduck-simulator",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/TRAIN_GUIDE.md",
+  "status": 429,
+  "ok": false,
+  "finalUrl": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/TRAIN_GUIDE.md",
+  "ct": "text/html; charset=utf-8",
+  "body": "<html> <head> <meta content=\"origin\" name=\"referrer\"> <title>Rate limit &middot; GitHub</title> <meta name=\"viewport\" co"
+ },
+ {
+  "url": "https://github.com/Qiaozhi012/microduck-s288",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/Qiaozhi012/microduck-s288",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/BUILD_GUIDE.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/BUILD_GUIDE.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/07-deployment.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/07-deployment.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/DESIGN_GUIDE.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/Qiaozhi012/microduck-s288/blob/main/docs/DESIGN_GUIDE.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/raw/refs/heads/master/docs/MicroDuck-Installation-Guide.pdf",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://raw.githubusercontent.com/fanhao375/microduck-replica/refs/heads/master/docs/MicroDuck-Installation-Guide.pdf",
+  "ct": "application/octet-stream",
+  "body": "%PDF-1.4 %���� ReportLab Generated PDF document (opensource) 1 0 obj << /F1 2 0 R /F2+0 292 0 R /F2+1 296 0 R /F3+0 300 "
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/NOTICE.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/NOTICE.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://fanhao375.github.io/microduck-replica/wiring3d/",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://fanhao375.github.io/microduck-replica/wiring3d/",
+  "ct": "text/html; charset=utf-8",
+  "body": "<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width,init"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica",
+  "status": 0,
+  "ok": false,
+  "error": "timeout"
+ },
+ {
+  "url": "https://fanhao375.github.io/microduck-replica/motion-plaza/",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://fanhao375.github.io/microduck-replica/motion-plaza/",
+  "ct": "text/html; charset=utf-8",
+  "body": "<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width, ini"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica-cad/raw/refs/heads/master/安装说明书/microduck装配安装说明书.pdf",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://raw.githubusercontent.com/fanhao375/microduck-replica-cad/refs/heads/master/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E%E4%B9%A6/microduck%E8%A3%85%E9%85%8D%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E%E4%B9%A6.pdf",
+  "ct": "application/octet-stream",
+  "body": "%PDF-1.4 %���� ReportLab Generated PDF document (opensource) 1 0 obj << /F1 2 0 R /F2+0 292 0 R /F2+1 296 0 R /F3+0 300 "
+ },
+ {
+  "url": "https://duck.fandcode.com/",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://duck.fandcode.com/",
+  "ct": "text/html",
+  "body": "<!doctype html> <html lang=\"zh-CN\"> <head> <meta charset=\"UTF-8\" /> <meta name=\"viewport\" content=\"width=device-width, i"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-replica-image-20261104",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-replica-image-20261104",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://pollen-robotics.com/microduck/",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/tree/master/software/training",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/tree/master/software/training",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://space.bilibili.com/312747174/lists/9279084?type=season",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/joeynyc/awesome-microduck",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/joeynyc/awesome-microduck",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://www.bilibili.com/video/BV1Eih46HE8C/",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://www.bilibili.com/video/BV1Xppb6tECr/",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://www.bilibili.com/video/BV1Xppb6tECr/",
+  "ct": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html><html lang=\"zh-Hans\"><head><meta name=\"format-detection\" content=\"telephone=no, email=no\"><meta http-equi"
+ },
+ {
+  "url": "https://www.bilibili.com/video/BV1ycpb6yEwB/",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://www.bilibili.com/video/BV1ycpb6yEwB/",
+  "ct": "text/html; charset=utf-8",
+  "body": "<!DOCTYPE html><html lang=\"zh-Hans\"><head><meta name=\"format-detection\" content=\"telephone=no, email=no\"><meta http-equi"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/fanhao375/microduck-replica/master/BOM/%E8%A3%85%E9%85%8DBOM-%E6%9C%BA%E6%A2%B0%E8%A1%8C%E8%80%85Robo-2026-11-02-%E5%B8%A6%E9%87%87%E8%B4%AD%E9%93%BE%E6%8E%A5.xlsx",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://raw.githubusercontent.com/fanhao375/microduck-replica/master/BOM/%E8%A3%85%E9%85%8DBOM-%E6%9C%BA%E6%A2%B0%E8%A1%8C%E8%80%85Robo-2026-11-02-%E5%B8%A6%E9%87%87%E8%B4%AD%E9%93%BE%E6%8E%A5.xlsx",
+  "ct": "application/octet-stream",
+  "body": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000�N�@��ZsX\u0001\u0000\u0000 \u0005\u0000\u0000\u0013\u0000\u0000\u0000[Content_Types].xml���n�0\u0010E���\u000f��Ub袪*\u0002�>�-R�\u0007���X�%�@���$�DEy\b6��s����`��&[@D�]��E�e�W�MK�"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica#-鸭友贡献",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.9",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/tree/master/software/training-studio",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=1095772009248&skuId=6320047714661",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=763812025816",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=575365901461&skuId=5435424470243",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=769425140324&skuId=5445604550341",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=1089647066599&skuId=6146736860515",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=539024647147&skuId=5716548727712",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=539024647147&skuId=5716548727712",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=963037239628&skuId=6068333830994",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=963037239628&skuId=6068333830994",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=683920556900&skuId=5062399686519",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=683920556900&skuId=5062399686519",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=737603917521&skuId=5090650052053",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=737603917521&skuId=5090650052053",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=670727787832",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=670727787832",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=534923831046&skuId=5947341310639",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=534923831046&skuId=5947341310639",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://item.taobao.com/item.htm?id=534923831046&skuId=5947341310640",
+  "status": 200,
+  "ok": true,
+  "finalUrl": "https://item.taobao.com/item.htm?id=534923831046&skuId=5947341310640",
+  "ct": "text/html;charset=utf-8",
+  "body": " <a id=\"a-link\"></a> <script charset=\"utf-8\" src=\"https://g.alicdn.com/mtb/lib-windvane/3.0.6/windvane.js\" crossorigin><"
+ },
+ {
+  "url": "https://detail.tmall.com/item.htm?id=775872575316",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://detail.tmall.com/item.htm?id=534923831046",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/calib/hd1910-calibration.option-a.toml",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/docs/wiring3d/app.js",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://detail.tmall.com/item.htm?id=888852278057&skuId=5902232407790",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://item.jd.com/100076261957.html",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/radxa-cubie-a7z/image/README.md",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/software/orangepi-zero3w/image/README.md",
+  "status": 429,
+  "ok": false,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/software/orangepi-zero3w/image/README.md",
+  "ct": "text/html; charset=utf-8",
+  "body": "<html> <head> <meta content=\"origin\" name=\"referrer\"> <title>Rate limit &middot; GitHub</title> <meta name=\"viewport\" co"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/releases/tag/microduck-software-v2026.12.3",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104.img.xz",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1349648156/5ff9e18e-3f16-47dc-a1fe-b1b43d472373?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-15T08%3A37%3A12Z&rscd=attachment%3B+filename%3Dmicroduck-replica-20261104.img.xz&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-15T07%3A36%3A56Z&ske=2026-12-15T08%3A37%3A12Z&sks=b&skv=2018-11-09&sig=5qOfTDMxc%2BHRMgSxtptTEZP55P%2FkzjszD6H1m5fwx0Y%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzMyNDAzNywibmJmIjoxNzk3MzIwNDM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.2jRot8aywbmCxWn52ppZByOO61fPTM3E3366AN9I5hg&response-content-disposition=attachment%3B%20filename%3Dmicroduck-replica-20261104.img.xz&response-content-type=application%2Foctet-stream",
+  "ct": "application/octet-stream",
+  "body": "�7zXZ\u0000\u0000\u0004�ִF\u0004���@��� !\u0001\u0016\u0000\u0000\u0000\u0000^�w��p���]\u0000\u0000o��� !\u0005�\u0013�\u001fv\\����4\u0014Wa�\u000e\u0010�����\u0012��M�\u001b�7�C$���QU����H�,��}\\�(��d7�\u00194l2�T\u0002#\u001f��W ݅Fz?"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/overlay/usr/share/doc/microduck/%E6%A8%A1%E5%9E%8B%E8%AF%B4%E6%98%8E.txt",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/software/image/overlay/usr/share/doc/microduck/%E6%A8%A1%E5%9E%8B%E8%AF%B4%E6%98%8E.txt",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104-licenses.txt",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1349648156/8288411a-60c5-41eb-bb92-5abb2461f6d6?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-15T08%3A37%3A24Z&rscd=attachment%3B+filename%3Dmicroduck-replica-20261104-licenses.txt&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-15T07%3A36%3A56Z&ske=2026-12-15T08%3A37%3A24Z&sks=b&skv=2018-11-09&sig=DBREYjI3A2hzXBCkkNoUdiiIhd40%2Bo%2B4kyHPx2yPjso%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzMyMDc0MiwibmJmIjoxNzk3MzIwNDQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MxqK2BeK9TUdkALzoEQ2cS8NWt_IgPwcXTL8h85wscw&response-content-disposition=attachment%3B%20filename%3Dmicroduck-replica-20261104-licenses.txt&response-content-type=application%2Foctet-stream",
+  "ct": "application/octet-stream",
+  "body": "Microduck 复刻镜像 —— 开源许可说明 本镜像由 microduck-replica 项目制作，免费下载，只供个人学习和非商业复刻， 不随任何收费产品分发。本镜像与 Pollen Robotics、Radxa、Armbian、飞特"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104-models.txt",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1349648156/2ef8c3ad-73c5-431c-b5fd-10d15bc26cdf?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-15T08%3A37%3A22Z&rscd=attachment%3B+filename%3Dmicroduck-replica-20261104-models.txt&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-15T07%3A36%3A30Z&ske=2026-12-15T08%3A37%3A22Z&sks=b&skv=2018-11-09&sig=rVf%2F8aCbG3lFMMUSjqhF%2FIRnJ0gjSHnB3tWIIWeqJ1c%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzMyMDc0MiwibmJmIjoxNzk3MzIwNDQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MxqK2BeK9TUdkALzoEQ2cS8NWt_IgPwcXTL8h85wscw&response-content-disposition=attachment%3B%20filename%3Dmicroduck-replica-20261104-models.txt&response-content-type=application%2Foctet-stream",
+  "ct": "application/octet-stream",
+  "body": "Microduck 复刻镜像 —— 模型说明 适用范围：本镜像 /opt/robot/feetech-ft5-r5/models/ 和 roller/ 下列出的全部模型（含各目录里的全部文件）。 一、作者和许可 --------------"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/software/studio/deploy/OFFLINE.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/software/studio/deploy/OFFLINE.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104-third-party.txt",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://release-assets.githubusercontent.com/github-production-release-asset/1349648156/229b4f8e-9fa0-47e3-91c8-49c6e4052419?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-15T08%3A36%3A46Z&rscd=attachment%3B+filename%3Dmicroduck-replica-20261104-third-party.txt&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-15T07%3A36%3A33Z&ske=2026-12-15T08%3A36%3A46Z&sks=b&skv=2018-11-09&sig=t8oUmnRkfNYM23%2Ft9ZaJXzPQOUDqoQ1kA%2FGOIvujnBw%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5NzMyMDc0MywibmJmIjoxNzk3MzIwNDQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.sEhHytccDkVbMICc5RQl0k1ENU--OgpUy5Swd4hoQ68&response-content-disposition=attachment%3B%20filename%3Dmicroduck-replica-20261104-third-party.txt&response-content-type=application%2Foctet-stream",
+  "ct": "application/octet-stream",
+  "body": "Microduck 复刻镜像 —— 第三方软件许可 本文件列出镜像里随我们的程序一起分发的第三方组件。系统底座（Armbian / Debian 的 软件包）的许可在 /usr/share/doc/<包名>/copyright，不在这里重复"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/踩坑记录.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/%E8%B8%A9%E5%9D%91%E8%AE%B0%E5%BD%95.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/master/docs/Xbox%E6%89%8B%E6%9F%84%E8%93%9D%E7%89%99%E5%8F%8D%E5%A4%8D%E6%96%AD%E7%BA%BF-20261208.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/blob/master/docs/Xbox%E6%89%8B%E6%9F%84%E8%93%9D%E7%89%99%E5%8F%8D%E5%A4%8D%E6%96%AD%E7%BA%BF-20261208.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/issues",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/issues",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://www.raspberrypi.com/software/",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica-cad/releases/tag/v2.2",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica-cad/releases/tag/v2.2",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica/releases",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/kissqy/Microduck-kissqy",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/kissqy/Microduck-kissqy",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/releases/download/microduck-replica-image-20261104/microduck-replica-20261104.img.xz.sha256",
+  "status": 0,
+  "ok": false,
+  "error": "timeout"
+ },
+ {
+  "url": "https://etcher.balena.io/",
+  "status": 0,
+  "ok": false,
+  "error": "timeout"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica-cad/issues",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/fanhao375/microduck-replica-cad/issues",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://lathamz.github.io/microduck-color-studio/",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://lathamz.github.io/microduck-color-studio/",
+  "ct": "text/html; charset=utf-8",
+  "body": "<!doctype html><html lang=\"zh-CN\"><head><meta charset=\"UTF-8\"><meta name=\"viewport\" content=\"width=device-width,initial-"
+ },
+ {
+  "url": "https://github.com/LathamZ/microduck-color-studio",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/LathamZ/microduck-color-studio",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/blob/microduck-software-v2026.11.20/software/updater/stock1104/README.md",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/fanhao375/microduck-replica/raw/refs/heads/master/BOM/%E8%A3%85%E9%85%8DBOM-%E6%9C%BA%E6%A2%B0%E8%A1%8C%E8%80%85Robo-2026-11-02-%E5%B8%A6%E9%87%87%E8%B4%AD%E9%93%BE%E6%8E%A5.xlsx",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://raw.githubusercontent.com/fanhao375/microduck-replica/refs/heads/master/BOM/%E8%A3%85%E9%85%8DBOM-%E6%9C%BA%E6%A2%B0%E8%A1%8C%E8%80%85Robo-2026-11-02-%E5%B8%A6%E9%87%87%E8%B4%AD%E9%93%BE%E6%8E%A5.xlsx",
+  "ct": "application/octet-stream",
+  "body": "PK\u0003\u0004\u0014\u0000\u0000\u0000\b\u0000�N�@��ZsX\u0001\u0000\u0000 \u0005\u0000\u0000\u0013\u0000\u0000\u0000[Content_Types].xml���n�0\u0010E���\u000f��Ub袪*\u0002�>�-R�\u0007���X�%�@���$�DEy\b6��s����`��&[@D�]��E�e�W�MK�"
+ },
+ {
+  "url": "https://github.com/7757/fanduck/blob/main/LICENSES.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/7757/fanduck/blob/main/LICENSES.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://docs.radxa.com/en/zero/zero3",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "http://doc.feetech.cn/",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "http://doc.feetech.cn/",
+  "ct": "text/html",
+  "body": "<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content=\"width=device-width,initial-scale=1\"><meta na"
+ },
+ {
+  "url": "https://space.bilibili.com/312747174",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ },
+ {
+  "url": "https://github.com/pollen-robotics/microduck/blob/main/LICENSE",
+  "status": 429,
+  "ok": false,
+  "finalUrl": "https://github.com/pollen-robotics/microduck/blob/main/LICENSE",
+  "ct": "text/html; charset=utf-8",
+  "body": "<html> <head> <meta content=\"origin\" name=\"referrer\"> <title>Rate limit &middot; GitHub</title> <meta name=\"viewport\" co"
+ },
+ {
+  "url": "https://github.com/Qiaozhi012/microduck-s288/blob/main/NOTICE.md",
+  "status": 206,
+  "ok": true,
+  "finalUrl": "https://github.com/Qiaozhi012/microduck-s288/blob/main/NOTICE.md",
+  "ct": "text/html; charset=utf-8",
+  "body": " <!DOCTYPE html> <html lang=\"en\" data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\" data-a11y-animat"
+ },
+ {
+  "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh",
+  "status": 0,
+  "ok": false,
+  "error": "fetch failed"
+ }
+]

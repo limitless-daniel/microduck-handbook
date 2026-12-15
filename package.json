@@ -1,0 +1,25 @@
+{
+  "name": "microduck-handbook",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MicroDuck 手搓手册 — 从零搭建一只机器鸭的本地交互式指南",
+  "scripts": {
+    "dev": "node scripts/build.mjs --no-minify && node serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/build.mjs && node serve.mjs",
+    "start": "node serve.mjs",
+    "deploy": "node scripts/deploy.mjs",
+    "package": "node scripts/package.mjs",
+    "test:e2e": "node tests/e2e.mjs",
+    "shots": "node tests/screenshots.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.58.2"
+  }
+}

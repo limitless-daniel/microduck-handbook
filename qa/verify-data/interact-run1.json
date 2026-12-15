@@ -1,0 +1,92 @@
+[
+ {
+  "name": "问答结果 B：官方成品（直接拥有/不想动手）",
+  "ok": true,
+  "detail": "官方成品 MicroDuck | ✦ 零动手 · 直接拥有一只 | next=3"
+ },
+ {
+  "name": "问答结果 C：官方 XL330（复刻官方原版）",
+  "ok": true,
+  "detail": "官方 XL330 路线 | ✦ 硬核原版 · 给有经验的人 | next=3"
+ },
+ {
+  "name": "问答结果 D：官方浏览器仿真（先免费看看/0 元）",
+  "ok": true,
+  "detail": "官方浏览器仿真 | ✦ 零成本 · 先玩五分钟 | next=3"
+ },
+ {
+  "name": "问答结果 E：S288（不想画 PCB）",
+  "ok": true,
+  "detail": "S288 免画板路线 | ✦ 免画板 · 但要做好一起补作业的准备 | next=3"
+ },
+ {
+  "name": "问答结果 A：飞特（基线回归）+ 截图",
+  "ok": true,
+  "detail": "飞特 HD-1910 复刻"
+ },
+ {
+  "name": "指南打印样式：勾选保留、导航/按钮隐藏、全部内容可见",
+  "ok": false,
+  "error": "print button should be hidden, got flex"
+ },
+ {
+  "name": "指南打印样式（A4 宽度 794px 近似）不破版",
+  "ok": true,
+  "detail": "print@794 clean, H=17837"
+ },
+ {
+  "name": "BOM：全部取消/全部勾选、分类筛选、预留金、打印件 Tab、恢复默认",
+  "ok": false,
+  "error": "button should become 取消本组: 勾选本组 (1)"
+ },
+ {
+  "name": "接线：键盘 ←/→、检查清单重置、10 步切换、移动端画布滚动",
+  "ok": true,
+  "detail": "ArrowRight/Left ok (bench active=04 头部串 30→…→33 30 → 31 → 34 → 32 → 33 →); reset 2/11→0/11; table ok; nav=\"\""
+ },
+ {
+  "name": "接线移动端：390 画布可横向滚动、步骤条可用",
+  "ok": true,
+  "detail": "h-scroll containers: [{\"cls\":\"wiring-steps\",\"sw\":1455,\"cw\":340},{\"cls\":\"wiring-canvas-scroll\",\"sw\":1000,\"cw\":356}]"
+ },
+ {
+  "name": "首跑：复制成功写入剪贴板、失败降级提示、键位与安全口径",
+  "ok": false,
+  "error": "missing keymap text: 十字下"
+ },
+ {
+  "name": "首跑：失效/错误场景提示与 2026.12.3 口径",
+  "ok": false,
+  "error": "2026.12.3 must not be described as latest"
+ },
+ {
+  "name": "资料库 ?focus=faq 深链定位且不被粘性头部遮挡",
+  "ok": true,
+  "detail": "scrollY=4929 faqTop=136 headerBottom=73"
+ },
+ {
+  "name": "翻车 ?focus=safety 深链定位且不被遮挡",
+  "ok": true,
+  "detail": "scrollY=8494 top=136 headerBottom=73"
+ },
+ {
+  "name": "浏览器前进后退：hash 路由与内容同步",
+  "ok": false,
+  "error": "nav to routes failed: http://127.0.0.1:4173/#/routes | 先选路， 再动手。"
+ },
+ {
+  "name": "刷新持久化：指南/首跑/接线/资料库不串键",
+  "ok": true,
+  "detail": "keys=[microduck.progress.v1,microduck.software.preflight.v1,microduck.wiring.checklist.v1]; guide=2; sw=1/6; wiring=1/11; home reflects progress"
+ },
+ {
+  "name": "首页 CTA 与路线卡跳转",
+  "ok": true,
+  "detail": "hero → guide; route card → routes"
+ },
+ {
+  "name": "移动端菜单：Escape 关闭、焦点返回、滚动锁定",
+  "ok": true,
+  "detail": "open={\"bodyOverflow\":\"hidden\",\"ariaExpanded\":\"true\",\"active\":\"nav__menu-btn\",\"links\":9} closed={\"menu\":false,\"ariaExpanded\":\"false\",\"active\":\"nav__menu-btn\",\"bodyOverflow\":\"hidden auto\"}"
+ }
+]

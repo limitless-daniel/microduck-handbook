@@ -1,0 +1,27 @@
+[
+ {
+  "name": "指南打印：勾选保留+勾选样式、打印/重置按钮与导航隐藏、56 步全部可见",
+  "ok": true,
+  "detail": "hidden nav/btn/footer ok; 56/56 titles; checked=rgb(23, 25, 30)/rgb(255, 212, 59) rgb(23, 25, 30)/rgb(255, 212, 59)"
+ },
+ {
+  "name": "BOM：分类筛选（勾选/取消本组）、全部取消/勾选、预留金、打印件开关、隐藏成本、恢复默认、持久化",
+  "ok": false,
+  "error": "setcard state"
+ },
+ {
+  "name": "首跑：复制成功与失败降级、aria-live、键位表、安全口径",
+  "ok": true,
+  "detail": "12 copy btns; labels=复制镜像 SHA-256 / 复制命令：Get-FileHash microduck-replica-20261104.img.xz / 复制命令：shasum -a 256 -c microduck-replica-20261104.img.xz.sha256; clipboardMatch=false; fail=\"复制失败，请手动复制\"; keys ok; safety={\"fallNoAuto\":true,\"lowBattery\":true,\"estopShort\":true,\"hold2s\":true}"
+ },
+ {
+  "name": "浏览器前进后退：hash 路由与内容同步",
+  "ok": true,
+  "detail": "home→routes→bom; back×2; forward×2; h1 synced"
+ },
+ {
+  "name": "页内跳转锚点不被粘性头部遮挡（routes/resources/pitfalls/guide）",
+  "ok": true,
+  "detail": "in-page anchors land below sticky header"
+ }
+]

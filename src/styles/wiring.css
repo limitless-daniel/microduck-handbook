@@ -1,0 +1,3145 @@
+/* ============================================================
+   Wiring page (04 · 接线沙盘)
+   Blueprint sandbox + warm-paper manual: paper, ink, duck yellow,
+   signal orange, lab teal. All classes are prefixed `wiring-` / `w-`.
+   ============================================================ */
+
+.wiring-page {
+  --w-blue-deep: #0d2538;
+  --w-blue-panel: #102b40;
+  --w-cream: #f7f2e7;
+  --w-cream-dim: rgba(247, 242, 231, 0.72);
+  --w-line-on-dark: rgba(247, 242, 231, 0.2);
+}
+
+.wiring-wrap {
+  width: min(1360px, calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.wiring-page kbd {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 5px;
+  background: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-bottom-width: 3px;
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+  vertical-align: middle;
+}
+
+/* ============================================================
+   Page head
+   ============================================================ */
+
+.wiring-head {
+  padding: 46px 0 34px;
+  overflow: visible;
+}
+
+.wiring-head__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 388px;
+  gap: 34px 48px;
+  align-items: end;
+}
+
+.wiring-head__tag {
+  display: inline-block;
+  margin-left: 18px;
+  padding: 7px 13px;
+  vertical-align: middle;
+  background: var(--yellow);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 2px 0 var(--ink);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+  white-space: nowrap;
+  transform: rotate(-2.5deg) translateY(-6px);
+}
+
+.wiring-head__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+/* "开工前 30 秒" taped briefing card */
+.wiring-brief {
+  position: relative;
+  padding: 20px 20px 16px;
+  background: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-radius: 20px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.wiring-brief::before {
+  content: '';
+  position: absolute;
+  top: -12px;
+  left: 26px;
+  width: 94px;
+  height: 22px;
+  background: var(--yellow);
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  transform: rotate(-2.4deg);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.wiring-brief__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.wiring-brief__stamp {
+  display: inline-block;
+  padding: 5px 10px;
+  background: var(--ink);
+  color: var(--yellow);
+  border-radius: 8px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 14px;
+  line-height: 1.3;
+  letter-spacing: 0.01em;
+}
+
+.wiring-brief__en {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.wiring-brief__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wiring-brief__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13px;
+  line-height: 1.68;
+  color: var(--ink-soft);
+}
+
+.wiring-brief__n {
+  flex: 0 0 auto;
+  margin-top: 2px;
+  padding: 1px 5px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.wiring-brief__list strong {
+  color: var(--ink);
+  font-weight: 800;
+}
+
+.wiring-brief__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+}
+
+.wiring-brief__links .text-link {
+  font-size: 12.5px;
+}
+
+/* ============================================================
+   Bench shell
+   ============================================================ */
+
+.wiring-bench-section {
+  padding-top: 26px;
+  padding-bottom: 72px;
+}
+
+.wiring-sectionhead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px 24px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.wiring-sectionhead__title {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(23px, 2.5vw, 33px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.wiring-sectionhead__hint {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  line-height: 2;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.wiring-bench {
+  display: grid;
+  grid-template-columns: 268px minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+/* ----- Rail ----- */
+.wiring-rail {
+  position: sticky;
+  top: 88px;
+  align-self: start;
+  max-height: calc(100vh - 104px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 12px 11px 12px;
+  background: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 5px 5px 0 var(--ink);
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+
+.wiring-rail__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 4px 8px 8px;
+}
+
+.wiring-rail__kicker {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.wiring-rail__kicker span {
+  color: var(--ink-soft);
+}
+
+.wiring-rail__now {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.wiring-rail__now strong {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.wiring-rail__badge {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  min-width: 50px;
+  height: 32px;
+  padding: 0 8px;
+  background: var(--ink);
+  color: var(--yellow);
+  border-radius: 10px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.wiring-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wiring-steps__group {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 8px 3px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.wiring-steps__group::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--line-soft);
+}
+
+.wiring-steps__group em {
+  font-style: normal;
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  color: var(--line);
+}
+
+.wiring-step {
+  width: 100%;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 8px;
+  background: transparent;
+  border: 1.5px solid transparent;
+  border-radius: 13px;
+  color: var(--ink);
+  text-align: left;
+  transition:
+    background 0.18s var(--ease),
+    color 0.18s var(--ease),
+    border-color 0.18s var(--ease),
+    box-shadow 0.18s var(--ease),
+    transform 0.18s var(--ease);
+}
+
+.wiring-step:hover {
+  background: var(--paper-2);
+}
+
+.wiring-step.is-active {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+  box-shadow: 3px 3px 0 var(--yellow);
+  transform: translate(-1px, -1px);
+}
+
+/* Keep the selected chip readable while the pointer is still over it
+   (the narrow-screen .wiring-step:hover rule would otherwise repaint the
+   background paper-2 while the active text stays paper-colored). */
+.wiring-step.is-active:hover {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.wiring-step__num {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--paper-2);
+  border: 1.5px solid var(--ink);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  transition:
+    background 0.18s var(--ease),
+    border-color 0.18s var(--ease),
+    color 0.18s var(--ease);
+}
+
+.wiring-step--all .wiring-step__num {
+  background: var(--yellow-soft);
+}
+
+.wiring-step.is-active .wiring-step__num {
+  background: var(--yellow);
+  border-color: var(--yellow);
+  color: var(--ink);
+}
+
+.wiring-step__body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.wiring-step__title {
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+}
+
+.wiring-step__sub {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.5;
+  color: var(--muted);
+  letter-spacing: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.wiring-step.is-active .wiring-step__sub {
+  color: rgba(247, 242, 231, 0.66);
+}
+
+.wiring-step__mark {
+  flex: 0 0 auto;
+  font-size: 12px;
+  color: var(--muted);
+  opacity: 0;
+  transition:
+    opacity 0.18s var(--ease),
+    transform 0.18s var(--ease);
+}
+
+.wiring-step:hover .wiring-step__mark,
+.wiring-step.is-active .wiring-step__mark {
+  opacity: 1;
+}
+
+.wiring-step.is-active .wiring-step__mark {
+  color: var(--yellow);
+}
+
+.wiring-rail__foot {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 10px 5px 2px;
+  padding: 9px 10px;
+  background: var(--orange-soft);
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+}
+
+.wiring-rail__bolt {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  background: var(--orange);
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.wiring-rail__foot p {
+  margin: 0;
+  font-size: 10.5px;
+  line-height: 1.62;
+  color: var(--ink-soft);
+}
+
+.wiring-rail__foot strong {
+  font-size: 11px;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+/* ----- Main column ----- */
+.wiring-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ============================================================
+   Blueprint canvas
+   ============================================================ */
+
+.wiring-canvas-card {
+  background: var(--w-blue-deep);
+  border: 1.5px solid var(--ink);
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 6px 6px 0 var(--ink);
+}
+
+.wiring-canvas-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 22px;
+  padding: 11px 18px;
+  border-bottom: 1px solid rgba(247, 242, 231, 0.14);
+  color: var(--w-cream);
+}
+
+.wiring-canvas-bar__title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex: 0 0 auto;
+}
+
+.wiring-canvas-bar__dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--yellow);
+  box-shadow: 0 0 0 3px rgba(255, 212, 59, 0.16);
+}
+
+.wiring-canvas-bar__name {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 1.3;
+  letter-spacing: 0;
+  color: var(--w-cream);
+}
+
+.wiring-canvas-bar__en {
+  margin-top: 2px;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: rgba(247, 242, 231, 0.48);
+  white-space: nowrap;
+}
+
+.wiring-legend {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.wiring-legend__item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wiring-legend__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.3;
+}
+
+.wiring-legend__text b {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--w-cream);
+  letter-spacing: 0.02em;
+}
+
+.wiring-legend__text span {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  color: rgba(247, 242, 231, 0.56);
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.wiring-swatch {
+  flex: 0 0 auto;
+  display: block;
+}
+
+.wiring-canvas-scroll {
+  background: var(--w-blue-panel);
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(247, 242, 231, 0.35) transparent;
+  -webkit-overflow-scrolling: touch;
+}
+
+.wiring-canvas-scroll:focus-visible {
+  outline: 3px solid var(--yellow);
+  outline-offset: -3px;
+}
+
+.wiring-svg {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+.wiring-canvas-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px 18px;
+  padding: 10px 18px 11px;
+  border-top: 1px solid rgba(247, 242, 231, 0.14);
+  color: rgba(247, 242, 231, 0.72);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.wiring-canvas-foot__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.wiring-canvas-foot__warn {
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--orange);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.wiring-canvas-foot__swipe {
+  display: none;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--yellow);
+}
+
+.wiring-canvas-foot__link {
+  margin-left: auto;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--yellow);
+  border-bottom: 1px solid rgba(255, 212, 59, 0.45);
+  padding-bottom: 1px;
+  transition:
+    color 0.18s var(--ease),
+    border-color 0.18s var(--ease);
+}
+
+.wiring-canvas-foot__link:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+/* ============================================================
+   SVG · blueprint sheet
+   ============================================================ */
+
+.wiring-svg text {
+  font-family: var(--font-body);
+  fill: var(--w-cream);
+}
+
+/* Zones */
+.w-zone {
+  fill: rgba(247, 242, 231, 0.026);
+  stroke: rgba(247, 242, 231, 0.27);
+  stroke-width: 1.2;
+  stroke-dasharray: 7 6;
+}
+
+.w-tagpill {
+  fill: var(--yellow);
+}
+
+.w-tagpill__text {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  fill: #14273a;
+}
+
+.w-zonetag__sub {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  fill: rgba(247, 242, 231, 0.6);
+  letter-spacing: 0.02em;
+}
+
+/* Wires */
+.w-wire {
+  transition:
+    opacity 0.28s var(--ease),
+    filter 0.25s var(--ease);
+}
+
+.w-wire.is-dim {
+  opacity: 0.13;
+}
+
+.w-wire.is-active {
+  filter: drop-shadow(0 0 5px rgba(255, 214, 110, 0.42));
+}
+
+.w-wire__line {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.w-wire__casing {
+  fill: none;
+  stroke: var(--w-cream);
+  stroke-opacity: 0.2;
+  stroke-width: 7.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.w-wire--power .w-wire__line {
+  stroke-width: 4.2;
+}
+
+.w-wire--batt .w-wire__line {
+  stroke: #ff5a45;
+}
+
+.w-wire--gnd .w-wire__line {
+  stroke: #0a0e13;
+}
+
+.w-wire--gnd .w-wire__casing {
+  stroke-opacity: 0.4;
+}
+
+.w-wire--power.is-active .w-wire__line {
+  stroke-width: 4.9;
+}
+
+.w-wire--bus .w-wire__line {
+  stroke: #ffae42;
+  stroke-width: 3.3;
+  stroke-dasharray: 9 6;
+}
+
+.w-wire--bus.is-active .w-wire__line {
+  stroke: #ffc466;
+  stroke-width: 3.9;
+}
+
+.w-wire--signal .w-wire__line {
+  stroke-width: 2.4;
+}
+
+.w-wire--signal.is-active .w-wire__line {
+  stroke-width: 2.9;
+}
+
+/* CSI ribbon */
+.w-ribbon {
+  transition:
+    opacity 0.28s var(--ease),
+    filter 0.25s var(--ease);
+}
+
+.w-ribbon.is-dim {
+  opacity: 0.14;
+}
+
+.w-ribbon.is-active {
+  filter: drop-shadow(0 0 6px rgba(255, 212, 59, 0.5));
+}
+
+.w-ribbon__edge {
+  stroke: rgba(10, 23, 34, 0.9);
+  stroke-width: 1.2;
+}
+
+.w-ribbon.is-active .w-ribbon__edge {
+  stroke: var(--yellow);
+  stroke-width: 2;
+}
+
+/* Nodes */
+.w-node {
+  transition: opacity 0.28s var(--ease);
+}
+
+.w-node.is-dim {
+  opacity: 0.24;
+}
+
+.w-halo {
+  fill: none;
+  stroke: var(--yellow);
+  stroke-width: 2.2;
+  opacity: 0;
+  filter: drop-shadow(0 0 7px rgba(255, 212, 59, 0.45));
+  transition: opacity 0.25s var(--ease);
+  pointer-events: none;
+}
+
+.w-node.is-active > .w-halo {
+  opacity: 1;
+}
+
+/* Boards & physical bits */
+.w-board {
+  stroke: rgba(247, 242, 231, 0.62);
+  stroke-width: 1.3;
+  transition:
+    stroke 0.25s var(--ease),
+    stroke-width 0.25s var(--ease);
+}
+
+.w-hub__board,
+.w-hat__board,
+.w-banana__board {
+  fill: #1b5c48;
+}
+
+.w-imu__board {
+  fill: #1b5566;
+}
+
+.w-radxa__board {
+  fill: #1e4474;
+}
+
+.w-tof__board {
+  fill: #1d4f86;
+}
+
+.w-cam__body,
+.w-spk__body,
+.w-battery {
+  fill: #152330;
+}
+
+.w-battery,
+.w-cam__body,
+.w-spk__body {
+  stroke: rgba(247, 242, 231, 0.5);
+  stroke-width: 1.3;
+}
+
+.w-bay {
+  fill: rgba(247, 242, 231, 0.03);
+  stroke: rgba(247, 242, 231, 0.34);
+  stroke-width: 1.2;
+  stroke-dasharray: 6 6;
+}
+
+.w-bay__label {
+  font-size: 10.5px;
+  fill: rgba(247, 242, 231, 0.72);
+  letter-spacing: 0.02em;
+}
+
+.w-battery__slot {
+  fill: #f2c94c;
+  stroke: #0c1c2a;
+  stroke-width: 1;
+}
+
+.w-battery__name {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  fill: var(--w-cream);
+}
+
+.w-battery__sub {
+  font-size: 10.5px;
+  fill: rgba(247, 242, 231, 0.62);
+}
+
+.w-pad {
+  fill: var(--yellow);
+  stroke: #14273a;
+  stroke-width: 1.1;
+}
+
+.w-post {
+  fill: #d9a04e;
+  stroke: #0c1c2a;
+  stroke-width: 0.9;
+}
+
+.w-chip {
+  fill: #0e2433;
+  stroke: rgba(247, 242, 231, 0.45);
+  stroke-width: 1;
+}
+
+.w-trace {
+  fill: none;
+  stroke: rgba(247, 242, 231, 0.2);
+  stroke-width: 1.3;
+  stroke-linecap: round;
+}
+
+.w-hole {
+  fill: #0b1c2a;
+  stroke: rgba(247, 242, 231, 0.45);
+  stroke-width: 0.9;
+}
+
+.w-board-title {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  fill: var(--w-cream);
+}
+
+.w-board-sub {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  fill: rgba(247, 242, 231, 0.72);
+  letter-spacing: 0.02em;
+}
+
+.w-port-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  fill: #ffe27a;
+}
+
+.w-port-label--sm {
+  font-size: 9.5px;
+}
+
+.w-pin-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  fill: var(--w-cream);
+}
+
+.w-hat-row {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  fill: rgba(247, 242, 231, 0.9);
+}
+
+.w-conn {
+  fill: #efe8d8;
+  stroke: #0c1c2a;
+  stroke-width: 1;
+}
+
+.w-conn--white {
+  fill: #fffdf7;
+}
+
+.w-connp {
+  fill: #b98a2e;
+}
+
+.w-screw {
+  fill: #f2c94c;
+  stroke: #5c4410;
+  stroke-width: 0.7;
+}
+
+.w-term {
+  fill: #2f8f5b;
+  stroke: #0c1c2a;
+  stroke-width: 1;
+}
+
+.w-j4pin {
+  stroke: rgba(12, 28, 42, 0.75);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+}
+
+.w-tof__window {
+  fill: #0a1622;
+  stroke: rgba(247, 242, 231, 0.35);
+  stroke-width: 1;
+}
+
+.w-tof__lens {
+  fill: #23425e;
+  stroke: rgba(247, 242, 231, 0.4);
+  stroke-width: 0.8;
+}
+
+.w-pin {
+  fill: #d7b25a;
+}
+
+.w-cam__ring {
+  fill: #0c1723;
+  stroke: rgba(247, 242, 231, 0.42);
+  stroke-width: 1.2;
+}
+
+.w-cam__lens {
+  fill: #1c3b55;
+  stroke: #6fa8c7;
+  stroke-width: 1;
+}
+
+.w-cam__gleam {
+  fill: rgba(247, 242, 231, 0.72);
+}
+
+.w-spk__cone {
+  fill: #0d1b28;
+  stroke: rgba(247, 242, 231, 0.4);
+  stroke-width: 1.1;
+}
+
+.w-spk__cap {
+  fill: #d9a441;
+}
+
+.w-imu__id {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  fill: var(--yellow);
+}
+
+/* Text labels on nodes */
+.w-node-title {
+  font-family: var(--font-display);
+  font-size: 12.5px;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  fill: var(--w-cream);
+}
+
+.w-node-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  fill: var(--w-cream);
+}
+
+.w-node-sub {
+  font-size: 10px;
+  fill: rgba(247, 242, 231, 0.72);
+}
+
+.w-node-sub--warn {
+  font-weight: 700;
+  fill: var(--yellow);
+}
+
+.w-leg-tag {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  fill: var(--yellow);
+}
+
+.w-wire-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  fill: rgba(247, 242, 231, 0.68);
+}
+
+.w-wire-label,
+.w-leg-tag {
+  transition:
+    opacity 0.26s var(--ease),
+    fill 0.22s var(--ease);
+}
+
+.w-wire-label.is-dim,
+.w-leg-tag.is-dim {
+  opacity: 0.15;
+}
+
+.w-wire-label.is-active {
+  fill: #ffd166;
+}
+
+/* Servo chips */
+.w-servo {
+  transition: opacity 0.26s var(--ease);
+}
+
+.w-servo.is-dim {
+  opacity: 0.24;
+}
+
+.w-servo.is-active {
+  filter: drop-shadow(0 0 7px rgba(255, 212, 59, 0.35));
+}
+
+.w-servo__body {
+  fill: #0d283c;
+  stroke: rgba(247, 242, 231, 0.55);
+  stroke-width: 1.4;
+  transition:
+    fill 0.22s var(--ease),
+    stroke 0.22s var(--ease);
+}
+
+.w-servo__num {
+  fill: var(--yellow);
+  transition: fill 0.22s var(--ease);
+}
+
+.w-servo__n {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  fill: #14273a;
+  transition: fill 0.22s var(--ease);
+}
+
+.w-servo__name {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  fill: var(--w-cream);
+  transition: fill 0.22s var(--ease);
+}
+
+.w-nub {
+  fill: #e9e2d2;
+  stroke: #0b1a26;
+  stroke-width: 1;
+  transition: fill 0.22s var(--ease);
+}
+
+.w-servo.is-active .w-servo__body {
+  fill: var(--yellow);
+  stroke: #fff3c4;
+}
+
+.w-servo.is-active .w-servo__num {
+  fill: #14273a;
+}
+
+.w-servo.is-active .w-servo__n {
+  fill: var(--yellow);
+}
+
+.w-servo.is-active .w-servo__name {
+  fill: #14273a;
+}
+
+.w-servo.is-active .w-nub {
+  fill: #fff3c4;
+  stroke: #7a5a00;
+}
+
+/* Radxa is under the HAT: highlight its visible board edge + labels */
+.w-radxa.is-active .w-radxa__board {
+  stroke: var(--yellow);
+  stroke-width: 2.4;
+  filter: drop-shadow(0 0 7px rgba(255, 212, 59, 0.45));
+}
+
+.w-radxa.is-active .w-board-title {
+  fill: #ffe27a;
+}
+
+.w-radxa.is-active .w-board-sub {
+  fill: var(--w-cream);
+}
+
+/* Ports (focused within an active board) */
+.w-port {
+  transition: opacity 0.25s var(--ease);
+}
+
+.w-port.is-soft {
+  opacity: 0.3;
+}
+
+.w-port.is-active {
+  filter: drop-shadow(0 0 5px rgba(255, 212, 59, 0.55));
+}
+
+/* Notes block */
+.w-block {
+  fill: rgba(8, 27, 42, 0.55);
+  stroke: rgba(247, 242, 231, 0.22);
+  stroke-width: 1;
+}
+
+.w-block--title {
+  fill: rgba(8, 27, 42, 0.72);
+}
+
+.w-rule {
+  stroke: rgba(247, 242, 231, 0.18);
+  stroke-width: 1;
+}
+
+.w-notes__meta {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  fill: rgba(247, 242, 231, 0.55);
+  letter-spacing: 0.06em;
+}
+
+.w-note-label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  fill: var(--yellow);
+}
+
+.w-note-text {
+  font-size: 10.5px;
+  letter-spacing: 0.01em;
+  fill: rgba(247, 242, 231, 0.82);
+}
+
+.w-note-aside {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.01em;
+  fill: rgba(247, 242, 231, 0.66);
+}
+
+.w-note-seq {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  fill: var(--w-cream);
+}
+
+.w-seq-hot {
+  fill: var(--yellow);
+}
+
+.w-hl-text {
+  fill: var(--yellow);
+  font-weight: 700;
+}
+
+.w-pinchip rect {
+  fill: rgba(247, 242, 231, 0.06);
+  stroke: rgba(247, 242, 231, 0.32);
+  stroke-width: 1;
+}
+
+.w-pinchip__n {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  fill: var(--yellow);
+}
+
+.w-pinchip__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  fill: var(--w-cream);
+}
+
+.w-warnstrip {
+  fill: rgba(255, 107, 61, 0.14);
+  stroke: rgba(255, 138, 96, 0.62);
+  stroke-width: 1;
+  stroke-dasharray: 4 3;
+}
+
+.w-warnstrip__text {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  fill: #ffd9c9;
+}
+
+.w-warnstrip__en {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.1em;
+  fill: rgba(247, 242, 231, 0.45);
+}
+
+/* Title block */
+.w-titleblock__name {
+  font-family: var(--font-display);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.01em;
+  fill: var(--w-cream);
+}
+
+.w-titleblock__sub {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.02em;
+  fill: rgba(247, 242, 231, 0.66);
+}
+
+.w-titleblock__note {
+  font-size: 9px;
+  fill: rgba(255, 200, 160, 0.82);
+}
+
+.w-titleblock__sheet {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  fill: var(--yellow);
+}
+
+.w-titleblock__stamp {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 900;
+  fill: #ff8a5c;
+}
+
+.w-titleblock__en {
+  font-family: var(--font-mono);
+  font-size: 7.5px;
+  letter-spacing: 0.12em;
+  fill: rgba(247, 242, 231, 0.45);
+}
+
+/* ============================================================
+   Step info ("工作票")
+   ============================================================ */
+
+.wiring-info {
+  padding: 22px 24px 14px;
+  background: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.wiring-info__head {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.wiring-info__num {
+  flex: 0 0 auto;
+  width: 76px;
+  height: 76px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  background: var(--yellow);
+  border: 1.5px solid var(--ink);
+  border-radius: 18px;
+  box-shadow: 3px 3px 0 var(--ink);
+  font-family: var(--font-mono);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--ink);
+}
+
+.wiring-info__num-pre {
+  font-size: 8px;
+  letter-spacing: 0.16em;
+  color: var(--ink-soft);
+}
+
+.wiring-info__num > span:last-child {
+  font-size: 29px;
+  letter-spacing: -0.02em;
+}
+
+.wiring-info__num.is-all {
+  font-size: 23px;
+  letter-spacing: 0.02em;
+}
+
+.wiring-info__headtext {
+  flex: 1;
+  min-width: 0;
+}
+
+.wiring-info__kicker {
+  margin: 2px 0 4px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal-dark);
+}
+
+.wiring-info__title {
+  margin: 0 0 4px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(21px, 2.3vw, 29px);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.wiring-info__sub {
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.wiring-badges {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 11px 0 0;
+  padding: 0;
+}
+
+.wiring-badge {
+  padding: 3px 9px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.wiring-info__body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.wiring-info__body.has-pins {
+  grid-template-columns: minmax(0, 1fr) 274px;
+  align-items: start;
+  gap: 24px;
+}
+
+.wiring-info__label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+
+.wiring-info__label em {
+  font-style: normal;
+  font-size: 8.5px;
+  letter-spacing: 0.14em;
+  color: var(--muted);
+}
+
+.wiring-points {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.wiring-points li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 13.5px;
+  line-height: 1.78;
+  color: var(--ink-soft);
+}
+
+.wiring-points li > span:last-child {
+  min-width: 0;
+}
+
+.wiring-points strong {
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.wiring-points__dot {
+  flex: 0 0 auto;
+  width: 6px;
+  height: 6px;
+  margin-top: 9px;
+  background: var(--yellow-deep);
+  border: 1px solid var(--ink);
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+
+.wiring-pinout {
+  padding: 13px 14px 12px;
+  background: #11293c;
+  color: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.wiring-pinout__kicker {
+  margin: 0 0 4px;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: rgba(247, 242, 231, 0.55);
+}
+
+.wiring-pinout__title {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--paper);
+}
+
+.wiring-pinout__pins {
+  display: flex;
+  gap: 5px;
+}
+
+.wiring-pinout__pin {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 7px 3px 6px;
+  background: rgba(247, 242, 231, 0.06);
+  border: 1px solid rgba(247, 242, 231, 0.28);
+  border-radius: 9px;
+}
+
+.wiring-pinout__n {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  background: var(--yellow);
+  color: var(--ink);
+  border-radius: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.wiring-pinout__label {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--paper);
+  white-space: nowrap;
+}
+
+.wiring-pinout__note {
+  margin: 10px 0 0;
+  font-size: 11px;
+  line-height: 1.65;
+  color: rgba(247, 242, 231, 0.73);
+}
+
+.wiring-warn {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 10px 14px;
+  background: var(--orange-soft);
+  border: 1.5px solid var(--ink);
+  border-radius: 12px;
+  font-size: 12.5px;
+  line-height: 1.72;
+  color: #5b2a18;
+}
+
+.wiring-warn__icon {
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  margin-top: 1px;
+  background: var(--orange);
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.wiring-warn p {
+  margin: 0;
+}
+
+.wiring-warn strong {
+  font-weight: 800;
+  color: #3a1a0d;
+}
+
+.wiring-info__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+}
+
+.wiring-info__kbd {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 1.8;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.wiring-info__kbd span {
+  margin-left: 6px;
+  color: var(--muted);
+}
+
+.wiring-info__nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.wiring-nav__btn {
+  min-height: 42px;
+  padding: 10px 16px;
+}
+
+/* ============================================================
+   Reference section (text version)
+   ============================================================ */
+
+.wiring-ref {
+  padding: 72px 0 84px;
+  background: var(--surface);
+  border-top: 1.5px solid var(--ink);
+}
+
+.wiring-ref__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 16px 48px;
+  align-items: end;
+  margin-bottom: 24px;
+}
+
+.wiring-ref__lead {
+  justify-self: end;
+  max-width: 46ch;
+  margin: 0;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: var(--ink-soft);
+}
+
+.wiring-subtitle {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(20px, 2.1vw, 27px);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+/* ----- Table ----- */
+.wiring-table-wrap {
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.wiring-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12.5px;
+  line-height: 1.68;
+}
+
+.wiring-table__caption {
+  caption-side: top;
+  padding: 12px 18px;
+  text-align: left;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.wiring-table thead th {
+  padding: 9px 14px;
+  background: var(--paper-2);
+  border-bottom: 1.5px solid var(--ink);
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.wiring-table tbody td {
+  padding: 11px 14px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--ink-soft);
+}
+
+.wiring-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.wiring-table__group th {
+  padding: 8px 14px;
+  background: var(--ink);
+  color: var(--paper);
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.wiring-table__group span {
+  margin-right: 8px;
+  color: var(--yellow);
+}
+
+.wiring-table__group em {
+  font-style: normal;
+  font-size: 8.5px;
+  letter-spacing: 0.12em;
+  color: rgba(247, 242, 231, 0.55);
+}
+
+.wiring-table__step {
+  display: inline-grid;
+  place-items: center;
+  min-width: 28px;
+  height: 26px;
+  padding: 0 6px;
+  background: var(--yellow);
+  border: 1.5px solid var(--ink);
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.wiring-table__link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 6px;
+  color: var(--ink);
+}
+
+.wiring-table__link b {
+  font-weight: 800;
+}
+
+.wiring-table__arrow {
+  color: var(--orange);
+  font-weight: 700;
+}
+
+.wiring-table__pins {
+  font-size: 10.5px;
+  line-height: 1.75;
+  letter-spacing: 0;
+  color: var(--ink);
+}
+
+/* ----- Checklist + side cards ----- */
+.wiring-check-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: 22px;
+  align-items: start;
+  margin-top: 26px;
+}
+
+.wiring-checklist {
+  padding: 22px 22px 20px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.wiring-checklist__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-bottom: 12px;
+}
+
+.wiring-checklist__lead {
+  max-width: 48ch;
+  margin: 9px 0 0;
+  font-size: 12.5px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.wiring-checklist__meter {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  min-width: 150px;
+}
+
+.wiring-checklist__count {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.wiring-checklist__count strong {
+  font-size: 18px;
+  color: var(--ink);
+}
+
+.wiring-meter {
+  width: 150px;
+  height: 9px;
+  background: var(--paper-3);
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.wiring-meter span {
+  display: block;
+  height: 100%;
+  background: var(--yellow);
+  transition: width 0.35s var(--ease);
+}
+
+.wiring-reset {
+  min-height: 40px;
+  padding: 6px 0;
+  background: none;
+  border: 0;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.wiring-reset:hover:not(:disabled) {
+  color: var(--ink);
+}
+
+.wiring-reset:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.wiring-checks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wiring-check {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 11px 13px;
+  background: var(--surface);
+  border: 1.5px solid var(--line);
+  border-radius: 13px;
+  cursor: pointer;
+  transition:
+    border-color 0.18s var(--ease),
+    background 0.18s var(--ease),
+    box-shadow 0.18s var(--ease);
+}
+
+.wiring-check:hover {
+  border-color: var(--ink);
+}
+
+.wiring-check input {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.wiring-check__box {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 1px;
+  background: var(--surface);
+  border: 1.5px solid var(--ink);
+  border-radius: 7px;
+  color: var(--yellow);
+  transition:
+    background 0.18s var(--ease),
+    border-color 0.18s var(--ease);
+}
+
+.wiring-check__box svg {
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity 0.18s var(--ease),
+    transform 0.18s var(--ease);
+}
+
+.wiring-check input:checked + .wiring-check__box {
+  background: var(--ink);
+}
+
+.wiring-check input:checked + .wiring-check__box svg {
+  opacity: 1;
+  transform: none;
+}
+
+.wiring-check input:focus-visible + .wiring-check__box {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+
+.wiring-check.is-done {
+  background: var(--surface);
+  border-color: var(--ink);
+}
+
+.wiring-check.is-done .wiring-check__title {
+  color: var(--ink-soft);
+}
+
+.wiring-check.is-done .wiring-check__box {
+  background: var(--ink);
+}
+
+.wiring-check.is-done .wiring-check__box svg {
+  opacity: 1;
+  transform: none;
+}
+
+.wiring-check__body {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.wiring-check__title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.wiring-check__i {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.wiring-check__text {
+  font-size: 11.5px;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.wiring-checklist__done {
+  margin-top: 12px;
+  border-radius: 14px;
+}
+
+.wiring-checklist__doneicon {
+  color: var(--teal-dark);
+}
+
+.wiring-sidecards {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.wiring-sidecard {
+  padding: 20px 20px 18px;
+  border: 1.5px solid var(--ink);
+  border-radius: 22px;
+  box-shadow: 4px 4px 0 var(--ink);
+}
+
+.wiring-sidecard--safety {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.wiring-sidecard--imu {
+  background: var(--teal-soft);
+  color: var(--ink);
+}
+
+.wiring-sidecard__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 8px;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.wiring-sidecard--safety .wiring-sidecard__kicker {
+  color: var(--yellow);
+}
+
+.wiring-sidecard--safety .wiring-sidecard__kicker > span {
+  display: inline-grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+  background: var(--orange);
+  color: var(--ink);
+  border-radius: 50%;
+  font-size: 10px;
+}
+
+.wiring-sidecard--imu .wiring-sidecard__kicker--teal {
+  color: var(--teal-dark);
+}
+
+.wiring-sidecard__title {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: clamp(19px, 1.9vw, 24px);
+  line-height: 1.28;
+  letter-spacing: -0.01em;
+}
+
+.wiring-sidecard--safety .wiring-sidecard__title {
+  color: var(--paper);
+}
+
+.wiring-safety {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.wiring-safety li {
+  position: relative;
+  padding-left: 17px;
+  font-size: 12px;
+  line-height: 1.75;
+  color: rgba(247, 242, 231, 0.82);
+}
+
+.wiring-safety li::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  background: var(--orange);
+  border-radius: 2px;
+  transform: rotate(45deg);
+}
+
+.wiring-imu__main,
+.wiring-imu__alt,
+.wiring-imu__detail {
+  margin: 0 0 8px;
+  font-size: 12px;
+  line-height: 1.78;
+  color: var(--ink-soft);
+}
+
+.wiring-imu__main {
+  color: var(--ink);
+}
+
+.wiring-imu__main strong,
+.wiring-imu__alt strong {
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.wiring-imu__detail {
+  font-size: 11.5px;
+  color: var(--muted);
+}
+
+.wiring-imu__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin: 11px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed rgba(10, 102, 88, 0.32);
+}
+
+.wiring-imu__links .text-link {
+  font-size: 12px;
+}
+
+/* ----- Parts reference ----- */
+.wiring-refblock {
+  margin-top: 36px;
+}
+
+.wiring-refblock__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 12px 48px;
+  align-items: end;
+  margin-bottom: 16px;
+}
+
+.wiring-refblock__lead {
+  justify-self: end;
+  max-width: 50ch;
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.8;
+  color: var(--ink-soft);
+}
+
+.wiring-nodes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.wiring-nodecard {
+  padding: 14px 16px 13px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 16px;
+}
+
+.wiring-nodecard__head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 7px;
+}
+
+.wiring-nodecard__kind {
+  padding: 2px 7px;
+  background: var(--ink);
+  color: var(--yellow);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+
+.wiring-nodecard h4 {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.wiring-nodecard__where,
+.wiring-nodecard__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 0 5px;
+  font-size: 11.5px;
+  line-height: 1.72;
+  color: var(--ink-soft);
+}
+
+.wiring-nodecard__note:last-child {
+  margin-bottom: 0;
+}
+
+.wiring-nodecard__where > span,
+.wiring-nodecard__note > span {
+  flex: 0 0 auto;
+  padding-top: 1px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+/* ----- Sources ----- */
+.wiring-sources {
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1.5px solid var(--ink);
+}
+
+.wiring-sources__head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px 48px;
+  align-items: end;
+  margin-bottom: 14px;
+}
+
+.wiring-sources__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 30px;
+}
+
+.wiring-sources__list li {
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.wiring-sources__list a {
+  font-size: 12.5px;
+  font-weight: 800;
+  line-height: 1.6;
+  color: var(--ink);
+  border-bottom: 1.5px solid var(--ink);
+  padding-bottom: 1px;
+  transition:
+    color 0.18s var(--ease),
+    border-color 0.18s var(--ease);
+}
+
+.wiring-sources__list a:hover {
+  color: var(--teal-dark);
+  border-color: var(--teal-dark);
+}
+
+.wiring-sources__list p {
+  margin: 6px 0 0;
+  font-size: 11px;
+  line-height: 1.75;
+  color: var(--muted);
+}
+
+.wiring-disclaimer {
+  margin-top: 20px;
+  padding: 15px 17px;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 16px;
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.wiring-disclaimer p {
+  margin: 0;
+  font-size: 11.5px;
+  line-height: 1.8;
+  color: var(--ink-soft);
+}
+
+.wiring-disclaimer__next {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin-top: 10px !important;
+  font-family: var(--font-mono);
+  font-size: 10px !important;
+  letter-spacing: 0.04em;
+  color: var(--muted) !important;
+}
+
+.wiring-disclaimer__next .text-link {
+  font-size: 12.5px;
+}
+
+/* ============================================================
+   Responsive
+   ============================================================ */
+
+@media (max-width: 1320px) {
+  .wiring-bench {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .wiring-rail {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    padding: 10px 12px;
+    border-radius: 18px;
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+
+  .wiring-rail__head {
+    padding: 2px 4px 6px;
+  }
+
+  .wiring-rail__foot {
+    display: none;
+  }
+
+  .wiring-steps {
+    flex-direction: row;
+    align-items: stretch;
+    gap: 8px;
+    overflow-x: auto;
+    padding: 2px 4px 8px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .wiring-steps::-webkit-scrollbar {
+    display: none;
+  }
+
+  .wiring-steps > li {
+    flex: 0 0 auto;
+  }
+
+  .wiring-steps__group {
+    display: none;
+  }
+
+  .wiring-step {
+    width: auto;
+    min-height: 44px;
+    padding: 6px 12px 6px 7px;
+    border-color: var(--line);
+    background: var(--surface);
+    gap: 8px;
+  }
+
+  .wiring-step:hover {
+    background: var(--paper-2);
+  }
+
+  .wiring-step.is-active {
+    box-shadow: 2px 2px 0 var(--yellow);
+  }
+
+  .wiring-step__num {
+    width: 28px;
+    height: 28px;
+    font-size: 10px;
+  }
+
+  .wiring-step__title {
+    font-size: 12.5px;
+    white-space: nowrap;
+  }
+
+  .wiring-step__sub,
+  .wiring-step__mark {
+    display: none;
+  }
+}
+
+@media (max-width: 1080px) {
+  .wiring-head__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+    align-items: start;
+  }
+
+  .wiring-brief {
+    max-width: 620px;
+  }
+
+  .wiring-ref__head,
+  .wiring-refblock__head,
+  .wiring-sources__head {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+    align-items: start;
+  }
+
+  .wiring-ref__lead,
+  .wiring-refblock__lead {
+    justify-self: start;
+    max-width: 64ch;
+  }
+}
+
+@media (max-width: 1020px) {
+  .wiring-canvas-scroll {
+    overflow-x: auto;
+  }
+
+  .wiring-canvas-scroll .wiring-svg {
+    width: 1000px;
+    max-width: none;
+  }
+
+  .wiring-canvas-foot__swipe {
+    display: inline;
+  }
+
+  .wiring-canvas-foot__link {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .wiring-check-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wiring-nodes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .wiring-sources__list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .wiring-info__body.has-pins {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .wiring-pinout {
+    max-width: 360px;
+  }
+
+  /* Stacked table rows (keeps the table semantics in the DOM) */
+  .wiring-table-wrap {
+    border: 0;
+    background: transparent;
+    box-shadow: none;
+    overflow: visible;
+    border-radius: 0;
+  }
+
+  .wiring-table,
+  .wiring-table tbody,
+  .wiring-table tr,
+  .wiring-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .wiring-table {
+    font-size: 12.5px;
+  }
+
+  .wiring-table__caption {
+    display: block;
+    width: 100%;
+    border: 1.5px solid var(--ink);
+    border-radius: 14px;
+    margin-bottom: 10px;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  .wiring-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  .wiring-table__group th {
+    display: block;
+    border-radius: 12px 12px 0 0;
+    border: 1.5px solid var(--ink);
+    border-bottom: 0;
+  }
+
+  .wiring-table tbody tr {
+    margin-bottom: 10px;
+    background: var(--paper);
+    border: 1.5px solid var(--ink);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  .wiring-table__group {
+    margin-bottom: 6px !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    overflow: visible !important;
+  }
+
+  .wiring-table tbody tr:not(.wiring-table__group) > td {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 8px 12px;
+    border-bottom: 1px dashed var(--line-soft);
+  }
+
+  .wiring-table tbody tr:not(.wiring-table__group) > td:last-child {
+    border-bottom: 0;
+  }
+
+  .wiring-table tbody td::before {
+    content: attr(data-label);
+    flex: 0 0 88px;
+    padding-top: 1px;
+    font-family: var(--font-mono);
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  .wiring-table tbody td > * {
+    min-width: 0;
+  }
+
+  .wiring-table__link {
+    display: flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .wiring-wrap {
+    width: calc(100% - 32px);
+  }
+
+  .wiring-head {
+    padding: 30px 0 26px;
+  }
+
+  .wiring-head__tag {
+    margin-left: 10px;
+    padding: 5px 9px;
+    font-size: 10.5px;
+    transform: rotate(-2.5deg) translateY(-3px);
+  }
+
+  .wiring-head__chips {
+    margin-top: 16px;
+    gap: 6px;
+  }
+
+  .wiring-head__chips .pill {
+    font-size: 10.5px;
+    padding: 4px 9px;
+  }
+
+  .wiring-brief {
+    padding: 18px 16px 14px;
+    border-radius: 18px;
+  }
+
+  .wiring-brief__en {
+    display: none;
+  }
+
+  .wiring-brief__list li {
+    font-size: 12.5px;
+  }
+
+  .wiring-bench-section {
+    padding-top: 16px;
+    padding-bottom: 48px;
+  }
+
+  .wiring-sectionhead {
+    margin-bottom: 12px;
+  }
+
+  .wiring-sectionhead__hint {
+    font-size: 9.5px;
+    line-height: 2;
+  }
+
+  .wiring-rail {
+    padding: 8px 8px 9px;
+    border-radius: 16px;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  .wiring-rail__head {
+    padding: 2px 4px 4px;
+  }
+
+  .wiring-rail__now {
+    font-size: 11.5px;
+  }
+
+  .wiring-rail__badge {
+    height: 28px;
+    min-width: 44px;
+    font-size: 10px;
+  }
+
+  .wiring-step {
+    min-height: 42px;
+    padding: 5px 10px 5px 6px;
+  }
+
+  .wiring-step__num {
+    width: 26px;
+    height: 26px;
+    border-radius: 8px;
+  }
+
+  .wiring-step__title {
+    font-size: 12px;
+  }
+
+  .wiring-main {
+    gap: 12px;
+  }
+
+  .wiring-canvas-card {
+    border-radius: 18px;
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+
+  .wiring-canvas-bar {
+    padding: 10px 13px;
+    gap: 8px 14px;
+  }
+
+  .wiring-canvas-bar__name {
+    font-size: 13.5px;
+  }
+
+  .wiring-canvas-bar__en {
+    display: none;
+  }
+
+  .wiring-legend {
+    gap: 5px 13px;
+  }
+
+  .wiring-legend__item {
+    gap: 6px;
+  }
+
+  .wiring-legend__text b {
+    font-size: 10px;
+  }
+
+  .wiring-legend__text span {
+    font-size: 8.5px;
+    white-space: normal;
+  }
+
+  .wiring-swatch {
+    width: 28px;
+    height: 11px;
+  }
+
+  .wiring-canvas-foot {
+    padding: 9px 13px 10px;
+    font-size: 10px;
+    gap: 6px 12px;
+  }
+
+  .wiring-canvas-foot__link {
+    font-size: 10.5px;
+  }
+
+  .wiring-info {
+    padding: 16px 15px 12px;
+    border-radius: 18px;
+    box-shadow: 4px 4px 0 var(--ink);
+  }
+
+  .wiring-info__head {
+    gap: 12px;
+  }
+
+  .wiring-info__num {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+
+  .wiring-info__num > span:last-child {
+    font-size: 23px;
+  }
+
+  .wiring-info__num.is-all {
+    font-size: 17px;
+  }
+
+  .wiring-info__num-pre {
+    font-size: 7px;
+  }
+
+  .wiring-info__kicker {
+    font-size: 9px;
+    margin-bottom: 3px;
+  }
+
+  .wiring-info__title {
+    font-size: 21px;
+  }
+
+  .wiring-info__sub {
+    font-size: 12.5px;
+  }
+
+  .wiring-badges {
+    margin-top: 8px;
+    gap: 5px;
+  }
+
+  .wiring-badge {
+    font-size: 9.5px;
+    padding: 2px 8px;
+  }
+
+  .wiring-info__body {
+    margin-top: 13px;
+    gap: 12px;
+  }
+
+  .wiring-points li {
+    font-size: 12.5px;
+    line-height: 1.75;
+    gap: 8px;
+  }
+
+  .wiring-points__dot {
+    margin-top: 8px;
+  }
+
+  .wiring-pinout {
+    max-width: none;
+    padding: 11px 11px 10px;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+
+  .wiring-pinout__title {
+    font-size: 13px;
+  }
+
+  .wiring-warn {
+    padding: 9px 11px;
+    font-size: 12px;
+    gap: 8px;
+  }
+
+  .wiring-info__foot {
+    margin-top: 12px;
+    padding-top: 10px;
+    gap: 8px;
+  }
+
+  .wiring-info__kbd {
+    display: none;
+  }
+
+  .wiring-info__nav {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .wiring-nav__btn {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 10px;
+    font-size: 13px;
+  }
+
+  .wiring-ref {
+    padding: 46px 0 56px;
+  }
+
+  .wiring-ref__head {
+    margin-bottom: 16px;
+  }
+
+  .wiring-ref__lead {
+    font-size: 12.5px;
+  }
+
+  .wiring-subtitle {
+    font-size: 20px;
+  }
+
+  .wiring-table__caption {
+    padding: 10px 12px;
+    font-size: 9.5px;
+    line-height: 1.7;
+  }
+
+  .wiring-table tbody tr:not(.wiring-table__group) > td {
+    gap: 8px;
+    padding: 7px 10px;
+  }
+
+  .wiring-table tbody td::before {
+    flex-basis: 62px;
+    font-size: 8.5px;
+  }
+
+  .wiring-table__pins {
+    font-size: 10px;
+  }
+
+  .wiring-check-grid {
+    margin-top: 18px;
+    gap: 16px;
+  }
+
+  .wiring-checklist {
+    padding: 16px 13px 14px;
+    border-radius: 18px;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  .wiring-checklist__head {
+    gap: 10px;
+  }
+
+  .wiring-checklist__meter {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    min-width: 0;
+  }
+
+  .wiring-meter {
+    width: 110px;
+  }
+
+  .wiring-reset {
+    min-height: 36px;
+    padding: 4px 0;
+  }
+
+  .wiring-check {
+    padding: 10px 10px;
+    gap: 9px;
+  }
+
+  .wiring-check__title {
+    font-size: 12.5px;
+    flex-wrap: wrap;
+    gap: 4px 7px;
+  }
+
+  .wiring-check__text {
+    font-size: 11px;
+  }
+
+  .wiring-sidecard {
+    padding: 16px 15px 15px;
+    border-radius: 18px;
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  .wiring-sidecard__title {
+    font-size: 19px;
+  }
+
+  .wiring-nodecard {
+    padding: 12px 13px 11px;
+  }
+
+  .wiring-sources {
+    margin-top: 26px;
+    padding-top: 20px;
+  }
+
+  .wiring-disclaimer {
+    padding: 12px 13px;
+    box-shadow: 2px 2px 0 var(--ink);
+  }
+
+  .wiring-disclaimer__next {
+    gap: 6px 12px;
+  }
+}
+
+@media (max-width: 390px) {
+  .wiring-head__tag {
+    display: block;
+    width: fit-content;
+    margin: 10px 0 0;
+    transform: rotate(-2deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wiring-step,
+  .wiring-step__num,
+  .wiring-step__mark,
+  .w-node,
+  .w-servo,
+  .w-wire,
+  .w-ribbon,
+  .w-port,
+  .w-halo,
+  .w-servo__body,
+  .w-servo__num,
+  .w-servo__name,
+  .w-servo__n,
+  .w-nub,
+  .w-board,
+  .wiring-meter span,
+  .wiring-check,
+  .wiring-check__box,
+  .wiring-check__box svg {
+    transition: none !important;
+  }
+}
+
+@media print {
+  .wiring-head,
+  .wiring-bench-section {
+    display: none !important;
+  }
+
+  .wiring-ref {
+    padding: 0;
+    border-top: 0;
+    background: #fff;
+  }
+
+  .wiring-table-wrap,
+  .wiring-checklist,
+  .wiring-sidecard,
+  .wiring-disclaimer {
+    box-shadow: none;
+  }
+
+  .wiring-table-wrap {
+    border: 1px solid #000;
+    background: #fff;
+  }
+
+  .wiring-table {
+    display: table;
+    width: 100%;
+    font-size: 9.5px;
+    line-height: 1.55;
+  }
+
+  .wiring-table thead {
+    display: table-header-group;
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    clip: auto;
+    clip-path: none;
+    white-space: normal;
+  }
+
+  .wiring-table tbody {
+    display: table-row-group;
+  }
+
+  .wiring-table tr {
+    display: table-row;
+  }
+
+  .wiring-table td,
+  .wiring-table th {
+    display: table-cell;
+  }
+
+  .wiring-table tbody tr,
+  .wiring-table tbody tr:not(.wiring-table__group) {
+    margin: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    overflow: visible;
+    break-inside: avoid;
+  }
+
+  .wiring-table tbody tr:not(.wiring-table__group) > td {
+    display: table-cell;
+    padding: 5px 7px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .wiring-table tbody td::before {
+    display: none;
+  }
+
+  .wiring-table__group th {
+    display: table-cell;
+    border: 0;
+    border-radius: 0;
+    background: #17191e !important;
+    color: #fff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .wiring-table__caption {
+    border: 0;
+    box-shadow: none;
+    margin-bottom: 6px;
+    padding: 4px 0;
+  }
+
+  .wiring-reset,
+  .wiring-checklist__meter {
+    display: none !important;
+  }
+
+  .wiring-check {
+    break-inside: avoid;
+  }
+
+  .wiring-check input {
+    display: none;
+  }
+
+  .wiring-nodecard,
+  .wiring-safety li,
+  .wiring-imu__main {
+    break-inside: avoid;
+  }
+
+  .wiring-sidecard--safety {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

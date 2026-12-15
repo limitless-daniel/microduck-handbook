@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <title>favicon check</title>
+    <style>
+      body { margin: 0; padding: 28px; background: #f7f2e7; font-family: 'Bahnschrift', Consolas, monospace; color: #17191e; }
+      h2 { font-size: 13px; letter-spacing: .12em; margin: 22px 0 10px; text-transform: uppercase; }
+      .row { display: flex; align-items: flex-end; gap: 22px; }
+      .cell { display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 10px; color: #706b60; }
+      .tab { padding: 10px 16px 10px 12px; border-radius: 10px 10px 0 0; display: inline-flex; align-items: center; gap: 8px; font-size: 12px; }
+      .tab.light { background: #fffdf7; border: 1.5px solid #17191e; }
+      .tab.dark { background: #17191e; color: #f7f2e7; }
+      .zoom { image-rendering: pixelated; border: 1px dashed #d9d0be; }
+      .darkbg { background: #17191e; padding: 16px; border-radius: 16px; }
+    </style>
+  </head>
+  <body>
+    <h2>A · full mark, simplified</h2>
+    <div class="row">
+      <div class="tab light"><img src="art-favicon-a.svg" width="32" height="32" /><span>微鸭手搓手册</span></div>
+      <div class="tab dark"><img src="art-favicon-a.svg" width="32" height="32" /><span>微鸭手搓手册</span></div>
+      <div class="cell"><img src="art-favicon-a.svg" width="48" height="48" /><span>48</span></div>
+      <div class="cell"><img src="art-favicon-a.svg" width="32" height="32" /><span>32</span></div>
+      <div class="cell"><img src="art-favicon-a.svg" width="16" height="16" /><span>16</span></div>
+      <div class="cell"><img class="zoom" src="art-favicon-a.svg" width="16" height="16" style="width: 16px; height: 16px; transform: scale(6); transform-origin: top left; margin: 0 80px 64px 0" /><span>16 ×6</span></div>
+    </div>
+
+    <h2>B · bolder, no orange eye ring</h2>
+    <div class="row">
+      <div class="tab light"><img src="art-favicon-b.svg" width="32" height="32" /><span>微鸭手搓手册</span></div>
+      <div class="tab dark"><img src="art-favicon-b.svg" width="32" height="32" /><span>微鸭手搓手册</span></div>
+      <div class="cell"><img src="art-favicon-b.svg" width="48" height="48" /><span>48</span></div>
+      <div class="cell"><img src="art-favicon-b.svg" width="32" height="32" /><span>32</span></div>
+      <div class="cell"><img src="art-favicon-b.svg" width="16" height="16" /><span>16</span></div>
+      <div class="cell"><img class="zoom" src="art-favicon-b.svg" width="16" height="16" style="width: 16px; height: 16px; transform: scale(6); transform-origin: top left; margin: 0 80px 64px 0" /><span>16 ×6</span></div>
+    </div>
+
+    <h2>A vs B at 32, on dark tab strip</h2>
+    <div class="row">
+      <div class="darkbg"><img src="art-favicon-a.svg" width="32" height="32" /></div>
+      <div class="darkbg"><img src="art-favicon-b.svg" width="32" height="32" /></div>
+      <div class="darkbg" style="display:flex; align-items:center; gap:10px; color:#fffdf7; font-size:13px"><img src="art-favicon-a.svg" width="24" height="24" />微鸭手搓手册</div>
+      <div class="darkbg" style="display:flex; align-items:center; gap:10px; color:#fffdf7; font-size:13px"><img src="art-favicon-b.svg" width="24" height="24" />微鸭手搓手册</div>
+    </div>
+  </body>
+</html>
